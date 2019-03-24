@@ -103,7 +103,7 @@ public class profile_fragment extends Fragment implements View.OnClickListener {
 
 
 
-        Toast.makeText(v.getContext(),"Reminder: "+localData.getReminderStatus(),Toast.LENGTH_LONG).show();
+        //Toast.makeText(v.getContext(),"Reminder: "+localData.getReminderStatus(),Toast.LENGTH_LONG).show();
 
         if (!localData.getReminderStatus())
             setReminder.setAlpha(0.4f);

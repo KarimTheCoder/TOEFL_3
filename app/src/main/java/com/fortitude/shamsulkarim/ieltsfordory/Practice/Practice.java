@@ -151,9 +151,9 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
         }
         //--------ad remove
 
-//        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
-//        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/7234792738");
-//        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
+        mPublisherInterstitialAd = new PublisherInterstitialAd(this);
+        mPublisherInterstitialAd.setAdUnitId("ca-app-pub-7815894766256601/7234792738");
+        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
 
@@ -203,7 +203,7 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
             if (showCycle >= FIVE_WORD_SIZE){
 
                 // ad remove
-                // isAdShown1 = showInterstitialAd(isAdShown1);
+                 isAdShown1 = showInterstitialAd(isAdShown1);
 
                 answerCard1.setVisibility(View.VISIBLE);
                 answerCard2.setVisibility(View.VISIBLE);
@@ -1216,28 +1216,28 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
     }
 
     private Boolean showInterstitialAd(Boolean isAdShown){
-//
-//        if(mPublisherInterstitialAd.isLoaded()){
-//
-//
-//
-//            if( isAdShown == false){
-//
-//                if( cb != 1){
-//
-//                    ///------------ad remove
-//
-//                   // mPublisherInterstitialAd.show();
-//                }
-//
-//
-//
-//                isAdShown = true;
-//            }
-//
-//
-//        }
-//        return isAdShown;
-        return true;
+
+        if(mPublisherInterstitialAd.isLoaded()){
+
+
+
+            if( isAdShown == false){
+
+                if( cb != 1){
+
+                    ///------------ad remove
+
+                   mPublisherInterstitialAd.show();
+                }
+
+
+
+                isAdShown = true;
+            }
+
+
+        }
+        return isAdShown;
+
     }
 }
