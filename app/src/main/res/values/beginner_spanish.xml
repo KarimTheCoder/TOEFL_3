@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string-array name="beginner_spanish">
+        <item> "Abundante"  </item>
+        <item> "Acumular"  </item>
+        <item> "Preciso"  </item>
+        <item> "Acostumbrado"  </item>
+        <item> "Adquirir"  </item>
+        <item> "Firme"  </item>
+        <item> "Suficiente"  </item>
+        <item> "Cerca de"  </item>
+        <item> "Ajustar"  </item>
+        <item> "Ventaja"  </item>
+        <item> "Defender"  </item>
+        <item> "Adverso"  </item>
+        <item> "Agregar"  </item>
+        <item> "Agresivo"  </item>
+        <item> "Asignar"  </item>
+        <item> "Alternativa"  </item>
+        <item> "Aficionado"  </item>
+        <item> "Ambiguo"  </item>
+        <item> "Ambicioso"  </item>
+        <item> "Enmendar"  </item>
+        <item> "Amplio"  </item>
+        <item> "Anomalía"  </item>
+        <item> "Annual"  </item>
+        <item> "Enemistarse"  </item>
+        <item> "La actitud"  </item>
+        <item> "Atribuir"  </item>
+        <item> "Arbitrario"  </item>
+        <item> "Arduo"  </item>
+        <item> "Aliviar"  </item>
+        <item> "Suponer"  </item>
+        <item> "Aumentar"  </item>
+        <item> "El beneficio"  </item>
+        <item> "Reprender"  </item>
+        <item> "Otorgar"  </item>
+        <item> "Alardear"  </item>
+        <item> "Incrementar "  </item>
+        <item> "Insolente"  </item>
+        <item> "Breve"  </item>
+        <item> "Brusco"  </item>
+        <item> "La cacofonía"  </item>
+        <item> "Suspender"  </item>
+        <item> "Censura"  </item>
+        <item> "Cronológico"  </item>
+        <item> "Aclarar"  </item>
+        <item> "Fundirse"  </item>
+        <item> "Coaccionar"  </item>
+        <item> "Consciente"  </item>
+        <item> "La cohesión"  </item>
+        <item> "Coincidir"  </item>
+        <item> "Derrumbarse"  </item>
+        <item> "Chocar"  </item>
+        <item> "El compromiso"  </item>
+        <item> "La comunidad"  </item>
+        <item> "Ocultar"  </item>
+        <item> "Estar de acuerdo"  </item>
+        <item> "El conflicto"  </item>
+        <item> "Constreñir"  </item>
+        <item> "Contemplar"  </item>
+        <item> "Continuamente"  </item>
+        <item> "Contradecir"  </item>
+        <item> "Contribuir con"  </item>
+        <item> "Transportar"  </item>
+        <item> "Abundante"  </item>
+        <item> "El núcleo"  </item>
+        <item> "Corroer"  </item>
+        <item> "Aparatoso"  </item>
+        <item> "El plan de estudios"  </item>
+        <item> "Los datos"  </item>
+        <item> "Declinar"  </item>
+        <item> "Engañar"  </item>
+        <item> "Descifrar"  </item>
+        <item> "La declaración"  </item>
+        <item> "Declinar"  </item>
+        <item> "Degradar"  </item>
+        <item> "Demostrar"  </item>
+        <item> "Denegar"  </item>
+        <item> "Mermar"  </item>
+        <item> "Depositar"  </item>
+        <item> "Atractivo"  </item>
+        <item> "Despreciar"  </item>
+        <item> "Detectar"  </item>
+        <item> "Disuadir"  </item>
+        <item> "Apartarse"  </item>
+        <item> "Idear"  </item>
+        <item> "La diatriba"  </item>
+        <item> "Apartarse del tema"  </item>
+        <item> "El dilema"  </item>
+        <item> "Disminuir"  </item>
+        <item> "Deshacerse de algo"  </item>
+        <item> "Desproporcionado"  </item>
+        <item> "Interrumpir"  </item>
+        <item> "Tergiversar"  </item>
+        <item> "Distribuir"  </item>
+        <item> "Diverso"  </item>
+        <item> "Desviar"  </item>
+        <item> "Dinámico"  </item>
+        <item> "Aliviar"  </item>
+        <item> "Eficiente"  </item>
+        <item> "Eliminar"  </item>
+        <item> "La élite"  </item>
+    </string-array>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</resources>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+    <string-array name="advance_spanish">
+
+
+        <item> "Manipular"  </item>
+        <item> "Maximizar"  </item>
+        <item> "Medir"  </item>
+        <item> "Mediocre"  </item>
+        <item> "Arreglar"  </item>
+        <item> "El método"  </item>
+        <item> "Migrar"  </item>
+        <item> "Mínimo"  </item>
+        <item> "Engañoso"  </item>
+        <item> "Modificar"  </item>
+        <item> "Malhumorado"  </item>
+        <item> "Negligente"  </item>
+        <item> "Despreocupado"  </item>
+        <item> "Obedecer"  </item>
+        <item> "Obtener"  </item>
+        <item> "Obvio"  </item>
+        <item> "El adversario (m), la adversaria (f)"  </item>
+        <item> "Oprimir"  </item>
+        <item> "El origen"  </item>
+        <item> "El paradigma"  </item>
+        <item> "Parsimonious"  </item>
+        <item> "Participar en"  </item>
+        <item> "Parcial"  </item>
+        <item> "La escasez"  </item>
+        <item> "El pico"  </item>
+        <item> "Periférico"  </item>
+        <item> "Penetrar"  </item>
+        <item> "Persistir"  </item>
+        <item> "Concernir a"  </item>
+        <item> "La fase"  </item>
+        <item> "La encuesta"  </item>
+        <item> "Potente"  </item>
+        <item> "Pragmático"  </item>
+        <item> "El elogio"  </item>
+        <item> "Precede"  </item>
+        <item> "Preciso"  </item>
+        <item> "Prestigioso"  </item>
+        <item> "Frecuente"  </item>
+        <item> "Primario"  </item>
+        <item> "Previo"  </item>
+        <item> "Proseguir"  </item>
+        <item> "Progenie"  </item>
+        <item> "Hacer publicidad"  </item>
+        <item> "Prosperar"  </item>
+        <item> "Proximidad"  </item>
+        <item> "Pelea"  </item>
+        <item> "El alcance"  </item>
+        <item> "Rango"  </item>
+        <item> "Reprender"  </item>
+        <item> "Recapitular"  </item>
+        <item> "Alejarse"  </item>
+        <item> "Recomendar"  </item>
+        <item> "Reformarse"  </item>
+        <item> "Regular"  </item>
+        <item> "Reforzar"  </item>
+        <item> "Rechazar"  </item>
+        <item> "Liberar"  </item>
+        <item> "Contar con"  </item>
+        <item> "El reproche"  </item>
+        <item> "Requerir"  </item>
+        <item> "Molestar"  </item>
+        <item> "Renunciar"  </item>
+        <item> "Resistir"  </item>
+        <item> "Resolver"  </item>
+        <item> "Limitar"  </item>
+        <item> "Retener"  </item>
+        <item> "Retraer"  </item>
+        <item> "Recuperar"  </item>
+        <item> "Retórico"  </item>
+        <item> "Rígido"  </item>
+        <item> "Hacer girar"  </item>
+        <item> "La salvaguardia"  </item>
+        <item> "Escudriñar"  </item>
+        <item> "La sección"  </item>
+        <item> "Seleccionar"  </item>
+        <item> "La secuencia"  </item>
+        <item> "Severo"  </item>
+        <item> "Poco profundo"  </item>
+        <item> "Abrigo"  </item>
+        <item> "Encogerse"  </item>
+        <item> "Importante"  </item>
+        <item> "La fuente"  </item>
+        <item> "Escaso"  </item>
+        <item> "Especificar"  </item>
+        <item> "Especular"  </item>
+        <item> "Solitario"  </item>
+        <item> "Sombrío"  </item>
+        <item> "Calmar"  </item>
+        <item> "Mugriento (a), inmundo (a)"  </item>
+        <item> "Estable"  </item>
+        <item> "Estancado"  </item>
+        <item> "La estrategia"  </item>
+        <item> "Posterior"  </item>
+        <item> "Sustituir"  </item>
+        <item> "Fino"  </item>
+        <item> "Suficiente"  </item>
+        <item> "Resumir"  </item>
+        <item> "Supervisar"  </item>
+        <item> "Suplantar"  </item>
+        <item> "Sospechoso"  </item>
+        <item> "Sostener"  </item>
+        <item> "Simbólico"  </item>
+        <item> "Técnico"  </item>
+        <item> "Terminal"  </item>
+        <item> "Tolerar"  </item>
+        <item> "Traspasar,  transferir"  </item>
+        <item> "La transición"  </item>
+        <item> "Transparente"  </item>
+        <item> "La matrícula"  </item>
+        <item> "Discreto"  </item>
+        <item> "Ileso"  </item>
+        <item> "Optimista"  </item>
+        <item> "Injusto"  </item>
+        <item> "Injusto"  </item>
+        <item> "Válido"  </item>
+        <item> "Desaparecer"  </item>
+        <item> "Variar"  </item>
+        <item> "El veredicto"  </item>
+        <item> "El vestigio"  </item>
+        <item> "Frasco"  </item>
+        <item> "Vilipendiar"  </item>
+        <item> "Voluminoso"  </item>
+        <item> "Mientras que"  </item>
+        <item> "Completamente"  </item>
+        <item> "Extendido"  </item>
+        <item> "Marchitarse"  </item>
+
+
+    </string-array>
+
+
+
+
+
+
+
+</resources>

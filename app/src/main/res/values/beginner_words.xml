@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string-array name="beginner_words">
+
+        <item> "Abundant"  </item>
+        <item> "Accumulate"  </item>
+        <item> "Accurate"  </item>
+        <item> "Accustomed"  </item>
+        <item> "Acquire"  </item>
+        <item> "Adamant"  </item>
+        <item> "Adequate"  </item>
+        <item> "Adjacent"  </item>
+        <item> "Adjust"  </item>
+        <item> "Advantage"  </item>
+        <item> "Advocate"  </item>
+        <item> "Adverse"  </item>
+        <item> "Aggregate"  </item>
+        <item> "Aggressive"  </item>
+        <item> "Allocate"  </item>
+        <item> "Alternative"  </item>
+        <item> "Amateur"  </item>
+        <item> "Ambiguous"  </item>
+        <item> "Ambitious"  </item>
+        <item> "Amend"  </item>
+        <item> "Ample"  </item>
+        <item> "Anomaly"  </item>
+        <item> "Annual"  </item>
+        <item> "Antagonize"  </item>
+        <item> "Attitude"  </item>
+        <item> "Attribute"  </item>
+        <item> "Arbitrary"  </item>
+        <item> "Arduous"  </item>
+        <item> "Assuage"  </item>
+        <item> "Assume"  </item>
+        <item> "Augment"  </item>
+        <item> "Benefit"  </item>
+        <item> "Berate"  </item>
+        <item> "Bestow"  </item>
+        <item> "Boast"  </item>
+        <item> "Boost"  </item>
+        <item> "Brash"  </item>
+        <item> "Brief"  </item>
+        <item> "Brusque"  </item>
+        <item> "Cacophony"  </item>
+        <item> "Cease"  </item>
+        <item> "Censure"  </item>
+        <item> "Chronological"  </item>
+        <item> "Clarify"  </item>
+        <item> "Coalesce"  </item>
+        <item> "Coerce"  </item>
+        <item> "Cognizant"  </item>
+        <item> "Cohesion"  </item>
+        <item> "Coincide"  </item>
+        <item> "Collapse"  </item>
+        <item> "Collide"  </item>
+        <item> "Commitment"  </item>
+        <item> "Community"  </item>
+        <item> "Conceal"  </item>
+        <item> "Concur"  </item>
+        <item> "Conflict"  </item>
+        <item> "Constrain"  </item>
+        <item> "Contemplate"  </item>
+        <item> "Continuously"  </item>
+        <item> "Contradict"  </item>
+        <item> "Contribute"  </item>
+        <item> "Convey"  </item>
+        <item> "Copious"  </item>
+        <item> "Core"  </item>
+        <item> "Corrode"  </item>
+        <item> "Cumbersome"  </item>
+        <item> "Curriculum"  </item>
+        <item> "Data"  </item>
+        <item> "Decay"  </item>
+        <item> "Deceive"  </item>
+        <item> "Decipher"  </item>
+        <item> "Declaration"  </item>
+        <item> "Decline"  </item>
+        <item> "Degrade"  </item>
+        <item> "Demonstrate"  </item>
+        <item> "Deny"  </item>
+        <item> "Deplete"  </item>
+        <item> "Deposit"  </item>
+        <item> "Desirable"  </item>
+        <item> "Despise"  </item>
+        <item> "Detect"  </item>
+        <item> "Deter"  </item>
+        <item> "Deviate"  </item>
+        <item> "Devise"  </item>
+        <item> "Diatribe"  </item>
+        <item> "Digress"  </item>
+        <item> "Dilemma"  </item>
+        <item> "Diminish"  </item>
+        <item> "Dispose"  </item>
+        <item> "Disproportionate"  </item>
+        <item> "Disrupt"  </item>
+        <item> "Distort"  </item>
+        <item> "Distribute"  </item>
+        <item> "Diverse"  </item>
+        <item> "Divert"  </item>
+        <item> "Dynamic"  </item>
+        <item> "Ease"  </item>
+        <item> "Efficient"  </item>
+        <item> "Eliminate"  </item>
+        <item> "Elite"  </item>
+    </string-array>
+
+    <string-array name="beginner_translation">
+
+        <item> "More than enough"  </item>
+        <item> "To gradually collect something"  </item>
+        <item> "Correct; free from errors"  </item>
+        <item> "Used to something, normal"  </item>
+        <item> "To get something"  </item>
+        <item> "Not willing to change an opinion or decision"  </item>
+        <item> "Enough for some need or requirement"  </item>
+        <item> "Close or near"  </item>
+        <item> "To change something so it serves its purpose better."  </item>
+        <item> "Something that makes it easier to achieve success."  </item>
+        <item> "To publicly support"  </item>
+        <item> "Bad or unfavorable"  </item>
+        <item> "To collect or gather into a mass or whole"  </item>
+        <item> "Using forceful methods to succeed or to do something"  </item>
+        <item> "To allocate is to set aside a certain amount of money for an expense"  </item>
+        <item> "Another option or choice"  </item>
+        <item> "Someone who is inexperienced or not highly skilled in a particular area"  </item>
+        <item> "Having several potential meanings; unclear and difficult to understand"  </item>
+        <item> "Having a desire to be successful, powerful, or famous"  </item>
+        <item> "To change and improve (something, such as a mistake or bad situation)"  </item>
+        <item> "Enough or more than enough of what is needed"  </item>
+        <item> "Something that is unusual or unexpected"  </item>
+        <item> "Occurring yearly"  </item>
+        <item> "To tease or be hostile towards a person or group"  </item>
+        <item> "A feeling or way of thinking that affects a person's behavior"  </item>
+        <item> "To give honor or recognition to (someone or something) for doing something or for making something happen"  </item>
+        <item> "Something that's arbitrary seems like it's chosen at random instead of following a consistent rule"  </item>
+        <item> "Very difficult"  </item>
+        <item> "To make (something, such as an unpleasant feeling) less painful, severe, etc."  </item>
+        <item> "To think that something is true or probably true without knowing that it is true"  </item>
+        <item> "To increase or make larger"  </item>
+        <item> "To be useful or helpful to (someone or something)"  </item>
+        <item> "To criticize (someone) in a loud and angry way"  </item>
+        <item> "To give (something) as a gift or honor"  </item>
+        <item> "To brag or talk with excessive pride"  </item>
+        <item> "To increase the force, power, or amount of (something)"  </item>
+        <item> "Confident and aggressive in usually a rude or unpleasant way"  </item>
+        <item> "Short (in terms of time)."  </item>
+        <item> "Talking or behaving in a very direct, brief, and unfriendly way"  </item>
+        <item> "Unpleasant loud sounds"  </item>
+        <item> "To stop"  </item>
+        <item> "To officially criticize (someone or something) strongly and publicly"  </item>
+        <item> "Arranged in or according to the order of time"  </item>
+        <item> "To make clear; to remove confusion"  </item>
+        <item> "To come together to form one group or mass"  </item>
+        <item> "To force someone to do something against their will"  </item>
+        <item> "Being aware or having knowledge of something"  </item>
+        <item> "A condition in which people or things are closely united"  </item>
+        <item> "To occur at the same time"  </item>
+        <item> "To break apart and fall down"  </item>
+        <item> "To hit something or each other with strong force"  </item>
+        <item> "A promise to do or give something"  </item>
+        <item> "A group of people who have the same interests, religion, race, etc."  </item>
+        <item> "To hide"  </item>
+        <item> "To agree"  </item>
+        <item> "A disagreement or fight"  </item>
+        <item> "To restrict or repress"  </item>
+        <item> "To consider thoughtfully"  </item>
+        <item> "To go on without stopping"  </item>
+        <item> "To give the opposite opinion"  </item>
+        <item> "To give something (usually money or time) to a common fund or cause"  </item>
+        <item> "To take or carry (someone or something) from one place to another"  </item>
+        <item> "Very large in amount or number"  </item>
+        <item> "Central; of main importance"  </item>
+        <item> "To slowly break apart and destroy (metal, an object, etc.) through a chemical process"  </item>
+        <item> "Hard to handle or manage because of size or weight"  </item>
+        <item> "The courses given by a school or program"  </item>
+        <item> "Facts, statistics, or pieces of information"  </item>
+        <item> "To decline in health or excellence"  </item>
+        <item> "To trick or mislead"  </item>
+        <item> "To find the meaning of (something that is difficult to read or understand)"  </item>
+        <item> "An announcement"  </item>
+        <item> "To politely refuse"  </item>
+        <item> "To lower in quality"  </item>
+        <item> "To show"  </item>
+        <item> "To refuse to accept or admit"  </item>
+        <item> "To significantly decrease"  </item>
+        <item> "To put (money) in a bank account or to deliver and leave an item"  </item>
+        <item> "Having good or pleasing qualities"  </item>
+        <item> "To dislike (something or someone) very much"  </item>
+        <item> "To discover or notice the presence of (something that is hidden or hard to see, hear, taste, etc.)"  </item>
+        <item> "To discourage"  </item>
+        <item> "To do something that is different or to be different from what is usual or expected"  </item>
+        <item> "To invent or plan"  </item>
+        <item> "An angry and usually long speech or piece of writing that strongly criticizes someone or something"  </item>
+        <item> "To speak or write about something that is different from the main subject being discussed"  </item>
+        <item> "A situation where one must choose between two difficult choices."  </item>
+        <item> "To become or to cause (something) to become less in size, importance, etc."  </item>
+        <item> "To get rid of(something)"  </item>
+        <item> "Too large or too small in relation to something"  </item>
+        <item> "To interrupt the normal progress or activity of (something)"  </item>
+        <item> "To misrepresent"  </item>
+        <item> "To give or deliver (something)"  </item>
+        <item> "Things or people that are different from each other"  </item>
+        <item> "To change the direction or use of (something)"  </item>
+        <item> "Always active or changing"  </item>
+        <item> "To reduce unpleasantness or difficulty"  </item>
+        <item> "Capable of producing desired results without wasting materials, time, or energy"  </item>
+        <item> "To remove (something that is not wanted or needed)"  </item>
+        <item> "The group thought to be the best and having the highest status"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_grammar">
+
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adverb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_pronunciation">
+
+        <item> "A·bun·dant"  </item>
+        <item> "Ac·cu·mu·late"  </item>
+        <item> "Ac·cu·rate"  </item>
+        <item> "Ac·cus·tomed"  </item>
+        <item> "Ac·quire"  </item>
+        <item> "Ad·a·mant"  </item>
+        <item> "Ad·e·quate"  </item>
+        <item> "Ad·ja·cent"  </item>
+        <item> "Ad·just"  </item>
+        <item> "Ad·van·tage"  </item>
+        <item> "Ad·vo·cate"  </item>
+        <item> "Ad·verse"  </item>
+        <item> "Ag·gre·gate"  </item>
+        <item> "Ag·gres·sive"  </item>
+        <item> "Al·lo·cate"  </item>
+        <item> "Al·ter·na·tive"  </item>
+        <item> "Am·a·teur"  </item>
+        <item> "Am·big·u·ous"  </item>
+        <item> "Am·bi·tious"  </item>
+        <item> "A·mend"  </item>
+        <item> "Am·ple"  </item>
+        <item> "A·nom·a·ly"  </item>
+        <item> "An·nu·al"  </item>
+        <item> "An·tag·o·nize"  </item>
+        <item> "At·ti·tude"  </item>
+        <item> "At·trib·ute"  </item>
+        <item> "Ar·bi·trar·y"  </item>
+        <item> "Ar·du·ous"  </item>
+        <item> "As·suage"  </item>
+        <item> "As·sume"  </item>
+        <item> "Aug·ment"  </item>
+        <item> "Ben·e·fit"  </item>
+        <item> "Be·rate"  </item>
+        <item> "Be·stow"  </item>
+        <item> "Boast1"  </item>
+        <item> "Boost"  </item>
+        <item> "Brash1"  </item>
+        <item> "Brief"  </item>
+        <item> "Brusque"  </item>
+        <item> "Ca·coph·o·ny"  </item>
+        <item> "Cease"  </item>
+        <item> "Cen·sure"  </item>
+        <item> "Chron·o·log·i·cal"  </item>
+        <item> "Clar·i·fy"  </item>
+        <item> "Co·a·lesce"  </item>
+        <item> "Co·erce"  </item>
+        <item> "Cog·ni·zant"  </item>
+        <item> "Co·he·sion"  </item>
+        <item> "Co·in·cide"  </item>
+        <item> "Col·lapse"  </item>
+        <item> "Col·lide"  </item>
+        <item> "Com·mit·ment"  </item>
+        <item> "Com·mu·ni·ty"  </item>
+        <item> "Con·ceal"  </item>
+        <item> "Con·cur"  </item>
+        <item> "Con·flict"  </item>
+        <item> "Con·strain"  </item>
+        <item> "Con·tem·plate"  </item>
+        <item> "Con·tin·u·ous·ly"  </item>
+        <item> "Con·tra·dict"  </item>
+        <item> "Con·trib·ute"  </item>
+        <item> "Con·vey"  </item>
+        <item> "Co·pi·ous"  </item>
+        <item> "Core"  </item>
+        <item> "Cor·rode"  </item>
+        <item> "Cum·ber·some"  </item>
+        <item> "Cur·ric·u·lum"  </item>
+        <item> "Da·ta"  </item>
+        <item> "De·cay"  </item>
+        <item> "De·ceive"  </item>
+        <item> "De·ci·pher"  </item>
+        <item> "Dec·la·ra·tion"  </item>
+        <item> "De·cline"  </item>
+        <item> "De·grade"  </item>
+        <item> "Dem·on·strate"  </item>
+        <item> "De·ny"  </item>
+        <item> "De·plete"  </item>
+        <item> "De·pos·it"  </item>
+        <item> "De·sir·a·ble"  </item>
+        <item> "De·spise"  </item>
+        <item> "De·tect"  </item>
+        <item> "De·ter"  </item>
+        <item> "De·vi·ate"  </item>
+        <item> "De·vise"  </item>
+        <item> "Di·a·tribe"  </item>
+        <item> "Di·gress"  </item>
+        <item> "Di·lem·ma"  </item>
+        <item> "Di·min·ish"  </item>
+        <item> "Dis·pose"  </item>
+        <item> "Dis·pro·por·tion·ate1"  </item>
+        <item> "Dis·rupt"  </item>
+        <item> "Dis·tort"  </item>
+        <item> "Dis·trib·ute"  </item>
+        <item> "Di·verse"  </item>
+        <item> "Di·vert"  </item>
+        <item> "Dy·nam·ic"  </item>
+        <item> "Ease"  </item>
+        <item> "Ef·fi·cient"  </item>
+        <item> "E·lim·i·nate"  </item>
+        <item> "E·lite"  </item>
+
+
+    </string-array>
+
+    <string-array name="beginner_example1">
+
+        <item> "<item> "Living close to a lake means we have an abundant supply of water."  </item>"  </item>
+        <item> "<item> "Dust and dirt soon accumulate if a house is not cleaned regularly."  </item>"  </item>
+        <item> "<item> "Make sure your address is accurate before submitting your online order."  </item>"  </item>
+        <item> "<item> "Having 8AM classes means I’m accustomed to getting up early."  </item>"  </item>
+        <item> "<item> "When my grandmother died, I acquired her cookbook collection."  </item>"  </item>
+        <item> "<item> "The defendant was adamant that he was innocent."  </item>"  </item>
+        <item> "<item> "Our house isn’t big, but it’s adequate for the two of us."  </item>"  </item>
+        <item> "<item> "The park is adjacent to the school."  </item>"  </item>
+        <item> "<item> "The bike seat may be too high; you’ll probably need to adjust it."  </item>"  </item>
+        <item> "<item> "The advantage of the idea was its simplicity."  </item>"  </item>
+        <item> "<item> "Many people advocate building more gymnasiums."  </item>"  </item>
+        <item> "<item> "I had an adverse reaction to my medication and had to stop taking it."  </item>"  </item>
+        <item> "<item> "We should aggregate our resources to share them more easily."  </item>"  </item>
+        <item> "<item> "The salesperson was very aggressive when trying to get us to buy the television."  </item>"  </item>
+        <item> "<item> "You usually hear about the government allocating funds for education or the military, but you may personally allocate some of your allowance to buying comic books."  </item>"  </item>
+        <item> "<item> "If the ATM is broken, an alternative solution is to stop by the bank."  </item>"  </item>
+        <item> "<item> "The competition is open to both amateur and professional photographers."  </item>"  </item>
+        <item> "<item> "When I asked the HR manager what my chances were of getting the job, she gave me a very ambiguous reply."  </item>"  </item>
+        <item> "<item> "My son is very ambitious and hopes to be a millionaire by the time he’s thirty."  </item>"  </item>
+        <item> "<item> "I believe we should amend our country’s tax laws."  </item>"  </item>
+        <item> "<item> "Our new apartment has ample space for the two of us."  </item>"  </item>
+        <item> "<item> "The basketball player is the team’s best free thrower, so his missing both shots was an anomaly."  </item>"  </item>
+        <item> "<item> "The annual company barbeque takes place every August."  </item>"  </item>
+        <item> "<item> "Don't antagonize the neighbours by making a noise."  </item>"  </item>
+        <item> "<item> "After she got grounded, the teenager had a bad attitude for the rest of the day."  </item>"  </item>
+        <item> "<item> "Be sure to attribute credit to your sources when writing a research paper."  </item>"  </item>
+        <item> "<item> "The choice of players for the team seemed completely arbitrary."  </item>"  </item>
+        <item> "<item> "After you cross the bridge, there’s an arduous walk up the hill."  </item>"  </item>
+        <item> "<item> "The mother assuaged her child’s fear of the dark."  </item>"  </item>
+        <item> "<item> "I assumed he was rich because he worked as a lawyer."  </item>"  </item>
+        <item> "<item> "She augments her regular salary by babysitting on the weekends."  </item>"  </item>
+        <item> "<item> "He couldn't see the benefit of arguing any longer."  </item>"  </item>
+        <item> "<item> "Our neighbor berated us after we broke his window playing baseball."  </item>"  </item>
+        <item> "<item> "You should bestow more time to work and less to daydreaming."  </item>"  </item>
+        <item> "<item> "His boast that he could drink ten pints of beer impressed nobody."  </item>"  </item>
+        <item> "<item> "I gave him a pep talk to boost his self-esteem before his speech."  </item>"  </item>
+        <item> "<item> "The brash man always asked inappropriate questions."  </item>"  </item>
+        <item> "<item> "It will only have a brief meeting, so you’ll still have plenty of time for lunch."  </item>"  </item>
+        <item> "<item> "After being away for so long, I expected more than her brusque greeting."  </item>"  </item>
+        <item> "<item> "The cuckoo clock shop lets off a cacophony every hour."  </item>"  </item>
+        <item> "<item> "I never cease to be amazed at the way people hurt one another."  </item>"  </item>
+        <item> "<item> "Every parent in our district censured the education cuts."  </item>"  </item>
+        <item> "<item> "Put the historical events in chronological order to make them easier to study."  </item>"  </item>
+        <item> "<item> "Could you clarify the first point please? I don't understand it completely."  </item>"  </item>
+        <item> "<item> "Particles do not coalesce with other particles."  </item>"  </item>
+        <item> "<item> "The young boy was coerced into stealing by his friends."  </item>"  </item>
+        <item> "<item> "I'm cognizant of the fact that your client has tried to pay the debt."  </item>"  </item>
+        <item> "<item> "Water molecules show strong cohesion when they stick together."  </item>"  </item>
+        <item> "<item> "This year Thanksgiving coincided with my birthday."  </item>"  </item>
+        <item> "<item> "The country's economy is on the verge of collapse."  </item>"  </item>
+        <item> "<item> "The two cars collided on the freeway."  </item>"  </item>
+        <item> "<item> "Joining a school play is a big commitment. You’ll need to practice every evening."  </item>"  </item>
+        <item> "<item> "They believe that the European Community needs a common foreign and security policy."  </item>"  </item>
+        <item> "<item> "The mountains concealed the ocean from view."  </item>"  </item>
+        <item> "<item> "I strongly concur with that idea."  </item>"  </item>
+        <item> "<item> "The conflict between the two families has been going on for generations."  </item>"  </item>
+        <item> "<item> "You should move your plant to a bigger pot, otherwise you’ll constrain its roots."  </item>"  </item>
+        <item> "<item> "I spend a lot of time contemplating what career I want to have."  </item>"  </item>
+        <item> "<item> "The machine can operate for 15 hours continuously at full power."  </item>"  </item>
+        <item> "<item> "I told the employees that sales were down, but my boss contradicted me and said sales were actually up."  </item>"  </item>
+        <item> "<item> "Every roommate contributes part of his paycheck to the grocery bill."  </item>"  </item>
+        <item> "<item> "I’ve conveyed my interest in working for that company."  </item>"  </item>
+        <item> "<item> "He always takes copious notes during class to study later on."  </item>"  </item>
+        <item> "<item> "Although many employees left the company, the core leadership remained."  </item>"  </item>
+        <item> "<item> "Steel tends to corrode faster in a salty atmosphere, such as by the sea."  </item>"  </item>
+        <item> "<item> "The application process is cumbersome and time-consuming."  </item>"  </item>
+        <item> "<item> "He questioned whether the school curriculum was broad enough in scope."  </item>"  </item>
+        <item> "<item> "The data was/were collected by various researchers."  </item>"  </item>
+        <item> "<item> "After the tree died, its wood began to decay."  </item>"  </item>
+        <item> "<item> "He deceived me by pretending to be a millionaire."  </item>"  </item>
+        <item> "<item> "The spy deciphered the secret code."  </item>"  </item>
+        <item> "<item> "He made a declaration to the office that he was quitting."  </item>"  </item>
+        <item> "<item> "I declined his offer of a ride home."  </item>"  </item>
+        <item> "<item> "No one can degrade us except ourselves; that if we are worthy, no influence can defeat us."  </item>"  </item>
+        <item> "<item> "Let me demonstrate the proper way of throwing a football."  </item>"  </item>
+        <item> "<item> "He denied being the robber."  </item>"  </item>
+        <item> "<item> "Your shopping sprees have depleted my savings."  </item>"  </item>
+        <item> "<item> "Please deposit your books in the bin outside the library."  </item>"  </item>
+        <item> "<item> "Bravery is a desirable trait for firefighters to have."  </item>"  </item>
+        <item> "<item> " I despise anyone who is cruel to animals."  </item>"  </item>
+        <item> "<item> "The police dog detected the missing child’s scent."  </item>"  </item>
+        <item> "<item> "The warning signs on the house deterred trespassers."  </item>"  </item>
+        <item> "<item> "Output may deviate from the average by as much as 30%."  </item>"  </item>
+        <item> "<item> "Scientists are working to devise a means of storing this type of power."  </item>"  </item>
+        <item> "<item> "The politician went into a diatribe against her opponent."  </item>"  </item>
+        <item> "<item> "Do you mind if I digress for a moment?"  </item>"  </item>
+        <item> "<item> "The student faced the dilemma of attending school sick or missing her exam."  </item>"  </item>
+        <item> "<item> "Sprinkle baking soda on the carpet to diminish the stain."  </item>"  </item>
+        <item> "<item> "I need to dispose of this trash."  </item>"  </item>
+        <item> "<item> "The piece of pie I received was disproportionately small."  </item>"  </item>
+        <item> "<item> "The protesters disrupted the politician’s speech."  </item>"  </item>
+        <item> "<item> "A frequent tactic is to try to distort the meaning of words."  </item>"  </item>
+        <item> "<item> "Distribute the materials evenly among the class."  </item>"  </item>
+        <item> "<item> "This city has a very diverse population."  </item>"  </item>
+        <item> "<item> "Because of the accident, the police had to divert traffic down a side street."  </item>"  </item>
+        <item> "<item> "The theater has dynamic shows, so you never know what you’ll see."  </item>"  </item>
+        <item> "<item> "City planners are looking for ways to ease traffic."  </item>"  </item>
+        <item> "<item> "Now that I’m following a schedule at work, I’m much more efficient."  </item>"  </item>
+        <item> "<item> "Our team lost the match and was eliminated from the competition."  </item>"  </item>
+        <item> "<item> "The elite detective team were also sent for when there were big crimes."  </item>"  </item>
+
+    </string-array>
+
+    <string-array name="beginner_example2">
+
+        <item> "Mosquitoes are extremely abundant in this dark wet place."  </item>
+        <item> "Fat tends to accumulate around the hips and thighs."  </item>
+        <item> "He made an accurate report of the incident. "  </item>
+        <item> "He quickly accustomed himself to this new way of life."  </item>
+        <item> "What we acquire without sweat we give away without regret. "  </item>
+        <item> "She begged me to change my mind, but I remained adamant"  </item>
+        <item> "We had adequate food and drink for a week's journey."  </item>
+        <item> "These young students live in adjacent rooms."  </item>
+        <item> "You can adjust the height of the chair."  </item>
+        <item> "He has the advantage of a steady job."  </item>
+        <item> "I don't advocate doing such things."  </item>
+        <item> "They fear it could have an adverse effect on global financial markets."  </item>
+        <item> "They will aggregate more supplies before the shipment."  </item>
+        <item> "Watching violence on TV makes some children more aggressive."  </item>
+        <item> "Local authorities have to learn to allocate resources efficiently."  </item>
+        <item> "Motorists are advised to find an alternative route."  </item>
+        <item> "He was an amateur singer until the age of 40, when he turned professional."  </item>
+        <item> "He gave me an ambiguous answer."  </item>
+        <item> "Alfred was intensely ambitious, obsessed with the idea of becoming rich."  </item>
+        <item> "The president agreed to amend the constitution and allow multi-party elections."  </item>
+        <item> "You'll have ample time for questions later."  </item>
+        <item> "This is an unfair anomaly in our tax structure."  </item>
+        <item> "In its annual report, UNICEF says at least 40,000 children die every day."  </item>
+        <item> "I advise you not to antagonize him."  </item>
+        <item> "You must have found my attitude annoying."  </item>
+        <item> "She said she was not going to attribute blame or seek revenge for what had happened."  </item>
+        <item> "You can make an arbitrary choice."  </item>
+        <item> "She undertook the arduous task of monitoring the elections."  </item>
+        <item> "To assuage his wife's grief, he took her on a tour of Europe."  </item>
+        <item> "Let us assume for a moment that the plan succeeds."  </item>
+        <item> "He would have to find work to augment his income."  </item>
+        <item> "The new regulations will be of benefit to everyone concerned."  </item>
+        <item> "From that moment on, I knew I would never berate my son for imperfect grades."  </item>
+        <item> "The medal is the highest honour the association can bestow."  </item>
+        <item> "He always boasts of his talents after he wins a game."  </item>
+        <item> "It wants the government to take action to boost the economy."  </item>
+        <item> "Brash noisy journalists were crowding around the ambassador."  </item>
+        <item> "He had a brief but passionate love affair with an older woman."  </item>
+        <item> "His brusque manner hides a shy and sensitive nature."  </item>
+        <item> "A cacophony of violins, clarinets and trumpets fills the air."  </item>
+        <item> "The factory will cease operation at the end of the year."  </item>
+        <item> "His dishonest behaviour came under severe censure."  </item>
+        <item> "The article describes the chronological sequence of events."  </item>
+        <item> "Just for the record I would like to clarify something my colleague said earlier."  </item>
+        <item> "For both systems a cloud or train of bubbles may coalesce to give larger bubbles."  </item>
+        <item> "The rebels coerced the villagers into hiding them from the army."  </item>
+        <item> "We are cognizant of the problem."  </item>
+        <item> "By 1990, it was clear that the cohesion of the armed forces was rapidly breaking down."  </item>
+        <item> "I timed my holiday to coincide with the children's school holiday."  </item>
+        <item> "Many investors were caught out by the collapse of the company."  </item>
+        <item> "Two taxis collide in Kilmarnock. 37 injured."  </item>
+        <item> "She had a lifelong commitment to feminism."  </item>
+        <item> "The aid appeal has galvanised the German business community."  </item>
+        <item> "He tried to conceal his heavy drinking from his family."  </item>
+        <item> "I concur with the speaker in condemning what has been done."  </item>
+        <item> "The local war escalated into a major conflict."  </item>
+        <item> "Devising a fuel tank to constrain hydrogen has always been a challenge."  </item>
+        <item> "I can't contemplate what it would be like to be alone."  </item>
+        <item> "He has lived and worked in France almost continuously since 1961."  </item>
+        <item> "The witness statements contradict each other and the facts remain unclear."  </item>
+        <item> "Students are encouraged to contribute articles to the university magazine."  </item>
+        <item> "The pipes convey water to the fields."  </item>
+        <item> "The storm produced a copious amount of rain."  </item>
+        <item> "It's time to focus on the company's core business."  </item>
+        <item> "Higher levels of pollution have started to corrode pipes."  </item>
+        <item> "Although the machine looks cumbersome, it is actually easy to use."  </item>
+        <item> "Film Studies has been introduced into the curriculum as an option."  </item>
+        <item> "Collecting data is a painfully slow process."  </item>
+        <item> "The wood is treated with preservative to prevent decay."  </item>
+        <item> "He didn't deceive himself that he and Ruth could remain friends."  </item>
+        <item> "Historians are trying to decipher the meaning of the documents."  </item>
+        <item> "All four countries have adopted the declaration against hunting rare animals."  </item>
+        <item> "My initial reaction was to decline the offer."  </item>
+        <item> "Don't degrade yourself by answering him."  </item>
+        <item> "How do you demonstrate that the earth is round?"  </item>
+        <item> "Those who deny freedom to others hardly deserve it for themselves."  </item>
+        <item> "Surely it is an economic nonsense to deplete the world of natural resources."  </item>
+        <item> "Your paycheck will be automatically deposited into your account."  </item>
+        <item> "Experience of computers is highly desirable."  </item>
+        <item> "If you fly a lot on business, then you probably despise most airports."  </item>
+        <item> "I can detect signs of improvement in your thinking."  </item>
+        <item> " These measures are designed to deter an enemy attack."  </item>
+        <item> "Periodically the car may deviate from the road."  </item>
+        <item> "He tried to devise a foolproof plan for getting rid of termites."  </item>
+        <item> "He launched a bitter diatribe against the younger generation."  </item>
+        <item> "Let me digress for a moment and explain what had happened previously."  </item>
+        <item> "I am in a dilemma whether to do math or English."  </item>
+        <item> "We've seen our house diminish greatly/sharply/substantially in value over the last six months."  </item>
+        <item> "The low salary did not dispose him to accept the position."  </item>
+        <item> "You spend a disproportionate amount of your time on sport."  </item>
+        <item> "They tried to disrupt communications between the two headquarters."  </item>
+        <item> "He says it can distort bone structure, even cause heart problems."  </item>
+        <item> "He started to print his own posters to distribute abroad."  </item>
+        <item> "India is quite diverse, both politically and religiously."  </item>
+        <item> "The company should divert more resources into research."  </item>
+        <item> "A dynamic government is necessary to meet the demands of a changing society."  </item>
+        <item> "He passed the exam with ease."  </item>
+        <item> "Dolphins are incredibly graceful and efficient swimmers."  </item>
+        <item> "America wants to eliminate tariffs on items such as electronics."  </item>
+        <item> "In these countries, only the elite can afford an education for their children."  </item>
+
+    </string-array>
+
+    <string-array name="beginner_example3">
+
+        <item> "The sea is abundant in fish."  </item>
+        <item> "Each fall, leaves accumulate in our driveway."  </item>
+        <item> "The film is not an accurate portrayal of Stephen hawking's life."  </item>
+        <item> "These people are accustomed to hard work."  </item>
+        <item> "She was keen to acquire more advanced cooking skills."  </item>
+        <item> "She was adamant that she will not do her homework unless she gets her favorite candy."  </item>
+        <item> "There is adequate food for everybody"  </item>
+        <item> "She is sitting adjacent to him."  </item>
+        <item> "I adjusted the volume on the radio."  </item>
+        <item> "His height gives him an advantage in basketball."  </item>
+        <item> "My aunt advocates for women’s’ rights."  </item>
+        <item> "The match has been cancelled due to adverse weather conditions."  </item>
+        <item> "You can't aggregate wealth by wasting money"  </item>
+        <item> "Some children are much more aggressive than others."  </item>
+        <item> "You should allocate the same amount of time to each question."  </item>
+        <item> "Alternative herbal medicines are now winning greater acceptance among doctors."  </item>
+        <item> "He’s an amateur soccer player and is still learning the rules of the game."  </item>
+        <item> "Students have ambiguous feelings about their role in the world."  </item>
+        <item> "Only ambitious students get the best marks."  </item>
+        <item> "He tried to amend the situation by apologizing to me."  </item>
+        <item> "The hotel is centrally situated with ample free parking."  </item>
+        <item> "Her F grade is an anomaly, as she's never made anything except A's and B's before"  </item>
+        <item> "Your birthday is an annual event."  </item>
+        <item> "They love to antagonize each other by pulling their cheeks."  </item>
+        <item> "She's friendly and has a good attitude."  </item>
+        <item> "Women tend to attribute their success to external causes such as luck."  </item>
+        <item> "Flipping a coin is an arbitrary way to make a decision."  </item>
+        <item> "An arduous journey across miles of desert"  </item>
+        <item> "The medicine is used to assuage pain."  </item>
+        <item> "She is a good student, I think we can safely assume that she will pass the exam."  </item>
+        <item> "While searching for a way to augment the family income, she began making dolls."  </item>
+        <item> "A benefit of doing homework on Friday is that your weekend will be free."  </item>
+        <item> "There's no need to berate someone for making a mistake during the first day on the job"  </item>
+        <item> "The medal was bestowed upon her by the president."  </item>
+        <item> "I don't want to boast, but I can actually speak six languages."  </item>
+        <item> "If you boost her up, she can just reach the top of the shelf."  </item>
+        <item> "His brash answers annoyed the interviewers."  </item>
+        <item> "The meeting with her client was brief and to the point."  </item>
+        <item> "Mathison's brusque style tends to irritate colleagues."  </item>
+        <item> "The drivers behind him honked, and the cacophony grew louder."  </item>
+        <item> "I wish they would cease arguing."  </item>
+        <item> "She censured the way he behaves with her."  </item>
+        <item> "Evolution of bicycle in chronological order."  </item>
+        <item> "I didn’t understand the instructions, so I asked the teacher to clarify them."  </item>
+        <item> "The people on the street eventually coalesced into a group."  </item>
+        <item> "My younger sister coerced me into doing her chores by threating to beat me up if I wouldn't."  </item>
+        <item> "Before mountain climbing, you need to be cognizant of the risks."  </item>
+        <item> "The strength, and even survival, of individuals depends on the cohesion of the group."  </item>
+        <item> "The parade is scheduled to coincide with the city's 200th birthday."  </item>
+        <item> "The old building finally collapsed, leaving nothing but a pile of rubble."  </item>
+        <item> "It was predicted that a comet would collide with one of the planets."  </item>
+        <item> "The boss noticed her strong commitment to her work."  </item>
+        <item> "The Chinese community in my city is hosting a New Year celebration next week."  </item>
+        <item> "The sunglasses conceal her eyes."  </item>
+        <item> "He believes women should be paid as much as men, and I concur."  </item>
+        <item> "Conflicts in the workplace is not expected but it happens sometimes."  </item>
+        <item> "She tried to constrain herself from a cough."  </item>
+        <item> "He goes to the park every day to sit and contemplate."  </item>
+        <item> "My neighbors have been continuously blasting her music since last night."  </item>
+        <item> "My sister doesn't like being contradicted."  </item>
+        <item> "Does smoking contribute to lung cancer?"  </item>
+        <item> "They conveyed the goods by ship."  </item>
+        <item> "He sat in the front row and took copious notes during the lecture."  </item>
+        <item> "The earth has a core and a mantle around it."  </item>
+        <item> "The rust corroded the paint on my car."  </item>
+        <item> "Trying to carry many grocery bags at once is very cumbersome."  </item>
+        <item> "Languages are an essential part of the school curriculum."  </item>
+        <item> "The data from these graphs show that yearly temperatures are increasing."  </item>
+        <item> "Her body was already starting to decay."  </item>
+        <item> "You can't pass exams without studying, so don't deceive yourself."  </item>
+        <item> "Can anyone decipher his handwriting?"  </item>
+        <item> "Ancient people like to have a declaration before war."  </item>
+        <item> "She changed her mind and declined the company's offer."  </item>
+        <item> "Pollution has degraded air quality."  </item>
+        <item> "He is demonstrating how that robot works."  </item>
+        <item> "You can't deny that sleeping is the best way to relax."  </item>
+        <item> "I have had to deplete my bank account of most of my money to pay for the house furnishings."  </item>
+        <item> "I need to deposit five thousand dollars in my savings account."  </item>
+        <item> "She suddenly saw herself as a desirable young woman."  </item>
+        <item> "I despise early morning classes."  </item>
+        <item> "The police prevent and detect crime."  </item>
+        <item> "Some potential buyers will be deterred by the price."  </item>
+        <item> "I decided to deviate from my normal route home and took a shortcut."  </item>
+        <item> "The coach devised a plan for winning the game."  </item>
+        <item> "He launched into a long diatribe against his employee for being lazy."  </item>
+        <item> "The teacher digressed from the lecture to discuss the weather."  </item>
+        <item> "She faced a dilemma about whether to buy the red dress or the pink dress."  </item>
+        <item> "Time will not diminish our friendship."  </item>
+        <item> "They decided to dispose of much of their property."  </item>
+        <item> "There are a disproportionate number of girls in the class."  </item>
+        <item> "A stroke can disrupt the supply of oxygen to the brain."  </item>
+        <item> "The camera filter distorted the image."  </item>
+        <item> "We didn't understand how difficult it was to distribute a national paper."  </item>
+        <item> "New York is a very culturally/ethnically diverse city."  </item>
+        <item> "How can we divert her thoughts from her sad loss?"  </item>
+        <item> "She's young and dynamic and will be a great addition to the team."  </item>
+        <item> "The old couple lived a life of ease."  </item>
+        <item> "He was efficient at his job and well-thought-of by everyone."  </item>
+        <item> "Can we ever eliminate poverty from the world?"  </item>
+        <item> "Only the educational elite go to Oxford or Cambridge."  </item>
+
+
+    </string-array>
+
+
+</resources>

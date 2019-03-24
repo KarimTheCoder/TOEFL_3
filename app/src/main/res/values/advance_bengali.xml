@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+    <string-array name="advance_bengali">
+
+        <item> "নিপূণভাবে ব্যবহার করা"  </item>
+        <item> "চরমে তোলা"  </item>
+        <item> "মাপা"  </item>
+        <item> "ভালও নয় মন্দও নয় এমন"  </item>
+        <item> "উন্নতিসাধন করা"  </item>
+        <item> "পদ্ধতি"  </item>
+        <item> "দেশান্তরে যাইয়া বাস করা"  </item>
+        <item> "সর্বনিম্ন"  </item>
+        <item> "বিভ্রান্তিকর"  </item>
+        <item> "পরিবর্তন"  </item>
+        <item> "গোমড়া মুখ"  </item>
+        <item> "অবহেলাকারী"  </item>
+        <item> "উদাসীন"  </item>
+        <item> "মান্য করা"  </item>
+        <item> "অর্জন করা"  </item>
+        <item> "সুস্পষ্ট"  </item>
+        <item> "প্রতিদ্বন্দ্বী"  </item>
+        <item> "জুলুম করা"  </item>
+        <item> "উত্স"  </item>
+        <item> "উদাহরণ"  </item>
+        <item> "অর্থব্যয়ে সতর্ক"  </item>
+        <item> "অংশগ্রহণ করা""  </item>
+        <item> "পক্ষপাতপূর্ণ"  </item>
+        <item> "পরিমাণে স্বল্পতা"  </item>
+        <item> "শিখর"  </item>
+        <item> "প্রধান বা সবচেয়ে গুরুত্বপূর্ণ অংশ সম্পর্কিত না"  </item>
+        <item> "ছড়াইয়া পড়া"  </item>
+        <item> "অবিরত লাগিয়া থাকা"  </item>
+        <item> "সংসৃষ্ট হত্তয়া"  </item>
+        <item> "অগ্রগতির ধাপ"  </item>
+        <item> "ভোটগ্রহণ"  </item>
+        <item> "ক্ষমতাশালী"  </item>
+        <item> "প্রায়োগিক"  </item>
+        <item> "প্রশংসা করা"  </item>
+        <item> "অনুসরণ করা"  </item>
+        <item> "যথাযথ"  </item>
+        <item> "মর্যাদাপূর্ণ"  </item>
+        <item> "লক্ষণীয়ভাবে বিদ্যমান"  </item>
+        <item> "প্রাথমিক"  </item>
+        <item> "পূর্বে"  </item>
+        <item> "অগ্রসর হত্তয়া"  </item>
+        <item> "সন্তান"  </item>
+        <item> "প্রচার করা"  </item>
+        <item> "উন্নতিলাভ করা"  </item>
+        <item> "নৈকট্য"  </item>
+        <item> "ঝগড়া করা"  </item>
+        <item> "পরিসর"  </item>
+        <item> "মর্যাদাক্রম"  </item>
+        <item> "তীব্র তিরস্কার করা"  </item>
+        <item> "সারসংক্ষেপ প্রদান করা"  </item>
+        <item> "পিছনে চলে যাওয়া""  </item>
+        <item> "সুপারিশ করা"  </item>
+        <item> "সংশোধিত করা"  </item>
+        <item> "নিয়ন্ত্রিত করা"  </item>
+        <item> "শক্তিশালী করা"  </item>
+        <item> "প্রত্যাখ্যান করা"  </item>
+        <item> "মুক্ত করা"  </item>
+        <item> "নির্ভর করা"  </item>
+        <item> "অসন্তোষ প্রকাশ করা"  </item>
+        <item> "প্রয়োজন ঘটান"  </item>
+        <item> "ক্ষুব্ধ হত্তয়া"  </item>
+        <item> "পদত্যাগ করা"  </item>
+        <item> "প্রতিরোধ করা"  </item>
+        <item> "সমাধান করা"  </item>
+        <item> "সীমাবদ্ধ করা"  </item>
+        <item> "ধরিয়া রাখা"  </item>
+        <item> "ফিরাইয়া আনা"  </item>
+        <item> "পুনরূদ্ধার করা"  </item>
+        <item> "অলংকারপূর্ণ"  </item>
+        <item> "অনমনীয়"  </item>
+        <item> "পাক খাত্তয়া"  </item>
+        <item> "রক্ষা করা"  </item>
+        <item> "সূক্ষ্ম বিশ্লেষণ করা"  </item>
+        <item> "খণ্ড"  </item>
+        <item> "নির্বাচন করা"  </item>
+        <item> "অনুক্রম"  </item>
+        <item> "তীব্র"  </item>
+        <item> "অগভীর"  </item>
+        <item> "আশ্রয় দেত্তয়া"  </item>
+        <item> "সঙ্কুচিত করা"  </item>
+        <item> "গুরুত্বপূর্ণ"  </item>
+        <item> "উৎস"  </item>
+        <item> "বিরল"  </item>
+        <item> "উল্লেখ করা"  </item>
+        <item> "জল্পনা করা"  </item>
+        <item> "একাকী"  </item>
+        <item> "মলিন ত্ত বিষণ্ণ"  </item>
+        <item> "উপশম করা"  </item>
+        <item> "নোংরা"  </item>
+        <item> "স্থিতিশীল"  </item>
+        <item> "বদ্ধ"  </item>
+        <item> "কৌশল"  </item>
+        <item> "পরবর্তী"  </item>
+        <item> "বিকল্প"  </item>
+        <item> "সূক্ষ্ম"  </item>
+        <item> "যথেষ্ট"  </item>
+        <item> "সংক্ষেপ করা"  </item>
+        <item> "তত্ত্বাবধান করা"  </item>
+        <item> "প্রতিস্থাপন করা"  </item>
+        <item> "সন্দেহজনক"  </item>
+        <item> "বজায় রাখা"  </item>
+        <item> "প্রতীকসঙ্কেতিক"  </item>
+        <item> "বিশেষজ্ঞ"  </item>
+        <item> "প্রান্তিক"  </item>
+        <item> "সহ্য করা"  </item>
+        <item> "বদলি করা"  </item>
+        <item> "রূপান্তর"  </item>
+        <item> "স্বচ্ছ"  </item>
+        <item> "শিক্ষাদানের জন্য ফী"  </item>
+        <item> "নিজেকে নজরে না-আনা"  </item>
+        <item> "অক্ষত"  </item>
+        <item> "আশাবাদী"  </item>
+        <item> "অন্যায্য"  </item>
+        <item> "স্থির না থাকা"  </item>
+        <item> "বৈধ"  </item>
+        <item> "বিলুপ্ত করা"  </item>
+        <item> "বিভিন্ন করা"  </item>
+        <item> "রায়"  </item>
+        <item> "নিদর্শন"  </item>
+        <item> "শিশি"  </item>
+        <item> "নিন্দা করা"  </item>
+        <item> "বৃহদায়তন"  </item>
+        <item> "যখন"  </item>
+        <item> "সম্পূর্ণরূপে"  </item>
+        <item> "সুদূরপ্রসারী"  </item>
+        <item> "তাজা ভাব হারান"  </item>
+
+
+    </string-array>
+
+
+
+
+
+</resources>

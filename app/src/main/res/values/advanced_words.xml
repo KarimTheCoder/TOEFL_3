@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="advanced_words">
+
+        <item> "Manipulate"  </item>
+        <item> "Maximize"  </item>
+        <item> "Measure"  </item>
+        <item> "Mediocre"  </item>
+        <item> "Mend"  </item>
+        <item> "Method"  </item>
+        <item> "Migrate"  </item>
+        <item> "Minimum"  </item>
+        <item> "Misleading"  </item>
+        <item> "Modify"  </item>
+        <item> "Morose"  </item>
+        <item> "Negligent"  </item>
+        <item> "Nonchalant"  </item>
+        <item> "Obey"  </item>
+        <item> "Obtain"  </item>
+        <item> "Obvious"  </item>
+        <item> "Opponent"  </item>
+        <item> "Oppress"  </item>
+        <item> "Origin"  </item>
+        <item> "Paradigm"  </item>
+        <item> "Parsimonious"  </item>
+        <item> "Partake"  </item>
+        <item> "Partial"  </item>
+        <item> "Paucity"  </item>
+        <item> "Peak"  </item>
+        <item> "Peripheral"  </item>
+        <item> "Permeate"  </item>
+        <item> "Persist"  </item>
+        <item> "Pertain"  </item>
+        <item> "Phase"  </item>
+        <item> "Poll"  </item>
+        <item> "Potent"  </item>
+        <item> "Pragmatic"  </item>
+        <item> "Praise"  </item>
+        <item> "Precede"  </item>
+        <item> "Precise"  </item>
+        <item> "Prestigious"  </item>
+        <item> "Prevalent"  </item>
+        <item> "Primary"  </item>
+        <item> "Prior"  </item>
+        <item> "Proceed"  </item>
+        <item> "Progeny"  </item>
+        <item> "Promote"  </item>
+        <item> "Prosper"  </item>
+        <item> "Proximity"  </item>
+        <item> "Quarrel"  </item>
+        <item> "Range"  </item>
+        <item> "Rank"  </item>
+        <item> "Rebuke"  </item>
+        <item> "Recapitulate"  </item>
+        <item> "Recede"  </item>
+        <item> "Recommend"  </item>
+        <item> "Reform"  </item>
+        <item> "Regulate"  </item>
+        <item> "Reinforce"  </item>
+        <item> "Reject"  </item>
+        <item> "Release"  </item>
+        <item> "Rely"  </item>
+        <item> "Reproach"  </item>
+        <item> "Require"  </item>
+        <item> "Resent"  </item>
+        <item> "Resign"  </item>
+        <item> "Resist"  </item>
+        <item> "Resolve"  </item>
+        <item> "Restrict"  </item>
+        <item> "Retain"  </item>
+        <item> "Retract"  </item>
+        <item> "Retrieve"  </item>
+        <item> "Rhetorical"  </item>
+        <item> "Rigid"  </item>
+        <item> "Rotate"  </item>
+        <item> "Safeguard"  </item>
+        <item> "Scrutinize"  </item>
+        <item> "Section"  </item>
+        <item> "Select"  </item>
+        <item> "Sequence"  </item>
+        <item> "Severe"  </item>
+        <item> "Shallow"  </item>
+        <item> "Shelter"  </item>
+        <item> "Shrink"  </item>
+        <item> "Significant"  </item>
+        <item> "Source"  </item>
+        <item> "Sparse"  </item>
+        <item> "Specify"  </item>
+        <item> "Speculate"  </item>
+        <item> "Solitary"  </item>
+        <item> "Somber"  </item>
+        <item> "Soothe"  </item>
+        <item> "Squalid"  </item>
+        <item> "Stable"  </item>
+        <item> "Stagnant"  </item>
+        <item> "Strategy"  </item>
+        <item> "Subsequent"  </item>
+        <item> "Substitute"  </item>
+        <item> "Subtle"  </item>
+        <item> "Sufficient"  </item>
+        <item> "Summarize"  </item>
+        <item> "Supervise"  </item>
+        <item> "Supplant"  </item>
+        <item> "Suspicious"  </item>
+        <item> "Sustain"  </item>
+        <item> "Symbolic"  </item>
+        <item> "Technical"  </item>
+        <item> "Terminal"  </item>
+        <item> "Tolerate"  </item>
+        <item> "Transfer"  </item>
+        <item> "Transition"  </item>
+        <item> "Transparent"  </item>
+        <item> "Tuition"  </item>
+        <item> "Unobtrusive"  </item>
+        <item> "Unscathed"  </item>
+        <item> "Upbeat"  </item>
+        <item> "Unjust"  </item>
+        <item> "Vacillate"  </item>
+        <item> "Valid"  </item>
+        <item> "Vanish"  </item>
+        <item> "Vary"  </item>
+        <item> "Verdict"  </item>
+        <item> "Vestige"  </item>
+        <item> "Vial"  </item>
+        <item> "Vilify"  </item>
+        <item> "Voluminous"  </item>
+        <item> "Whereas"  </item>
+        <item> "Wholly"  </item>
+        <item> "Widespread"  </item>
+        <item> "Wilt"  </item>
+
+    </string-array>
+
+    <string-array name="advanced_translation">
+
+        <item> "To control someone or something"  </item>
+        <item> "To increase to the greatest possible size."  </item>
+        <item> "To find out the size, length, or amount of (something)"  </item>
+        <item> "Ordinary, average."  </item>
+        <item> "To fix"  </item>
+        <item> "A way of doing something"  </item>
+        <item> "To move from one place to another"  </item>
+        <item> "The smallest or lowest amount possible"  </item>
+        <item> "Giving the wrong idea"  </item>
+        <item> "To change"  </item>
+        <item> "Very sad or unhappy"  </item>
+        <item> "Lazy, neglectful"  </item>
+        <item> "Relaxed and calm in a way that shows that you do not care or are not worried about anything"  </item>
+        <item> "To follow orders or instructions"  </item>
+        <item> "To get"  </item>
+        <item> "Easily understood"  </item>
+        <item> "Someone on the opposite side for a game or contest"  </item>
+        <item> "To treat (a person or group of people) in a cruel or unfair way"  </item>
+        <item> "The source; where something began"  </item>
+        <item> "A typical example of something"  </item>
+        <item> "Very unwilling to spend money"  </item>
+        <item> "To join with others in doing something"  </item>
+        <item> "Preferring one option over others"  </item>
+        <item> "Something existing in very small amounts; scarcity."  </item>
+        <item> "The highest or most important point."  </item>
+        <item> "Not relating to the main or most important part"  </item>
+        <item> "To pass or spread through (something)"  </item>
+        <item> "To continue"  </item>
+        <item> "Relate"  </item>
+        <item> "A period or stage in a process"  </item>
+        <item> "A record of opinions or votes"  </item>
+        <item> "Powerful"  </item>
+        <item> "Practical, sensible"  </item>
+        <item> "To give approval or admiration"  </item>
+        <item> "To follow"  </item>
+        <item> "Exact"  </item>
+        <item> "Having a high reputation"  </item>
+        <item> "Widespread."  </item>
+        <item> "First; most important"  </item>
+        <item> "Previous or earlier"  </item>
+        <item> "To continue doing something"  </item>
+        <item> "A person's child or children"  </item>
+        <item> "To advertise"  </item>
+        <item> "To do well."  </item>
+        <item> "The state of being near"  </item>
+        <item> "Disagreement or fight"  </item>
+        <item> "The distance between two things, often the maximum and the minimum"  </item>
+        <item> "An official position or station."  </item>
+        <item> "To speak in an angry and critical way to (someone)"  </item>
+        <item> "To give a brief summary"  </item>
+        <item> "To move back or away "  </item>
+        <item> "To present someone with confidence and approval"  </item>
+        <item> "To make changes that improve something"  </item>
+        <item> "To set or adjust the amount, degree, or rate of (something)"  </item>
+        <item> "To strengthen with added support"  </item>
+        <item> "To say no to something that is offered"  </item>
+        <item> "To free; to allow to be known"  </item>
+        <item> "To depend on"  </item>
+        <item> "To express disapproval or disappointment"  </item>
+        <item> "To need for a specific purpose."  </item>
+        <item> "To feel bitterness or anger towards someone or something."  </item>
+        <item> "To give up one's office or position or to quit"  </item>
+        <item> "To withstand the effect of."  </item>
+        <item> "To solve"  </item>
+        <item> "To confine or keep within limits."  </item>
+        <item> "To continue to do something or keep something"  </item>
+        <item> "To pull back or in"  </item>
+        <item> "To get and bring back"  </item>
+        <item> "Used just for style or impact"  </item>
+        <item> "Not flexible, stiff or strict"  </item>
+        <item> "To move or turn in a circle"  </item>
+        <item> "Something that serves as protection or ensures safety"  </item>
+        <item> "To very carefully examine"  </item>
+        <item> "A part of the whole"  </item>
+        <item> "To choose"  </item>
+        <item> "Things that follow each other in a certain order"  </item>
+        <item> "Very bad, serious, or unpleasant"  </item>
+        <item> "Not deep"  </item>
+        <item> "To protect (someone) from danger, bad weather, etc"  </item>
+        <item> "To become smaller in amount, size, or value"  </item>
+        <item> "Large enough to be noticed or have an effect, very important"  </item>
+        <item> "A person, place, or thing where something was obtained"  </item>
+        <item> "Present only in small amounts"  </item>
+        <item> "To clearly indicate which one"  </item>
+        <item> "To form a theory without strong evidence."  </item>
+        <item> "All alone"  </item>
+        <item> "Very sad or serious"  </item>
+        <item> "To calm or comfort"  </item>
+        <item> "Very dirty and unpleasant"  </item>
+        <item> "Unlikely to change or fail"  </item>
+        <item> "Not active, changing, not flowing, or progressing"  </item>
+        <item> "A plan to reach a desired outcome"  </item>
+        <item> "Happening or coming after something else"  </item>
+        <item> "A person or thing acting in place of another"  </item>
+        <item> "Hard to notice or see"  </item>
+        <item> "Enough to serve a particular purpose"  </item>
+        <item> "To tell in or reduce to a short statement of the main points"  </item>
+        <item> "To be in charge of (someone or something)"  </item>
+        <item> "To take the place of (someone or something that is old or no longer used or accepted)"  </item>
+        <item> "Causing a feeling that something is wrong or that someone is behaving wrongly"  </item>
+        <item> "To provide what is needed for (something or someone) to exist, continue, etc"  </item>
+        <item> "Serving as a symbol"  </item>
+        <item> "The practical skills and methods used to do an activity such as an art, a craft, or a sport"  </item>
+        <item> "Situated at the end"  </item>
+        <item> "A situation or person, you accept them although you do not particularly like them"  </item>
+        <item> "To move from one place to another"  </item>
+        <item> "Changing from one state or condition to another"  </item>
+        <item> "See-through material"  </item>
+        <item> "The amount of money that you have to pay for being taught particular subjects, especially in a university, college, or private school"  </item>
+        <item> "Not easily noticed or do not draw attention to themselves"  </item>
+        <item> "After a dangerous experience, you have not been injured or harmed by it"  </item>
+        <item> "Cheerful and hopeful about a situation"  </item>
+        <item> "Unfair"  </item>
+        <item> "To be indecisive"  </item>
+        <item> "Fair or reasonable"  </item>
+        <item> "To disappear quickly"  </item>
+        <item> "To be different from something else in a group"  </item>
+        <item> "A judgment or decision"  </item>
+        <item> "A small trace of something that is disappearing or has already disappeared"  </item>
+        <item> "A very small glass or plastic container used for perfumes, medicines, etc"  </item>
+        <item> "To say or write very harsh and critical things about (someone or something)"  </item>
+        <item> "Very large"  </item>
+        <item> "On the contrary"  </item>
+        <item> "Completely"  </item>
+        <item> "Common over a wide area"  </item>
+        <item> "To become weak and tired"  </item>
+
+
+    </string-array>
+
+    <string-array name="advanced_grammar">
+
+
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Re·ject"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective "  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Conjunction"  </item>
+        <item> "Adverb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+
+
+
+    </string-array>
+
+    <string-array name="advanced_pronunciation">
+
+        <item> "Ma·nip·u·late"  </item>
+        <item> "Max·i·mize"  </item>
+        <item> "Meas·ure"  </item>
+        <item> "Me·di·o·cre"  </item>
+        <item> "Mend"  </item>
+        <item> "Meth·od"  </item>
+        <item> "Mi·grate"  </item>
+        <item> "Min·i·mum"  </item>
+        <item> "Mis·lead·ing"  </item>
+        <item> "Mod·i·fy"  </item>
+        <item> "Mo·rose"  </item>
+        <item> "Neg·li·gent"  </item>
+        <item> "Non·cha·lant"  </item>
+        <item> "O·bey"  </item>
+        <item> "Ob·tain"  </item>
+        <item> "Ob·vi·ous"  </item>
+        <item> "Op·po·nent"  </item>
+        <item> "Op·press"  </item>
+        <item> "Or·i·gin"  </item>
+        <item> "Par·a·digm"  </item>
+        <item> "Par·si·mo·ni·ous"  </item>
+        <item> "Par·take"  </item>
+        <item> "Par·tial"  </item>
+        <item> "Pau·ci·ty"  </item>
+        <item> "Peak1"  </item>
+        <item> "Pe·riph·er·al"  </item>
+        <item> "Per·me·ate"  </item>
+        <item> "Per·sist"  </item>
+        <item> "Per·tain"  </item>
+        <item> "Phase"  </item>
+        <item> "Poll"  </item>
+        <item> "Po·tent1"  </item>
+        <item> "Prag·mat·ic"  </item>
+        <item> "Praise"  </item>
+        <item> "Pre·cede"  </item>
+        <item> "Pre·cise"  </item>
+        <item> "Pres·tig·ious"  </item>
+        <item> "Prev·a·lent"  </item>
+        <item> "Pri·ma·ry"  </item>
+        <item> "Pri·or1"  </item>
+        <item> "Pro·ceed"  </item>
+        <item> "Prog·e·ny"  </item>
+        <item> "Pro·mote"  </item>
+        <item> "Pros·per"  </item>
+        <item> "Prox·im·i·ty"  </item>
+        <item> "Quar·rel1"  </item>
+        <item> "Range"  </item>
+        <item> "Rank1"  </item>
+        <item> "Re·buke"  </item>
+        <item> "Re·ca·pit·u·late"  </item>
+        <item> "Re·cede"  </item>
+        <item> "Rec·om·mend"  </item>
+        <item> "Re·form"  </item>
+        <item> "Reg·u·late"  </item>
+        <item> "Re·in·force"  </item>
+        <item> "Re·ject"  </item>
+        <item> "Re·lease"  </item>
+        <item> "Re·ly"  </item>
+        <item> "Re·proach"  </item>
+        <item> "Re·quire"  </item>
+        <item> "Re·sent"  </item>
+        <item> "Re·sign"  </item>
+        <item> "Re·sist"  </item>
+        <item> "Re·solve"  </item>
+        <item> "Re·strict"  </item>
+        <item> "Re·tain"  </item>
+        <item> "Re·tract"  </item>
+        <item> "Re·trieve"  </item>
+        <item> "Rhe·tor·i·cal"  </item>
+        <item> "Rig·id"  </item>
+        <item> "Ro·tate"  </item>
+        <item> "Safe·guard"  </item>
+        <item> "Scru·ti·nize"  </item>
+        <item> "Sec·tion"  </item>
+        <item> "Se·lect"  </item>
+        <item> "Se·quence"  </item>
+        <item> "Se·vere"  </item>
+        <item> "Shal·low"  </item>
+        <item> "Shel·ter"  </item>
+        <item> "Shrink"  </item>
+        <item> "Sig·nif·i·cant"  </item>
+        <item> "Source"  </item>
+        <item> "Sparse"  </item>
+        <item> "Spec·i·fy"  </item>
+        <item> "Spec·u·late"  </item>
+        <item> "Sol·i·tar·y"  </item>
+        <item> "Som·ber"  </item>
+        <item> "Soothe"  </item>
+        <item> "Squal·id"  </item>
+        <item> "Sta·ble1"  </item>
+        <item> "Stag·nant"  </item>
+        <item> "Strat·e·gy"  </item>
+        <item> "Sub·se·quent"  </item>
+        <item> "Sub·sti·tute"  </item>
+        <item> "Sub·tle"  </item>
+        <item> "Suf·fi·cient"  </item>
+        <item> "Sum·ma·rize"  </item>
+        <item> "Su·per·vise"  </item>
+        <item> "Sup·plant"  </item>
+        <item> "Sus·pi·cious"  </item>
+        <item> "Sus·tain"  </item>
+        <item> "Sym·bol·ic"  </item>
+        <item> "Tech·ni·cal"  </item>
+        <item> "Ter·mi·nal"  </item>
+        <item> "Tol·er·ate"  </item>
+        <item> "Trans·fer"  </item>
+        <item> "Tran·si·tion"  </item>
+        <item> "Trans·par·ent"  </item>
+        <item> "Tu·i·tion"  </item>
+        <item> "Un·ob·tru·sive"  </item>
+        <item> "Un·scathed"  </item>
+        <item> "Up·beat"  </item>
+        <item> "Un·just"  </item>
+        <item> "Vac·il·late"  </item>
+        <item> "Val·id"  </item>
+        <item> "Van·ish"  </item>
+        <item> "Var·y"  </item>
+        <item> "Ver·dict"  </item>
+        <item> "Ves·tige"  </item>
+        <item> "Vi·al"  </item>
+        <item> "Vil·i·fy"  </item>
+        <item> "Vo·lu·mi·nous"  </item>
+        <item> "Where·as"  </item>
+        <item> "Whol·ly"  </item>
+        <item> "Wide·spread"  </item>
+        <item> "Wilt"  </item>
+
+    </string-array>
+
+    <string-array name="advanced_example1">
+
+        <item> "He tried to manipulate the results of the election."  </item>
+        <item> "The store’s goal this year is to maximize its profit."  </item>
+        <item> "Measure the distance between the two points."  </item>
+        <item> "The meal the chef made was only mediocre."  </item>
+        <item> "My mother will mend the hole in my shirt."  </item>
+        <item> "Her method for making bread takes three days."  </item>
+        <item> "Every fall, the geese migrate to Florida."  </item>
+        <item> "You need to get a minimum of 70% on the test to pass the class."  </item>
+        <item> "The advertisement for the weight loss pills is very misleading since studies have shown they’re ineffective."  </item>
+        <item> "I need to modify my style so it looks more professional."  </item>
+        <item> "The boy was morose after hearing he didn’t make the football team."  </item>
+        <item> "The negligent babysitter invited her friends over while the children were upstairs."  </item>
+        <item> "I was hurt when my friend greeted me so nonchalantly."  </item>
+        <item> "My dog always obeys me when I ask her to sit."  </item>
+        <item> "The spy obtained the secret codes we need."  </item>
+        <item> "The large poster of Michael Jackson over her bed made it obvious who her favorite singer was."  </item>
+        <item> "She had to contest against a very strong opponent for the championship."  </item>
+        <item> "For the past ten generations the royal family has oppressed the peasants by keeping them in poverty."  </item>
+        <item> "The explorers are trying to find the origin of the Nile."  </item>
+        <item> "This work of art is a paradigm of the period; you’ll see many examples of it in the museum."  </item>
+        <item> "All this, together with a parsimonious outlook on life, brought him great wealth."  </item>
+        <item> "My leg was feeling much better, so I decided to partake in the soccer match."  </item>
+        <item> "We can get strawberry ice cream, but I’m actually more partial to chocolate."  </item>
+        <item> "There is a paucity of information on the ingredients of many cosmetics."  </item>
+        <item> "At the peak of its popularity in the late nineties, the band sold ten million albums a year."  </item>
+        <item> "There are some peripheral fights going on at the outdoor concert."  </item>
+        <item> "Eventually, the water will permeate through the surrounding concrete."  </item>
+        <item> "I may have lost my last six games, but I will continue to persist trying to win."  </item>
+        <item> "How does your question pertain to the lecture?"  </item>
+        <item> "In high school, I went through a phase where I only wore black clothes."  </item>
+        <item> "The polls show that my candidate is going to win the election."  </item>
+        <item> "Only take one sleeping pill since they’re very potent."  </item>
+        <item> "Your boyfriend is too dramatic. I think you need a more pragmatic man."  </item>
+        <item> "Praise makes good men better, and bad men worse."  </item>
+        <item> "The flower girls preceded the bride when they walked down the aisle."  </item>
+        <item> "When collecting data, it’s important that your measurements are very precise."  </item>
+        <item> "Harvard is one of the most prestigious colleges in the United States."  </item>
+        <item> "If more people don’t start washing their hands, disease will become more prevalent."  </item>
+        <item> "The Red Cross's primary concern is to preserve and protect human life."  </item>
+        <item> "Prior to becoming a teacher, Elena worked as a book editor."  </item>
+        <item> "I’m sorry for interrupting; please proceed with your speech."  </item>
+        <item> "He appeared, surrounded by his numerous progeny."  </item>
+        <item> "I’m promoting this new indie movie so that more people will buy tickets to it."  </item>
+        <item> "The high street banks continue to prosper."  </item>
+        <item> "The twins hated to be apart, so they bought houses in close proximity to each other."  </item>
+        <item> "Nina and her boyfriend always quarrel over money."  </item>
+        <item> "Can I interest you in our new range of kitchen fittings, madam?"  </item>
+        <item> "Archibald was promoted to the rank of first captain."  </item>
+        <item> "Even one minute's lateness would earn a stern rebuke."  </item>
+        <item> "Let's just recapitulate the essential points."  </item>
+        <item> "Two days after the flood, the seawater finally began to recede from our house."  </item>
+        <item> "I need to ask Mr. Smith if he’ll recommend me for this leadership position."  </item>
+        <item> "Melanie’s father is in charge of reforming to school system."  </item>
+        <item> "You can regulate the temperature in the house by adjusting the thermostat."  </item>
+        <item> "Eventually, they had to reinforce the walls with exterior beams."  </item>
+        <item> "Lydia rejected my invitation to the homecoming dance."  </item>
+        <item> "The CEO decided to release the company’s profits from last year."  </item>
+        <item> "I rely on coffee to get through my mornings."  </item>
+        <item> "She is quick to reproach anyone who doesn't live up to her own high standards."  </item>
+        <item> "The toy requires four batteries, which are not included"  </item>
+        <item> "I’ve always resented my sister because she is my mother’s favorite child."  </item>
+        <item> "Due to his declining health, the mayor decided to resign from office."  </item>
+        <item> "Resist the impulse to have ice cream for breakfast."  </item>
+        <item> "His speech did nothing to resolve doubts about the company's future."  </item>
+        <item> "My doctor told me to restrict myself to one glass of wine a day."  </item>
+        <item> "I’ve decided to retain my normal hairstyle."  </item>
+        <item> "I felt calmer after the lion retracted its claws."  </item>
+        <item> "Alexis got out of the car to retrieve the ball her little brother had thrown."  </item>
+        <item> "You aren’t expected to actually answer rhetorical questions."  </item>
+        <item> "The boys’ father was happy to see the base of the treehouse was rigid and sturdy."  </item>
+        <item> "Rotate the sculpture so I can see the other side."  </item>
+        <item> "A retirement fund is one way to safeguard your finances for the future."  </item>
+        <item> "The judges were looking for perfection, so they scrutinized every entry."  </item>
+        <item> "The teacher divided the class and took one section to the library and left the other to write an article."  </item>
+        <item> "She lets her son select his own Christmas present."  </item>
+        <item> "Librarians need to know how order books in the correct sequence."  </item>
+        <item> "The robbers suffered severe consequences for stealing."  </item>
+        <item> "You don’t need to worry about getting your dress wet. The water is very shallow here."  </item>
+        <item> "The empty barn gave the men shelter during the storm."  </item>
+        <item> "Hopefully this cream will cause my scar to shrink."  </item>
+        <item> "The Gettysburg Address was a significant event during the Civil War."  </item>
+        <item> "You shouldn’t use Wikipedia as a source when writing school papers."  </item>
+        <item> "The farm was almost empty; there were just a few sparse trees here and there."  </item>
+        <item> "You need to specify which size shirt you want before I can order it."  </item>
+        <item> "My sister loves to speculate on the private lives of celebrities."  </item>
+        <item> "The hermit lives a solitary existence deep in the mountains."  </item>
+        <item> "After losing the competition, the chess players were very somber."  </item>
+        <item> "The mother sang a lullaby to soothe her crying baby."  </item>
+        <item> "The shelter was squalid and overcrowded."  </item>
+        <item> "We’re lucky to live in a country with such a stable government."  </item>
+        <item> "With few new jobs created, the economy has remained stagnant for the past five years."  </item>
+        <item> "He has failed to work out a coherent strategy for modernizing the service."  </item>
+        <item> "The first king was a good ruler, but subsequent kings have all been corrupt."  </item>
+        <item> "If you don’t have sugar, honey makes a good substitute for this recipe."  </item>
+        <item> "Maya’s perfume was very subtle; you had to get close to her to smell it."  </item>
+        <item> "Make sure you have sufficient food for the camping trip."  </item>
+        <item> "The class didn’t have time to read the book, so the professor summarized it for them."  </item>
+        <item> "My dad didn’t think we were old enough to build the fort on our own, so he supervised us."  </item>
+        <item> "The king was supplanted by his treacherous younger brother who locked him in the dungeon."  </item>
+        <item> "The couple became suspicious when they saw strange men removing their neighbor’s expensive electronics during the night."  </item>
+        <item> "I stopped trying to sustain the friendship after he made fun of how I looked."  </item>
+        <item> "A cross is symbolic of Christianity."  </item>
+        <item> "The laptop manual is full of technical terms only a computer expert can understand."  </item>
+        <item> "The car has reached its terminal speed and can run faster no longer."  </item>
+        <item> "I tolerate the rude man since he is my husband’s best friend."  </item>
+        <item> "Ben’s work is going to transfer him from Chicago to Detroit."  </item>
+        <item> "The health-care system is in transition at the moment."  </item>
+        <item> "The glass vase is completely transparent."  </item>
+        <item> "The courses will give the beginner personal tuition in all types of outdoor photography."  </item>
+        <item> "The prince’s bodyguards had mastered the art of being unobtrusive."  </item>
+        <item> "Ian was lucky to walk away from the car crash unscathed."  </item>
+        <item> "Even when she’s having a bad day, my mom always has an upbeat attitude."  </item>
+        <item> "Since I tried my hardest on the exam, I felt my teacher’s criticism of me was unjust."  </item>
+        <item> "She vacillated between the two dresses before finally deciding to wear the red dress."  </item>
+        <item> "The soldiers had valid concerns about the battles they’d be facing."  </item>
+        <item> "The plane vanished behind the clouds."  </item>
+        <item> "Quantities will vary according to how many servings of soup you want to prepare."  </item>
+        <item> "The jury delivered a guilty verdict."  </item>
+        <item> "There's not a vestige of truth in the witness's statement."  </item>
+        <item> "The chemist carefully filled the vial with the bubbling solution."  </item>
+        <item> "Mark was vilified by his angry ex-girlfriend."  </item>
+        <item> "The puffy wedding dress had voluminous sleeves."  </item>
+        <item> "I always save my money whereas my brother is constantly in debt."  </item>
+        <item> "She had acted in ways that he found wholly admirable."  </item>
+        <item> "There is widespread poverty across that country."  </item>
+        <item> "Cut flowers will soon wilt without water."  </item>
+
+    </string-array>
+
+    <string-array name="advanced_example2">
+
+        <item> "They managed to manipulate us into agreeing to help."  </item>
+        <item> "The aim was to maximize the machine's productive capacity."  </item>
+        <item> "I'm trying to measure the outflow of water/sewage from that pipe."  </item>
+        <item> "Parents don't want their children going to mediocre schools."  </item>
+        <item> "You'd better mend that hole before the whole sweater starts to unravel."  </item>
+        <item> "The professor has devised a new method of teaching foreign languages."  </item>
+        <item> "These animals migrate annually in search of food."  </item>
+        <item> "You must get a minimum of 40 questions right to pass the examination."  </item>
+        <item> "The article was misleading, and the newspaper has apologized."  </item>
+        <item> "Adverbs are used to modify verbs and adjectives."  </item>
+        <item> "Since the accident she's been morose and moody."  </item>
+        <item> "The judge said that the teacher had been negligent in allowing the children to swim in dangerous water."  </item>
+        <item> "Clark's mother is nonchalant about her role in her son's latest work."  </item>
+        <item> "With careful training, a dog will obey its master completely."  </item>
+        <item> "The police are trying to obtain a more accurate picture of crime levels."  </item>
+        <item> "It's obvious from what she said that something is wrong."  </item>
+        <item> "Some players see injuring their opponent as a legitimate tactic."  </item>
+        <item> "You mustn't use force to bully and oppress the weak."  </item>
+        <item> "There is widespread discrimination against doctors of Asian origin."  </item>
+        <item> "He had become the paradigm of the successful man."  </item>
+        <item> "At home he was churlish, parsimonious and cruel to his daughter."  </item>
+        <item> "They were happy to partake of our feast, but not to share our company."  </item>
+        <item> "I'm rather partial to red wine."  </item>
+        <item> "The product was good but there was a paucity of buyers."  </item>
+        <item> "The mountain's snow-white peak was incandescent against the blue sky."  </item>
+        <item> "The romance is peripheral to the main plot of the movie."  </item>
+        <item> "Money values permeate every aspect of our existence."  </item>
+        <item> "Why do you persist in blaming yourself for what happened?"  </item>
+        <item> "The question didn't pertain to me; it related to him."  </item>
+        <item> "The project is only in the initial phase as yet, but it's looking quite promising."  </item>
+        <item> "The poll showed that 80% of the population supported regional self-government."  </item>
+        <item> "Beauty is potent, but money is more potent."  </item>
+        <item> "In business, the pragmatic approach to problems is often more successful than an idealistic one."  </item>
+        <item> "She got the praise for the job but he did all the spadework."  </item>
+        <item> "Agricultural development simply must precede economic development."  </item>
+        <item> "I don't know the precise meaning of the word 'gleaned'."  </item>
+        <item> "The company won a prestigious contract for work on Europe's tallest building."  </item>
+        <item> "This condition is more prevalent in women than in men."  </item>
+        <item> "The primary purpose of education is not to teach you to earn your bread, but to make every mouthful sweet."  </item>
+        <item> "The course required no prior knowledge of Spanish."  </item>
+        <item> "We're not sure whether we still want to proceed with the sale."  </item>
+        <item> "The salmons' progeny will be large enough to catch by next summer."  </item>
+        <item> "We need to promote an open exchange of ideas and information."  </item>
+        <item> "Highly motivated and highly skilled individuals will prosper in this environment."  </item>
+        <item> "The site is in close proximity to motorways and an airport."  </item>
+        <item> "The quarrel resulted in his mother leaving the house."  </item>
+        <item> "There will be tax increases on a wide range of goods and services."  </item>
+        <item> "Glory, honour, wealth, and rank, such things are nothing but shadows"  </item>
+        <item> "He had to put up with a smart rebuke from the teacher."  </item>
+        <item> "To understand why this is so let us recapitulate for a moment."  </item>
+        <item> "The mountain peaks recede into the distance as one leaves the shore."  </item>
+        <item> "Can you recommend a classmate who can take up the job?"  </item>
+        <item> "The economic reform brought about great change in the lives of the common people."  </item>
+        <item> "Police can invoke the law of trespass to regulate access to these places."  </item>
+        <item> "The UN has undertaken to reinforce its military presence along the borders."  </item>
+        <item> "Never reject an idea, dream or goal because it will be hard work. Success rarely comes without it."  </item>
+        <item> "The terrorists will only release their captives if they get what they want."  </item>
+        <item> "As babies, we rely entirely on others for food."  </item>
+        <item> "His behaviour throughout this affair has been beyond reproach."  </item>
+        <item> "Please telephone this number if you require any further information."  </item>
+        <item> "I resent it that my job is starting to encroach on my family life."  </item>
+        <item> "The president will have to resign for being involved in a political scandal."  </item>
+        <item> "At that time the government was unwilling to resist the foreign invasion."  </item>
+        <item> "The brothers finally resolved their conflict."  </item>
+        <item> "They want to restrict the availability of abortion."  </item>
+        <item> "The sum of behaviour is to retain a man's own dignity, without intruding upon the liberty of others."  </item>
+        <item> "Torn muscles retract, and lose strength, structure, and tightness."  </item>
+        <item> "The men were trying to retrieve weapons left when the army abandoned the island."  </item>
+        <item> "She ended her speech with a rhetorical flourish."  </item>
+        <item> "She maintained rigid control over her emotional and sexual life."  </item>
+        <item> "Rotate it slowly from the horizontal into a vertical position."  </item>
+        <item> "They will press for international action to safeguard the ozone layer."  </item>
+        <item> "Her purpose was to scrutinize his features to see if he was an honest man."  </item>
+        <item> "One section of the class was reading and the other section was writing."  </item>
+        <item> "Come and help me select a good place for our camp."  </item>
+        <item> "He showed a full understanding of the sequence of events."  </item>
+        <item> "She needed speech therapy after she suffered severe head injuries in a car accident."  </item>
+        <item> "He got in at the shallow end of the swimming pool."  </item>
+        <item> "The bomb shelter has concrete walls that are three metres thick."  </item>
+        <item> "We must not shrink from the legitimate use of force if we are to remain credible."  </item>
+        <item> "A small but significant number of 11-year-olds are illiterate."  </item>
+        <item> "I verified the source from which I had that information."  </item>
+        <item> "The information available on the subject is sparse."  </item>
+        <item> "She did not specify precisely how many people were involved in the incident."  </item>
+        <item> "It would be unfair to Debby's family to speculate on the reasons for her suicide."  </item>
+        <item> "A solitary man, it was perhaps fitting that he should have died alone."  </item>
+        <item> "His expression was somber as he listened to the report of the accident."  </item>
+        <item> "Music has charms to soothe a savage breast, to soften rocks or bend a knotted oak."  </item>
+        <item> "Many prisons, even today, are overcrowded and squalid places."  </item>
+        <item> "The situation in the country has remained relatively stable for a few months now."  </item>
+        <item> "Mosquitoes breed in stagnant pools of water."  </item>
+        <item> "Their overall strategy is quite good, but one or two of the details could be improved."  </item>
+        <item> "Those concerns were overshadowed by subsequent events."  </item>
+        <item> "Tinted photographs were an early substitute for colour."  </item>
+        <item> "Her conversation sparkled with her own subtle blend of wit and charm."  </item>
+        <item> " Cheap goods are available, but not in sufficient quantities to satisfy demand."  </item>
+        <item> "I'll just summarize the main points of the argument in a few words if I may."  </item>
+        <item> "The school staff are expected to supervise school meals."  </item>
+        <item> "He might supplant Jones before the year is out."  </item>
+        <item> "I was becoming increasingly suspicious of his motives."  </item>
+        <item> "I only had a little chocolate to sustain me on my walk."  </item>
+        <item> "The clock in the painting is a symbolic representation of the passage of time."  </item>
+        <item> "The film's director hired a real police officer as a technical consultant."  </item>
+        <item> "He worked the bus terminal for a few days until they chased him."  </item>
+        <item> "The president announced that the country would not tolerate foreign aggression."  </item>
+        <item> "He intends to transfer the property to his daughter."  </item>
+        <item> "We need to ensure a smooth transition between the old system and the new one."  </item>
+        <item> "The water is so transparent that we can see the fishes swimming."  </item>
+        <item> "The exam results demonstrated the effectiveness of personal tuition."  </item>
+        <item> "The overall facility is quietness and staff are trained to be unobtrusive."  </item>
+        <item> "The government was relatively unscathed by the scandal."  </item>
+        <item> "She's a very jolly, upbeat sort of a person."  </item>
+        <item> "It is unjust that a privileged few should continue to accumulate wealth."  </item>
+        <item> "The earthquake caused the entire house to vacillate."  </item>
+        <item> "Your credit card is no longer valid."  </item>
+        <item> "We watched the building vanish under a mantle of thick grey smoke as the fire swiftly moved through it."  </item>
+        <item> "Prices may vary so it's well worth shopping around before you buy."  </item>
+        <item> "The response to the jury's verdict was one of outrage."  </item>
+        <item> "We represent the last vestige of what made this nation great — hard work."  </item>
+        <item> "He handed Reitsch a vial of poison for herself and one for Greim."  </item>
+        <item> "Why is he always trying to vilify my reputation?"  </item>
+        <item> "There is voluminous literature on modernism and post-modernism."  </item>
+        <item> "Wise men love truth, whereas fools shun it."  </item>
+        <item> "He was completely/totally/wholly unprepared for what he saw."  </item>
+        <item> "There is widespread prejudice against workers over 45."  </item>
+        <item> "After only an hour's walking they were beginning to wilt in the heat."  </item>
+
+    </string-array>
+
+    <string-array name="advanced_example3">
+
+        <item> "He quickly learned how to manipulate the controls of a plane."  </item>
+        <item> "I rearranged the furniture to maximize the space in my small apartment."  </item>
+        <item> "By measuring the tree, I found it was 32 inches wide."  </item>
+        <item> "I think the book I'm reading is pretty mediocre and difficult to read."  </item>
+        <item> "The town needs to mend this road."  </item>
+        <item> "Speech is the fastest method of communication between people."  </item>
+        <item> "Mexican farm workers migrate into the US each year to find work at harvest time."  </item>
+        <item> "Raising the minimum wage would ratchet up real incomes in general."  </item>
+        <item> "Judging by appearances can be misleading."  </item>
+        <item> "He modified the recipe by using butter instead of oil."  </item>
+        <item> " Some people become morose and depressed when they first retire."  </item>
+        <item> "It is negligent to use phone while driving which might cause serious accidents."  </item>
+        <item> "Messi was surprisingly nonchalant about winning the award."  </item>
+        <item> "Soldiers are expected to obey orders without questioning them."  </item>
+        <item> "Where can I obtain a copy of her latest book?"  </item>
+        <item> "The obvious way of reducing pollution is to use cars less."  </item>
+        <item> "The soccer player blocked his opponent’s shot at the goal."  </item>
+        <item> "You mustn't use force to bully and oppress the weak."  </item>
+        <item> "Do you know the origin of wearing costumes on Halloween?"  </item>
+        <item> "The war was a paradigm of the evil and destructive side of human nature."  </item>
+        <item> "The parsimonious woman doesn't want to donate any money to charity."  </item>
+        <item> "She decided to partake in drinking a little wine with him."  </item>
+        <item> "I'm very partial to sweet foods."  </item>
+        <item> "During the drought, the town had a paucity of fresh water."  </item>
+        <item> "Winning the championship was the peak of his career."  </item>
+        <item> "Peripheral devices of a computer such as mouse and keyboard"  </item>
+        <item> "Let the maple syrup permeate your waffles before eating them."  </item>
+        <item> "He had turned her down for a date before, but she persisted and asked him again."  </item>
+        <item> "Only children often pertain well to adults."  </item>
+        <item> "The wedding marked the beginning of a new phase in Emma's life."  </item>
+        <item> "The poll gave a popular approval rating of 39% for the President."  </item>
+        <item> "The cash bonus provides a potent incentive to workers."  </item>
+        <item> "He is a pragmatic dreamer, a person with an original but attainable vision."  </item>
+        <item> "The book is the best I’ve ever read; I can’t praise it enough."  </item>
+        <item> "She is being preceded by an unknown man in the street."  </item>
+        <item> "Be sure to take precise measurements before you cut the cloth."  </item>
+        <item> "The young students graduated from a prestigious university."  </item>
+        <item> "Watching cartoon is more prevalent among young children."  </item>
+        <item> "Sara’s primary goal in life is to become a doctor."  </item>
+        <item> "It is important to prepare the soil prior to planting."  </item>
+        <item> "The policewoman gestured for us to proceed."  </item>
+        <item> "The dog’s progeny all have yellow fur."  </item>
+        <item> "They hired a fitness trainer to promote their healthy new yogurt."  </item>
+        <item> "Dave hopes his new business will prosper and make him a millionaire."  </item>
+        <item> "Their house is in close proximity to ours."  </item>
+        <item> "I had a quarrel with my flat-mate about who should do the housework."  </item>
+        <item> "This material is available in a huge range of colours."  </item>
+        <item> "You can't expect a rank beginner like her to know all the rules of the game."  </item>
+        <item> "After staying out too late, Grace received a rebuke from her parents."  </item>
+        <item> "At the end of his speech, the politician made sure to recapitulate her main points."  </item>
+        <item> "He had put on weight, and his hairline was beginning to recede."  </item>
+        <item> "What would you recommend for removing ink stains?"  </item>
+        <item> "The program is designed to help former gang members who are trying to reform."  </item>
+        <item> "Ben needs to regulate how much he eats in order to stay at a healthy weight."  </item>
+        <item> "The builders reinforced the house’s concrete frame with steel rods."  </item>
+        <item> "She rejected him because he was a foreigner."  </item>
+        <item> "The animal was released from its cage into the wild."  </item>
+        <item> "Throughout life, we rely on small groups of people for love, admiration, respect, moral support, and help."  </item>
+        <item> "The coach reproached the referee for giving a wrong foul."  </item>
+        <item> "We require water and food to stay alive."  </item>
+        <item> "He resented his boss for making him work late and yelling at him for little mistakes."  </item>
+        <item> "In all seriousness, if Tom does resign, a lot of other people will start leaving too."  </item>
+        <item> "I know I shouldn't have any more cake, but I can't resist."  </item>
+        <item> "She resolved to quit smoking."  </item>
+        <item> "Her eye problem restricts her reading."  </item>
+        <item> "If you want to retain youthful vigor, you have to take regular exercise."  </item>
+        <item> "The wheels retract after the aircraft takes off."  </item>
+        <item> "Many archaeological relics were retrieved from the site."  </item>
+        <item> "Her queries were rhetorical, and best ignored."  </item>
+        <item> "He went absolutely rigid with shock."  </item>
+        <item> "The propeller rotates around a central point."  </item>
+        <item> "Keeping your hands clean is a safeguard against disease."  </item>
+        <item> "You should scrutinize how you spend money to save for the future."  </item>
+        <item> "This section of the stadium dressed completely in red."  </item>
+        <item> "John selected a blue suit to wear to the wedding."  </item>
+        <item> "A cat's growth in sequence."  </item>
+        <item> "The storm caused severe damage to the roof."  </item>
+        <item> "The water gets quite shallow towards the shore."  </item>
+        <item> "The organization provides food and shelter for homeless people."  </item>
+        <item> "Your sweater will shrink if you wash it at too high a temperature."  </item>
+        <item> "She won a significant amount of money by gambling."  </item>
+        <item> "Friendship is both a source of pleasure and a component of good health."  </item>
+        <item> "Her pink scalp gleamed through her sparse hair."  </item>
+        <item> "She agreed to the terms specified in the contract to get the loan."  </item>
+        <item> "The reader can speculate what will happen next."  </item>
+        <item> "She took a solitary walk on the beach."  </item>
+        <item> "I find the cold rainy weather somber."  </item>
+        <item> "Take a warm bath to soothe tense, tired muscles."  </item>
+        <item> "They live in a squalid hut in the poorest part of the village."  </item>
+        <item> "Children need to be raised in a stable environment."  </item>
+        <item> "Few fish survive in the stagnant waters of the lake."  </item>
+        <item> "The football team will need a good strategy to win the game tomorrow."  </item>
+        <item> "His illness was subsequent to his wife's death."  </item>
+        <item> "There is no substitute for hard work. First in, last out."  </item>
+        <item> "Ignoring was her subtle way of telling him to mind his own business."  </item>
+        <item> "A energetic walk is sufficient to raise your heart rate."  </item>
+        <item> "I would like to take a moment to summarize the facts that is presented in the article."  </item>
+        <item> "She is not there to teach, but merely to supervise the children."  </item>
+        <item> "The steam engine began to supplant the muscular power of men and animals."  </item>
+        <item> "We were instructed to report any suspicious activity in the neighborhood."  </item>
+        <item> "How long will you sustain the rudeness of your boss?"  </item>
+        <item> "The dove is symbolic of peace."  </item>
+        <item> "If you have any problems with your new computer, we offer 24-hour technical support."  </item>
+        <item> "Everyone on the bus must get off at the terminal stop."  </item>
+        <item> "The teacher cannot tolerate sleeping on the class."  </item>
+        <item> "Please transfer the money to my account."  </item>
+        <item> "The transition from student to employee can often take awhile to get used to."  </item>
+        <item> "The insect's wings are almost transparent."  </item>
+        <item> "College tuition prices have gone up in recent decades."  </item>
+        <item> "He was so quiet and unobtrusive that you would hardly know he was there!"  </item>
+        <item> "All climber was rescued Unscathed."  </item>
+        <item> "The upbeat jazz I listen to in the kitchen makes my food come alive."  </item>
+        <item> "It is unjust and unlawful to make your employee work for long hours and late."  </item>
+        <item> "She was decisive and she did not vacillate, and once committed she intended to win."  </item>
+        <item> "Do you have valid reasons for your absence?"  </item>
+        <item> "Dinosaurs vanished from the face of the earth millions of years ago."  </item>
+        <item> "I try to vary my diet by eating different kinds of foods."  </item>
+        <item> "In the case of an adverse verdict, the company could stand to lose millions."  </item>
+        <item> "The empty castle still had a few vestiges of its former wealth."  </item>
+        <item> "She knew the minute the vial was opened because the aroma was very strong."  </item>
+        <item> "Those girls always vilified behind her back."  </item>
+        <item> "Her voluminous silk dress billowed out behind her."  </item>
+        <item> "He must be about sixty, whereas his wife looks about thirty."  </item>
+        <item> "The monk is wholly devoted to his faith."  </item>
+        <item> "There is widespread increase in the student loans."  </item>
+        <item> "Plants will wilt if you don’t water them regularly."  </item>
+
+    </string-array>
+
+
+
+
+</resources>

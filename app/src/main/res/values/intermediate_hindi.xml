@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <string-array name="intermediate_hindi">
+
+
+        <item> "अर्र्थकलाकला का धनी (arrthakalaakala ka dhanee)"  </item>
+        <item> "ज़ोर देना (zor dena)"  </item>
+        <item> "सहना (sahana)"  </item>
+        <item> "सुधारना (sudhaarana)"  </item>
+        <item> "प्रतीक (prateek)"  </item>
+        <item> "बराबर (baraabar)"  </item>
+        <item> "ग़लत (galat)"  </item>
+        <item> "मूल्यांकन करना (moolyaankan karana)"  </item>
+        <item> "बचनाbachana"  </item>
+        <item> "अपवंचन करना (apavanchan karana)"  </item>
+        <item> "सबूत (saboot)"  </item>
+        <item> "विकसित करना (vikasit karana)"  </item>
+        <item> "अनुकरणीय (anukaraneey)"  </item>
+        <item> "वर्जित करना (varjit karana)"  </item>
+        <item> "विशिष्ट (vishisht)"  </item>
+        <item> "विस्तार (vistaar)"  </item>
+        <item> "विशेषज्ञता (visheshagyata)"  </item>
+        <item> "शोषण, अनुचित लाभ उठाना (shoshan, anuchit laabh uthaana)"  </item>
+        <item> "अननावत करना (ananaavat karana)"  </item>
+        <item> "विस्तार (vistaar)"  </item>
+        <item> "निष्कर्षण करना / निष्कर्ष (nishkarshan karana / nishkarsh)"  </item>
+        <item> "सूखा (sookha)"  </item>
+        <item> "संभव (sambhav)"  </item>
+        <item> "सीमित (seemit)"  </item>
+        <item> "दोष (dosh)"  </item>
+        <item> "अस्थिर रूप से अधिक या कम होना (asthir roop se adhik ya kam hona)"  </item>
+        <item> "किरण केंद्र (kiran kendr)"  </item>
+        <item> "मज़बूत करना (mazaboot karana)"  </item>
+        <item> "ढांचा (dhaancha)"  </item>
+        <item> "महत्वपूर्ण नहीं (mahatvapoorn nahin)"  </item>
+        <item> "कार्य करना (kaary karana)"  </item>
+        <item> "मौलिक (maulik)"  </item>
+        <item> "दरार (daraar)"  </item>
+        <item> "विकृत (vikrt)"  </item>
+        <item> "उत्पन्न करना (utpann karana)"  </item>
+        <item> "आडम्बरपूर्ण (aadambarapoorn)"  </item>
+        <item> "साधारण (saadhaaran)"  </item>
+        <item> "बेतरतीब (betarateeb)"  </item>
+        <item> "कठोर (kathor)"  </item>
+        <item> "जल्दबाजी (jaldabaajee)"  </item>
+        <item> "खतरनाक (khataranaak)"  </item>
+        <item> "संकोच (sankoch)"  </item>
+        <item> "पदानुक्रम (padaanukram)"  </item>
+        <item> "बाधा (baadha)"  </item>
+        <item> "खोखला (khokhala)"  </item>
+        <item> "डरावनी (daraavanee)"  </item>
+        <item> "शत्रुतापूर्ण (shatrutaapoorn)""  </item>
+        <item> "प्राक्कल्पना (praakkalpana)"  </item>
+        <item> "समान (samaan)"  </item>
+        <item> "निरक्षर (nirakshar)"  </item>
+        <item> "निरक्षर (nirakshar)"  </item>
+        <item> "प्रभाव (prabhaav)"  </item>
+        <item> "बिगाड़ना (bigaadana)"  </item>
+        <item> "लागू करना (laagoo karana)"  </item>
+        <item> "संकेत करना (sanket karana)"  </item>
+        <item> "आरोपित करना (aaropit karana)"  </item>
+        <item> "ग़रीब बना देना (gareeb bana dena)"  </item>
+        <item> "प्रोत्साहन (protsaahan)"  </item>
+        <item> "निरंतर (nirantar)"  </item>
+        <item> "एक मामूली हिस्सा (ek maamoolee hissa)"  </item>
+        <item> "उत्तेजित करना (uttejit karana)"  </item>
+        <item> "पसंद (pasand)"  </item>
+        <item> "अक्षम (aksham)"  </item>
+        <item> "असंगत (asangat)"  </item>
+        <item> "न थकनेवाला (na thakanevaala)"  </item>
+        <item> "निर्विवाद (nirvivaad)"  </item>
+        <item> "अप्रभावी (aprabhaavee)"  </item>
+        <item> "अपरिहार्य (aparihaary)"  </item>
+        <item> "अनुमान करना (anumaan karana)"  </item>
+        <item> "हवा भरना (hava bharana)"  </item>
+        <item> "प्रभाव (prabhaav)"  </item>
+        <item> "रोकना (rokana)"  </item>
+        <item> "शुरुआती (shuruaatee)"  </item>
+        <item> "जांच (jaanch)"  </item>
+        <item> "अविभाज्य (avibhaajy)"  </item>
+        <item> "एकीकृत (ekeekrt)"  </item>
+        <item> "व्याख्या (vyaakhya)"  </item>
+        <item> "हस्तक्षेप करना (hastakshep karana)"  </item>
+        <item> "निडर (nidar)"  </item>
+        <item> "जटिल (jatil)"  </item>
+        <item> "इनवेसिव (inavesiv)"  </item>
+        <item> "छान - बीन करना (chhaan - been karana)"  </item>
+        <item> "चिड़चिड़ा (chidachida)"  </item>
+        <item> "व्यंग्य (vyangy)"  </item>
+        <item> "अनिश्चित (anishchit)"  </item>
+        <item> "विशिष्ट शब्दावली (vishisht shabdaavalee)"  </item>
+        <item> "संयुक्त रूप से (sanyukt roop se)"  </item>
+        <item> "दक्षता (dakshata)"  </item>
+        <item> "श्रम (shram)"  </item>
+        <item> "पीछे रह जाना (peechhe rah jaana)"  </item>
+        <item> "निन्दालेख (nindaalekh)"  </item>
+        <item> "मुरझाना (murajhaana)"  </item>
+        <item> "भाषण (bhaashan)"  </item>
+        <item> "किसी व्यक्ति या कुछ चीज़ों पर विश्वास की कमी महसूस करना या दिखाना (kisee vyakti ya kuchh cheezon par vishvaas kee kamee mahasoos karana ya dikhaana)"  </item>
+        <item> "न्यायसंगत (nyaayasangat)"  </item>
+        <item> "उदार (udaar)"  </item>
+        <item> "उपयुक्त (upayukt)"  </item>
+        <item> "बहुत मजेदार (bahut majedaar)""  </item>
+        <item> "कायम रखना (kaayam rakhana)"  </item>
+        <item> "प्रमुख (pramukh)"  </item>
+
+
+    </string-array>
+
+
+
+
+
+</resources>

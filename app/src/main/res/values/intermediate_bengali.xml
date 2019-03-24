@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <string-array name="intermediate_bengali">
+
+        <item> "পঁচমুখ"  </item>
+        <item> "জোর দেত্তয়া"  </item>
+        <item> "সহ্য করা"  </item>
+        <item> "উচ্চতর করা"  </item>
+        <item> "উদাহরণ"  </item>
+        <item> "সমতুল্য"  </item>
+        <item> "ভুল করে এমন"  </item>
+        <item> "মূল্যবিচার"  </item>
+        <item> "কৌশলে এড়ান"  </item>
+        <item> "মূল্যনির্ণয় করা"  </item>
+        <item> "প্রমান"  </item>
+        <item> "বিবর্ধন করা"  </item>
+        <item> "অনুকরণীয়"  </item>
+        <item> "বর্জন করা"  </item>
+        <item> "অভিজাত"  </item>
+        <item> "বিস্তৃত করা"  </item>
+        <item> "বিশেষ জ্ঞান"  </item>
+        <item> "নিজের কাজে লাগানো"  </item>
+        <item> "উদ্ভাসিত করা"  </item>
+        <item> "প্রসার"  </item>
+        <item> "নিষ্কাশন করা"  </item>
+        <item> "দুর্ভিক্ষ"  </item>
+        <item> "সাধ্য"  </item>
+        <item> "সীমাবদ্ধ"  </item>
+        <item> "খুঁত"  </item>
+        <item> "তরঙ্গায়িত হত্তয়া"  </item>
+        <item> "কেন্দ্রবিন্দু"  </item>
+        <item> "শক্তি বাড়ান"  </item>
+        <item> "কাঠাম"  </item>
+        <item> "তুচ্ছ"  </item>
+        <item> "ক্রিয়া"  </item>
+        <item> "মৌলিক"  </item>
+        <item> "ফাঁক"  </item>
+        <item> "বিকৃত করা"  </item>
+        <item> "উত্পাদন করা"  </item>
+        <item> "জমকালো"  </item>
+        <item> "গতানুগতিক"  </item>
+        <item> "এলোমেলো"  </item>
+        <item> "কঠোর"  </item>
+        <item> "তাড়ার মধ্যে"  </item>
+        <item> "বিপজ্জনক"  </item>
+        <item> "দ্বিধা করা"  </item>
+        <item> "ক্রমোচ্চ শ্রেণীবিভাগ"  </item>
+        <item> "ব্যাঘাত"  </item>
+        <item> "ফাঁপা"  </item>
+        <item> "ভয়"  </item>
+        <item> "প্রতিকূল"  </item>
+        <item> "কিছু প্রমাণার্থ যহা সত্য বলিয়া ধরিয়া লওয়া হইয়াছে"  </item>
+        <item> "অভিন্ন"  </item>
+        <item> "নিরক্ষর"  </item>
+        <item> "ব্যাখ্যা করা"  </item>
+        <item> "প্রভাব"  </item>
+        <item> "দুর্বল করা"  </item>
+        <item> "সম্পাদন করা"  </item>
+        <item> "পরোক্ষভাবে প্রকাশ করা"  </item>
+        <item> "আরোপ করা"  </item>
+        <item> "নি: স্ব করা"  </item>
+        <item> "উদ্দীপক বস্তু"  </item>
+        <item> "নিরবচ্ছিন্ন"  </item>
+        <item> "একটি ছোট অংশ"  </item>
+        <item> "উত্তেজিত করা"  </item>
+        <item> "পছন্দে অগ্রাধিকার"  </item>
+        <item> "অযোগ্য"  </item>
+        <item> "পরিবর্তনশীল"  </item>
+        <item> "অক্লান্ত"  </item>
+        <item> "সন্দেহাতীত"  </item>
+        <item> "অকার্যকর"  </item>
+        <item> "অনিবার্য"  </item>
+        <item> "প্রমাণ ভিত্তিতে অনুমান করা"  </item>
+        <item> "ফোলানো"  </item>
+        <item> "প্রভাব"  </item>
+        <item> "বাধা দেত্তয়া"  </item>
+        <item> "প্রাথমিক"  </item>
+        <item> "অনুসন্ধান"  </item>
+        <item> "অনেক গুরুত্বপূর্ণ"  </item>
+        <item> "সমন্বিত করা"  </item>
+        <item> "অনুবাদ করা"  </item>
+        <item> "হস্তক্ষেপ করা"  </item>
+        <item> "নিরাতঙ্ক"  </item>
+        <item> "জটিল"  </item>
+        <item> "অনধিকারপ্রবেশকারী"  </item>
+        <item> "তদন্ত করা"  </item>
+        <item> "একরোখা"  </item>
+        <item> "বিদ্রূপ"  </item>
+        <item> "অনিশ্চিত"  </item>
+        <item> "একটি নির্দিষ্ট কাজের বা গ্রুপ নির্দিষ্ট কিছু শব্দ"  </item>
+        <item> "একত্রে"  </item>
+        <item> "দক্ষতা"  </item>
+        <item> "পরিশ্রম"  </item>
+        <item> "পিছাইয়া পড়া"  </item>
+        <item> "কাউকে আক্রমণ বা উপহাস করে রচিত তীব্র ব্যঙ্গাত্মক রচনা"  </item>
+        <item> "নিস্তেজ হত্তয়া"  </item>
+        <item> "বক্তৃতা"  </item>
+        <item> "অতিশয় সজাগ"  </item>
+        <item> "বৈধ"  </item>
+        <item> "ক্ষমাশীল"  </item>
+        <item> "সম্ভাব্য"  </item>
+        <item> "হাস্যকর"  </item>
+        <item> "বজায় রাখা"  </item>
+        <item> "অনেক গুরুত্বপূর্ণ"  </item>
+
+    </string-array>
+
+
+
+</resources>

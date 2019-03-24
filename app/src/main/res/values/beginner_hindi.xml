@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <string-array name="beginner_hindi">
+
+        <item> "प्रचुर (prachur)"  </item>
+        <item> "जमा करना (jama karana)"  </item>
+        <item> "सही (sahee)"  </item>
+        <item> "अभ्यस्त (abhyast)"  </item>
+        <item> "प्राप्त करना (praapt karana)"  </item>
+        <item> "अटल (atal)"  </item>
+        <item> "पर्याप्त (paryaapt)"  </item>
+        <item> "पास-पास, सटा हुआ (paas-paas, sata hua)"  </item>
+        <item> "समायोजन करना (samaayojan karana)"  </item>
+        <item> "फायदा (phaayada)"  </item>
+        <item> "समर्थन करना/समर्थन (samarthan karana/samarthan)"  </item>
+        <item> "प्रतिकूल (pratikool)"  </item>
+        <item> "संग्रह करना (sangrah karana)"  </item>
+        <item> "आक्रामक (aakraamak)"  </item>
+        <item> "निर्धारित करना (nirdhaarit karana)"  </item>
+        <item> "विकल्प (vikalp)"  </item>
+        <item> "शौक़ीन व्यक्ति (shauqeen vyakti)"  </item>
+        <item> "अनेकार्थक (anekaarthak)"  </item>
+        <item> "महत्त्वाकांक्षी (mahattvaakaankshee)""  </item>
+        <item> "संशोधन (sanshodhan)"  </item>
+        <item> "प्रचुर (prachur)"  </item>
+        <item> "असंगति (asangati)"  </item>
+        <item> "वार्षिक (vaarshik)"  </item>
+        <item> "विरोध करना (virodh karana)"  </item>
+        <item> "नज़रिया (nazariya)"  </item>
+        <item> "श्रेय देना (shrey dena)"  </item>
+        <item> "मनमाना (manamaana)"  </item>
+        <item> "कठिन (kathin)"  </item>
+        <item> "शांत करना (shaant karana)"  </item>
+        <item> "मान लेना (maan lena)"  </item>
+        <item> "बढ़ाना (badhaana)"  </item>
+        <item> "लाभ होना/फ़ायदा पहुंचाना/फायदा"  </item>
+        <item> "गाली देना (gaalee dena)"  </item>
+        <item> "प्रदान करना (pradaan karana)"  </item>
+        <item> "डींग माराना (deeng maaraana)"  </item>
+        <item> "प्रोत्साहित करना/प्रोत्साहन"  </item>
+        <item> "उतावला (utaavala)"  </item>
+        <item> "संक्षिप्त (sankship)"  </item>
+        <item> "रूखा[रूखी]"  </item>
+        <item> "कोलाहल (kolaahal)"  </item>
+        <item> "बंद करना (band karana)"  </item>
+        <item> "निंदा करना / निंदा (ninda karana / ninda)""  </item>
+        <item> "कालक्रमबद्ध (kaalakramabaddh)"  </item>
+        <item> "स्पष्ट करना (spasht karana)"  </item>
+        <item> "संगठित होना (sangathit hona)"  </item>
+        <item> "मजबूर करना (majaboor karana)"  </item>
+        <item> "जानकार (jaanakaar)"  </item>
+        <item> "एकजुटता (ekajutata)"  </item>
+        <item> "मेल खाना (mel khaana)"  </item>
+        <item> "ढह जाना / विध्वंस (dhah jaana / vidhvans)"  </item>
+        <item> "टकराना (takaraana)"  </item>
+        <item> "कुछ करने या देने का वादा (kuchh karane ya dene ka vaada)"  </item>
+        <item> "समुदाय (samudaay)"  </item>
+        <item> "छिपाना (chhipaana)"  </item>
+        <item> "सहमत होना (sahamat hona)"  </item>
+        <item> "संघर्ष (sangharsh)"  </item>
+        <item> "बाधित करना (baadhit karana)"  </item>
+        <item> "विचार करना (vichaar karana)"  </item>
+        <item> "लगातार (lagaataar)"  </item>
+        <item> "विरुद्ध बात करना (viruddh baat karana)"  </item>
+        <item> "योगदान करना (yogadaan karana)"  </item>
+        <item> "ले जाना (le jaana)"  </item>
+        <item> "प्रचुर (prachur)"  </item>
+        <item> "मूल (mool)"  </item>
+        <item> "संक्षारित करना/संक्षारित होना"  </item>
+        <item> "भारी-भरकम (bhaaree-bharakam)"  </item>
+        <item> "पाठ्यक्रम (paathyakram)"  </item>
+        <item> "डेटा (deta)"  </item>
+        <item> "बिगड़ना (bigadana)"  </item>
+        <item> "धोखा देना (dhokha dena)"  </item>
+        <item> "गूढ लेखा आदि का अर्थ निकालना (goodh lekha aadi ka arth nikaalana)"  </item>
+        <item> "घोषणा (ghoshana)"  </item>
+        <item> "मना करना (mana karana)"  </item>
+        <item> "नीचा करना (neecha karana)"  </item>
+        <item> "दिखाना (dikhaana)"  </item>
+        <item> "अस्वीकार करना (asveekaar karana)"  </item>
+        <item> "काफी कमी (kaaphee kamee)"  </item>
+        <item> "जमा करना (jama karana)"  </item>
+        <item> "अच्छा या मनभावन गुण होने (achchha ya manabhaavan gun hone)"  </item>
+        <item> "घृणा करना (ghrna karana)"  </item>
+        <item> "पता लगाना (pata lagaana)"  </item>
+        <item> "हतोत्साह करना (hatotsaah karana)"  </item>
+        <item> "व्यतिक्रम करना (vyatikram karana)"  </item>
+        <item> "योजना बनाना (yojana banaana)"  </item>
+        <item> "अभियोगात्मक भाषण (abhiyogaatmak bhaashan)"  </item>
+        <item> "मुख्य विषय से दूर हो जाना (mukhy vishay se door ho jaana)"  </item>
+        <item> "दुविधा (duvidha)"  </item>
+        <item> "घटाना (ghataana)"  </item>
+        <item> "निपटाना (nipataana)"  </item>
+        <item> "असंगत (asangat)"  </item>
+        <item> "बाधित (baadhit)"  </item>
+        <item> "विकृत करना (vikrt karana)"  </item>
+        <item> "वितरित करना (vitarit karana)""  </item>
+        <item> "विविध (vividh)"  </item>
+        <item> "मोड़ना (modana)"  </item>
+        <item> "गतिशील (gatisheel)"  </item>
+        <item> "कम करना / घटााना (kam karana / ghataaaana)"  </item>
+        <item> "कुशल (kushal)"  </item>
+        <item> "हटाना (hataana)"  </item>
+        <item> "कुलीन व्यक्ति (kuleen vyakti)"  </item>
+
+
+    </string-array>
+
+</resources>

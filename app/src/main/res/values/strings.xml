@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">TOEFL Vocabulary</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_practice_finished">PracticeFinishedActivity</string>
+    <string name="noInternet">No internet connection. Cannot load the image</string>
+    <string name="waitingForImage">Waiting for the image to load...</string>
+    <string name="buyapptitle">GO PRO! \nACHIEVE MORE!</string>
+    <string name="buyappfeatures">Instant photo load\nNo ads\nFull offline</string>
+    <string name="removeAds">FUND THE APP\nBY REMOVING ADS</string>
+    <string name="whyremove">We need your help for further development of the app</string>
+    <string name="weakWord">WEAK\nWORD</string>
+    <string name="rate_string">If you are enjoying this app, please click here to give us a rating, it will help us a lot :)</string>
+
+    <string-array name="spinner_options">
+
+
+        <item> "Beginner"</item>
+        <item> "Intermediate"</item>
+        <item>"Advance"</item>
+    </string-array>
+
+    <string-array name="words_per_session_array">
+
+
+        <item> "   5   "</item>
+        <item> "   4   "</item>
+        <item> "   3   "</item>
+    </string-array>
+
+    <string-array name="image_quality_String_array">
+
+
+        <item> "High"</item>
+        <item> "Medium"</item>
+        <item> "Low"</item>
+    </string-array>
+
+</resources>

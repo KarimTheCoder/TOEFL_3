@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "185691874304",
+    "firebase_url": "https://toefl-310f4.firebaseio.com",
+    "project_id": "toefl-310f4",
+    "storage_bucket": "toefl-310f4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185691874304:android:315c3f967bca17ba",
+        "android_client_info": {
+          "package_name": "com.fortitude.shamsulkarim.toefl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "185691874304-h4mdid0psrul3cdjd528str23thst31n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.toefl",
+            "certificate_hash": "37b10f948148527847f5fd4e0b50f111a0bbe700"
+          }
+        },
+        {
+          "client_id": "185691874304-u7ag0bftlsqubsfbrfmcg8rhsks4eqhg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.toefl",
+            "certificate_hash": "19351f85696ffe7119ec463bbe7c97c51e4112dd"
+          }
+        },
+        {
+          "client_id": "185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPOWZLJ-113QP118PhVw4B1N2L5nAg7NM"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

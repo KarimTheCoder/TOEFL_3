@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="intermediate_words">
+        <item> "Eloquent"  </item>
+        <item> "Emphasize"  </item>
+        <item> "Endure"  </item>
+        <item> "Enhance"  </item>
+        <item> "Epitome"  </item>
+        <item> "Equivalent"  </item>
+        <item> "Erroneous"  </item>
+        <item> "Estimate"  </item>
+        <item> "Evade"  </item>
+        <item> "Evaluate"  </item>
+        <item> "Evidence"  </item>
+        <item> "Evolve"  </item>
+        <item> "Exemplary"  </item>
+        <item> "Exclude"  </item>
+        <item> "Exclusive"  </item>
+        <item> "Expand"  </item>
+        <item> "Expertise"  </item>
+        <item> "Exploit"  </item>
+        <item> "Expose"  </item>
+        <item> "Extension"  </item>
+        <item> "Extract"  </item>
+        <item> "Famine"  </item>
+        <item> "Feasible"  </item>
+        <item> "Finite"  </item>
+        <item> "Flaw"  </item>
+        <item> "Fluctuate"  </item>
+        <item> "Focus"  </item>
+        <item> "Fortify"  </item>
+        <item> "Framework"  </item>
+        <item> "Frivolous"  </item>
+        <item> "Function"  </item>
+        <item> "Fundamental"  </item>
+        <item> "Gap"  </item>
+        <item> "Garbled"  </item>
+        <item> "Generate"  </item>
+        <item> "Grandiose"  </item>
+        <item> "Hackneyed"  </item>
+        <item> "Haphazard"  </item>
+        <item> "Harsh"  </item>
+        <item> "Hasty"  </item>
+        <item> "Hazardous"  </item>
+        <item> "Hesitate"  </item>
+        <item> "Hierarchy"  </item>
+        <item> "Hindrance"  </item>
+        <item> "Hollow"  </item>
+        <item> "Horror"  </item>
+        <item> "Hostile"  </item>
+        <item> "Hypothesis"  </item>
+        <item> "Identical"  </item>
+        <item> "Illiterate"  </item>
+        <item> "Illustrate"  </item>
+        <item> "Impact"  </item>
+        <item> "Impair"  </item>
+        <item> "Implement"  </item>
+        <item> "Imply"  </item>
+        <item> "Impose"  </item>
+        <item> "Impoverish"  </item>
+        <item> "Incentive"  </item>
+        <item> "Incessant"  </item>
+        <item> "Incidental"  </item>
+        <item> "Incite"  </item>
+        <item> "Inclination"  </item>
+        <item> "Incompetent"  </item>
+        <item> "Inconsistent"  </item>
+        <item> "Indefatigable"  </item>
+        <item> "Indisputable"  </item>
+        <item> "Ineffective"  </item>
+        <item> "Inevitable"  </item>
+        <item> "Infer"  </item>
+        <item> "Inflate"  </item>
+        <item> "Influence"  </item>
+        <item> "Inhibit"  </item>
+        <item> "Initial"  </item>
+        <item> "Inquiry"  </item>
+        <item> "Integral"  </item>
+        <item> "Integrate"  </item>
+        <item> "Interpret"  </item>
+        <item> "Intervene"  </item>
+        <item> "Intrepid"  </item>
+        <item> "Intricate"  </item>
+        <item> "Invasive"  </item>
+        <item> "Investigate"  </item>
+        <item> "Irascible"  </item>
+        <item> "Irony"  </item>
+        <item> "Irresolute"  </item>
+        <item> "Jargon"  </item>
+        <item> "Jointly"  </item>
+        <item> "Knack"  </item>
+        <item> "Labor"  </item>
+        <item> "Lag"  </item>
+        <item> "Lampoon"  </item>
+        <item> "Languish"  </item>
+        <item> "Lecture"  </item>
+        <item> "Leery"  </item>
+        <item> "Legitimate"  </item>
+        <item> "Lenient"  </item>
+        <item> "Likely"  </item>
+        <item> "Ludicrous"  </item>
+        <item> "Maintain"  </item>
+        <item> "Major"  </item>
+
+    </string-array>
+
+    <string-array name="intermediate_translation">
+
+        <item> "Having or showing the ability to use language clearly and effectively"  </item>
+        <item> "To give special attention or importance to something"  </item>
+        <item> "To suffer through something difficult with patience"  </item>
+        <item> "To increase or improve (something)"  </item>
+        <item> "A perfect example of something."  </item>
+        <item> "Equal"  </item>
+        <item> "Incorrect"  </item>
+        <item> "To give or form a general idea about the value, size, or cost of (something)"  </item>
+        <item> "To avoid or escape"  </item>
+        <item> "To judge the value or condition of (someone or something) in a careful and thoughtful way"  </item>
+        <item> "Facts or information that help prove or disprove something."  </item>
+        <item> "To change or develop slowly often into a better, more complex, or more advanced state"  </item>
+        <item> "Extremely good and deserving to be admired and copied"  </item>
+        <item> "To not include"  </item>
+        <item> "Only allowing in people from a high social class"  </item>
+        <item> "To increase in size, range, or amount"  </item>
+        <item> "Expert knowledge or skill in a particular field"  </item>
+        <item> "To take unfair advantage of (someone or something)"  </item>
+        <item> "To reveal or unmask"  </item>
+        <item> "An act of making something longer"  </item>
+        <item> "To pull or take out forcibly"  </item>
+        <item> "A situation in which many people do not have enough food to eat"  </item>
+        <item> "Possible to do or accomplish"  </item>
+        <item> "Having an end or limits"  </item>
+        <item> "A feature that ruins the perfection of something"  </item>
+        <item> "To change continually"  </item>
+        <item> "The central point or idea"  </item>
+        <item> "To make (someone or something) stronger"  </item>
+        <item> "The basic structure of something"  </item>
+        <item> "Not important"  </item>
+        <item> "To serve a certain purpose"  </item>
+        <item> "One of the basic and important parts of something"  </item>
+        <item> "A space between two people or things"  </item>
+        <item> "To cause (a word, name, message, etc.) to be unclear or confusing"  </item>
+        <item> "To produce."  </item>
+        <item> "Overly grand or exaggerated"  </item>
+        <item> "Not interesting, funny, etc., because of being used too often"  </item>
+        <item> "Having no plan, order, or direction"  </item>
+        <item> "Not gentle; unpleasant"  </item>
+        <item> "Acting too quickly"  </item>
+        <item> "Involving risk or danger"  </item>
+        <item> "To stop briefly before you do something especially because you are nervous or unsure about what to do"  </item>
+        <item> "A system in which people or things are placed in a series of levels with different importance or status"  </item>
+        <item> "A person or thing that makes a situation difficult"  </item>
+        <item> "Empty inside"  </item>
+        <item> "Feelings of fear"  </item>
+        <item> "Unpleasant or harsh"  </item>
+        <item> "An idea or theory that is not proven but that leads to further study or discussion"  </item>
+        <item> "Exactly the same."  </item>
+        <item> "Unable to read or write."  </item>
+        <item> "To give examples in order to make (something) easier to understand"  </item>
+        <item> "Effect or influence"  </item>
+        <item> "To damage or make worse"  </item>
+        <item> "To begin to do or use (something, such as a plan)"  </item>
+        <item> "To express (something) in an indirect way"  </item>
+        <item> "To cause (something, such as a tax, fine, rule, or punishment) to affect someone or something by using your authority"  </item>
+        <item> "To make (someone) poor"  </item>
+        <item> "Something that encourages a person to do something or to work harder"  </item>
+        <item> "Continuing without stopping"  </item>
+        <item> "A minor part"  </item>
+        <item> "To cause (someone) to act in an angry, harmful, or violent way"  </item>
+        <item> "A preference"  </item>
+        <item> "Lacking necessary ability or skills"  </item>
+        <item> "Changing randomly"  </item>
+        <item> "Able to work or continue for a very long time without becoming tired"  </item>
+        <item> "Impossible to question or doubt"  </item>
+        <item> "Not producing or having the effect you want"  </item>
+        <item> "Unable to be avoided."  </item>
+        <item> "To guess based on evidence"  </item>
+        <item> "To increase in size"  </item>
+        <item> "The power to change or affect someone or something"  </item>
+        <item> "To prevent or slow down the activity or occurrence of (something)"  </item>
+        <item> "The first"  </item>
+        <item> "The act of asking questions in order to gather or collect information"  </item>
+        <item> "Very important and necessary"  </item>
+        <item> "To combine"  </item>
+        <item> "To explain the meaning of something"  </item>
+        <item> "To come between people, objects, or an event and change what is happening"  </item>
+        <item> "Feeling no fear"  </item>
+        <item> "Highly detailed"  </item>
+        <item> "Annoying someone by interfering with their privacy : intruding where you are not wanted or welcome"  </item>
+        <item> "To examine or study"  </item>
+        <item> "Becoming angry very easily"  </item>
+        <item> "The use of words that mean the opposite of what is really meant"  </item>
+        <item> "Not certain about what to do"  </item>
+        <item> "The language used for a particular activity or by a particular group of people"  </item>
+        <item> "Together"  </item>
+        <item> "An ability, talent, or special skill needed to do something"  </item>
+        <item> "Work or effort"  </item>
+        <item> "To fall behind"  </item>
+        <item> "A piece of writing, a cartoon, etc., that mocks or makes fun of a well-known person or thing"  </item>
+        <item> "To become weak; to be neglected"  </item>
+        <item> "A talk given to an audience"  </item>
+        <item> "Feeling or showing a lack of trust in someone or something"  </item>
+        <item> "Fair or reasonable"  </item>
+        <item> "Not harsh, severe, or strict"  </item>
+        <item> "Probable"  </item>
+        <item> "Very funny"  </item>
+        <item> "To cause (something) to exist or continue without changing"  </item>
+        <item> "Very important"  </item>
+
+    </string-array>
+
+    <string-array name="intermediate_grammar">
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Noun"  </item>
+        <item> "Adverb"  </item>
+        <item> "Noun"  </item>
+        <item> "Noun"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Verb"  </item>
+        <item> "Noun"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Adjective"  </item>
+        <item> "Verb"  </item>
+        <item> "Adjective"  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_pronunciation">
+
+
+        <item> "El·o·quent"  </item>
+        <item> "Em·pha·size"  </item>
+        <item> "En·dure"  </item>
+        <item> "En·hance"  </item>
+        <item> "E·pit·o·me"  </item>
+        <item> "E·quiv·a·lent"  </item>
+        <item> "Er·ro·ne·ous"  </item>
+        <item> "Es·ti·mate"  </item>
+        <item> "E·vade"  </item>
+        <item> "E·val·u·ate"  </item>
+        <item> "Ev·i·dence"  </item>
+        <item> "E·volve"  </item>
+        <item> "Ex·em·pla·ry"  </item>
+        <item> "Ex·clude"  </item>
+        <item> "Ex·clu·sive"  </item>
+        <item> "Ex·pand"  </item>
+        <item> "Ex·per·tise"  </item>
+        <item> "Ex·ploit"  </item>
+        <item> "Ex·pose"  </item>
+        <item> "Ex·ten·sion"  </item>
+        <item> "Ex·tract"  </item>
+        <item> "Fam·ine"  </item>
+        <item> "Fea·si·ble"  </item>
+        <item> "Fi·nite"  </item>
+        <item> "Flaw1"  </item>
+        <item> "Fluc·tu·ate"  </item>
+        <item> "Fo·cus"  </item>
+        <item> "For·ti·fy"  </item>
+        <item> "Frame·work"  </item>
+        <item> "Friv·o·lous"  </item>
+        <item> "Func·tion"  </item>
+        <item> "Fun·da·men·tal"  </item>
+        <item> "Gap"  </item>
+        <item> "Gar·ble"  </item>
+        <item> "Gen·er·ate"  </item>
+        <item> "Gran·di·ose"  </item>
+        <item> "Hack·neyed"  </item>
+        <item> "Hap·haz·ard"  </item>
+        <item> "Harsh"  </item>
+        <item> "Hast·y"  </item>
+        <item> "Haz·ard·ous"  </item>
+        <item> "Hes·i·tate"  </item>
+        <item> "Hi·er·ar·chy"  </item>
+        <item> "Hin·drance"  </item>
+        <item> "Hol·low"  </item>
+        <item> "Hor·ror"  </item>
+        <item> "Hos·tile"  </item>
+        <item> "Hy·poth·e·sis"  </item>
+        <item> "I·den·ti·cal"  </item>
+        <item> "Il·lit·er·ate"  </item>
+        <item> "Il·lus·trate"  </item>
+        <item> "Im·pact"  </item>
+        <item> "Im·pair"  </item>
+        <item> "Im·ple·ment"  </item>
+        <item> "Im·ply"  </item>
+        <item> "Im·pose"  </item>
+        <item> "Im·pov·er·ish"  </item>
+        <item> "In·cen·tive"  </item>
+        <item> "In·ces·sant"  </item>
+        <item> "In·ci·den·tal"  </item>
+        <item> "In·cite"  </item>
+        <item> "In·cli·na·tion"  </item>
+        <item> "In·com·pe·tent"  </item>
+        <item> "In·con·sist·ent"  </item>
+        <item> "In·de·fat·i·ga·ble"  </item>
+        <item> "In·dis·put·a·ble"  </item>
+        <item> "In·ef·fec·tive"  </item>
+        <item> "In·ev·i·ta·ble"  </item>
+        <item> "In·fer"  </item>
+        <item> "In·flate"  </item>
+        <item> "In·flu·ence"  </item>
+        <item> "In·hib·it"  </item>
+        <item> "In·i·tial"  </item>
+        <item> "In·quir·y"  </item>
+        <item> "In·te·gral"  </item>
+        <item> "In·te·grate"  </item>
+        <item> "In·ter·pret"  </item>
+        <item> "In·ter·vene"  </item>
+        <item> "In·trep·id"  </item>
+        <item> "In·tri·cate"  </item>
+        <item> "In·va·sive"  </item>
+        <item> "In·ves·ti·gate"  </item>
+        <item> "I·ras·ci·ble"  </item>
+        <item> "I·ro·ny1"  </item>
+        <item> "Ir·res·o·lute"  </item>
+        <item> "Jar·gon1"  </item>
+        <item> "Joint·ly"  </item>
+        <item> "Knack"  </item>
+        <item> "La·bor"  </item>
+        <item> "Lag1"  </item>
+        <item> "Lam·poon"  </item>
+        <item> "Lan·guish"  </item>
+        <item> "Lec·ture"  </item>
+        <item> "Leer·y"  </item>
+        <item> "Le·git·i·mate"  </item>
+        <item> "Le·ni·ent"  </item>
+        <item> "Like·ly"  </item>
+        <item> "Lu·di·crous"  </item>
+        <item> "Main·tain"  </item>
+        <item> "Ma·jor"  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_example1">
+
+        <item> "Her eloquent writing has gained her many fans."  </item>
+        <item> "The teacher emphasized the due date of the project."  </item>
+        <item> "He has endured four knee operations so far."  </item>
+        <item> "The falling snow enhanced the beauty of the small village."  </item>
+        <item> "The duchess is the epitome of class."  </item>
+        <item> "Twenty-four is equivalent to two dozen."  </item>
+        <item> "He apologized for his erroneous statement."  </item>
+        <item> "I can give you a rough estimate of the amount of wood you will need."  </item>
+        <item> "By hiding in the bathroom, we were able to evade the intruder."  </item>
+        <item> "At the end of the class, every student will evaluate how well the professor taught."  </item>
+        <item> "These fossils are evidence of evolution."  </item>
+        <item> "The small school evolved into a world-class institution."  </item>
+        <item> "His citation says he showed outstanding and exemplary courage."  </item>
+        <item> "We can exclude the possibility of total loss from our calculations."  </item>
+        <item> "We may not be able to get in since that club is very exclusive."  </item>
+        <item> "I don't think we should expand our business in the current economic climate."  </item>
+        <item> "Customers will be impressed by the expertise of our highly trained employees."  </item>
+        <item> "The opposition parties will always exploit government problems to their own advantage."  </item>
+        <item> "The emails presented exposed the company’s corruption."  </item>
+        <item> "If you’re sick on the day the paper is due, the teacher may give you an extension on the due date."  </item>
+        <item> "They extract the mineral from open pits and underground mines."  </item>
+        <item> "Millions of children in  Ethiopia died due to the famine there."  </item>
+        <item> "This study plan you made for me sounds feasible, even with my work schedule."  </item>
+        <item> "Remember that life is finite; you’re not immortal."  </item>
+        <item> "I got the diamond for a reduced price since the stone had a flaw."  </item>
+        <item> "I’m not sure what to wear since the temperature has been fluctuating so much."  </item>
+        <item> "The program is going to focus on environmental issues."  </item>
+        <item> "The king decided to fortify the castle walls to protect them during attacks."  </item>
+        <item> "The report provides a framework for further research."  </item>
+        <item> "I think he sees her as a frivolous young woman."  </item>
+        <item> "The function of petals is to attract insects to the plant."  </item>
+        <item> "Learning scales is fundamental to being a good piano player."  </item>
+        <item> "Be careful to avoid the gap between the two steps."  </item>
+        <item> "Our answering machine is so bad that people’s voices are always garbled."  </item>
+        <item> "The fire generates heat, which keeps the room warm."  </item>
+        <item> "The actress had only one small part before she got grandiose ideas of her fame."  </item>
+        <item> "HIs poems contain many hackneyed phrases."  </item>
+        <item> "There was no schedule, so the event was very haphazard."  </item>
+        <item> "Her comments on my performance were very harsh and not kind at all."  </item>
+        <item> "In order to avoid the police, the robbers made a hasty retreat."  </item>
+        <item> "The nuclear reactor has a lot of hazardous waste."  </item>
+        <item> "She hesitated before entering the abandoned building."  </item>
+        <item> "In the office hierarchy, the manager is higher than the associate."  </item>
+        <item> "Her hatred of public transportation is a hindrance when trying to get around New York City."  </item>
+        <item> "The dead tree is hollow."  </item>
+        <item> "People watched in horror as the small plane crashed to the ground."  </item>
+        <item> "My ex-boyfriend’s new girlfriend was very hostile towards me."  </item>
+        <item> "You’ll need to conduct an experiment to test your hypothesis."  </item>
+        <item> "This is the identical room we stayed in last year."  </item>
+        <item> "Because he’d never been able to attend school, the man was illiterate."  </item>
+        <item> "The company's bank statements illustrate its success."  </item>
+        <item> "His moving words had a large impact on me."  </item>
+        <item> "Drinking alcohol will impair your driving abilities."  </item>
+        <item> "We will implement the new schedule starting next semester."  </item>
+        <item> "My mother implied that I was the one who forgot to take out the trash."  </item>
+        <item> "After the riots, the mayor imposed a curfew on the town."  </item>
+        <item> "Reducing the income will further impoverish these families and could tempt an offender into further crime."  </item>
+        <item> "I hate my job, but the big paychecks are a good incentive to stick with it."  </item>
+        <item> "I can’t sleep because of the dog’s incessant barking."  </item>
+        <item> "Don’t worry about your grade on this quiz; it’s only an incidental part of your grade."  </item>
+        <item> "The ringleader incited the soldiers to rebellion."  </item>
+        <item> "My first inclination was to say no, but I finally decided to do what she asked."  </item>
+        <item> "He wants the power to sack incompetent teachers."  </item>
+        <item> "His pitching has been very inconsistent all season."  </item>
+        <item> "She is an indefatigable hiker and can walk all day."  </item>
+        <item> "It's indisputable that we are losing a lot of money."  </item>
+        <item> "The drug was shown to be ineffective at curing cancer."  </item>
+        <item> "Even if you’re healthy, death is inevitable in the end."  </item>
+        <item> "He can logically infer that if the battery is dead then the horn will not sound."  </item>
+        <item> "Getting a promotion has really inflated his ego."  </item>
+        <item> "The older sister has been a positive influence on her younger siblings."  </item>
+        <item> "This cleaning spray inhibits the growth of bacteria."  </item>
+        <item> "She was the initial president of the company."  </item>
+        <item> "Congress launched an inquiry after the senator was accused of taking bribes."  </item>
+        <item> "You can’t quit. You’re an integral part of this team."  </item>
+        <item> "He didn't integrate successfully into the Italian way of life."  </item>
+        <item> "It's difficult to interpret these statistics without knowing how they were obtained."  </item>
+        <item> "When the toddlers couldn’t share their toys, their mothers had to intervene."  </item>
+        <item> "Some intrepid individuals were still prepared to make the journey."  </item>
+        <item> "The pattern on this blanket is so intricate."  </item>
+        <item> "They found invasive cancer during a routine examination."  </item>
+        <item> "The company has pledged to investigate claims that its products are unsafe."  </item>
+        <item> "Even though my grandfather seems irascible, he’s actually very loving."  </item>
+        <item> "I love spending my Friday nights doing homework, she said with irony."  </item>
+        <item> "He was old and somewhat irresolute and indecisive."  </item>
+        <item> "To be a successful doctor, you’ll need to learn a lot of medical jargon."  </item>
+        <item> "They organized the festival jointly with the French cultural service."  </item>
+        <item> "Making omelets  isn't difficult, but there's a knack to it."  </item>
+        <item> "Such cheap goods obviously rely on dirt cheap labor."  </item>
+        <item> "I stayed with the front group of runners for the first few miles, but after that I began to lag."  </item>
+        <item> "The cartoonist lampooned the president’s speech."  </item>
+        <item> "She continues to languish in a foreign prison."  </item>
+        <item> "The professor will give a 30-minute lecture before the quiz."  </item>
+        <item> "I’m leery of taking the dark-looking shortcut."  </item>
+        <item> "The army must give power back to the legitimate government."  </item>
+        <item> "The judge gave the criminal a lenient sentence due to his bad childhood."  </item>
+        <item> "I don’t have much homework, so it’s likely I’ll be able to go out tonight."  </item>
+        <item> "His claims about me are absolutely ludicrous."  </item>
+        <item> "She has maintained the same weight since high school."  </item>
+        <item> "This test is a major part of your final grade."  </item>
+
+    </string-array>
+
+    <string-array name="intermediate_example2">
+
+        <item> "The pyramids are an eloquent testimony to the ancient Egyptians' engineering skills."  </item>
+        <item> "You can use italics or capitals to emphasize a word in a piece of writing."  </item>
+        <item> "He that would have eggs must endure the cackling of hens."  </item>
+        <item> "Her sparing use of make-up only seemed to enhance her classically beautiful features."  </item>
+        <item> "Even now in her sixties, she is the epitome of French elegance."  </item>
+        <item> "There is no exactly equivalent French tense to the present perfect tense in English."  </item>
+        <item> "He has an erroneous opinion about the problem."  </item>
+        <item> "I estimate that the total cost for treatment will be $12,500."  </item>
+        <item> "If you try to evade paying your taxes you risk going to prison."  </item>
+        <item> "I can't evaluate his ability without seeing his work."  </item>
+        <item> "The police have found no evidence of a terrorist link with the murder."  </item>
+        <item> "If you want to be a poet, you must evolve your own style of writing."  </item>
+        <item> "Underpinning this success has been an exemplary record of innovation."  </item>
+        <item> "At this stage we cannot entirely exclude the possibility of staff cuts."  </item>
+        <item> "He attended Eton, the most exclusive private school in Britain."  </item>
+        <item> "We are hoping to expand our business, particularly in Europe."  </item>
+        <item> "A high degree of expertise is required for this stage of the manufacturing process."  </item>
+        <item> "They were among the first companies to exploit the potential of the Internet."  </item>
+        <item> "He did not want to expose his fears and insecurity to anyone."  </item>
+        <item> "The extension of the garden will take several weeks."  </item>
+        <item> "It took months to extract that nugget of information from them."  </item>
+        <item> "We made a contribution to the famine relief fund."  </item>
+        <item> "She questioned whether it was feasible to stimulate investment in these regions."  </item>
+        <item> "We must accept finite disappointment, but we must never lose infinite hope."  </item>
+        <item> "The only flaw is the slightly slow response times when you press the buttons."  </item>
+        <item> "But the price of diamonds can fluctuate, like property."  </item>
+        <item> "The company needs to focus on its biggest clients."  </item>
+        <item> "This food has been fortified with minerals."  </item>
+        <item> "We need to establish a legal framework for the protection of the environment."  </item>
+        <item> "She thought that reading romantic novels was a frivolous way of spending her time."  </item>
+        <item> "The function of the veins is to carry blood to the heart."  </item>
+        <item> "There is a fundamental difference between the two points of view."  </item>
+        <item> "The children squeezed through a gap in the wall."  </item>
+        <item> "There was a garbled message from her on my answering machine."  </item>
+        <item> "The Employment Minister said the reforms would generate new jobs."  </item>
+        <item> "He's always producing grandiose plans that never work."  </item>
+        <item> "The plot of the film is just a hackneyed boy-meets-girl scenario."  </item>
+        <item> "I continued my studies in a rather haphazard way."  </item>
+        <item> "It may seem harsh to criticize him after his death."  </item>
+        <item> "She later realized that he was too hasty in her decision to quit."  </item>
+        <item> "They have no way to dispose of the hazardous waste they produce."  </item>
+        <item> "If you hesitate too long, you will miss the opportunity."  </item>
+        <item> "A new management hierarchy was created within the company."  </item>
+        <item> "The floods have been a major hindrance to relief efforts."  </item>
+        <item> "The hollow glass tank contains hot mercury vapour."  </item>
+        <item> "The thought of being left alone filled her with horror."  </item>
+        <item> "She was openly hostile towards her parents."  </item>
+        <item> "She wrote something to summarize her hypothesis."  </item>
+        <item> "She wore the identical dress on both occasions."  </item>
+        <item> "He couldn't communicate in writing, because he was illiterate."  </item>
+        <item> "The following examples illustrate how this operates in practice."  </item>
+        <item> "Her speech made a profound impact on everyone."  </item>
+        <item> "Loud noise can impair your hearing."  </item>
+        <item> "The government promised to implement a new system to control financial loan institutions."  </item>
+        <item> "The letter seems to imply that the minister knew about the business deals."  </item>
+        <item> "She always tries to impose her own ideas on the rest of the team."  </item>
+        <item> "These changes are likely to impoverish single-parent families even further."  </item>
+        <item> "The company operates a share incentive scheme for its workers."  </item>
+        <item> "The incessant rain has meant that many matches had to be cancelled."  </item>
+        <item> "One incidental form of computer crime on the increase is rather simpler."  </item>
+        <item> "The rock band's failure to show up incited a riot, as the crowd had waited for hours"  </item>
+        <item> "She had neither the time nor the inclination to help them."  </item>
+        <item> "He has described the government as corrupt and incompetent."  </item>
+        <item> "The evidence given in court was inconsistent with what he had previously told them."  </item>
+        <item> "She was indefatigable in her search for the truth."  </item>
+        <item> "It is indisputable that birds in the UK are harbouring this illness."  </item>
+        <item> "The chemical was almost totally ineffective in killing the weeds."  </item>
+        <item> "It seems almost inevitable that North African economies will still be primarily oriented towards Europe."  </item>
+        <item> "It is possible to infer two completely opposite conclusions from this set of facts."  </item>
+        <item> "Beauty, money, and popularity can all inflate a person's ego."  </item>
+        <item> "Foreign domination had a malign influence on local politics"  </item>
+        <item> "Recording the meeting may inhibit people from expressing their real views."  </item>
+        <item> "The project is only in the initial phase as yet, but it's looking quite promising."  </item>
+        <item> "An inquiry was set up to determine the cause of the accident."  </item>
+        <item> "He's an integral part of the team and we can't do without him."  </item>
+        <item> "The teachers are trying to integrate all the children into society."  </item>
+        <item> "They spoke good Spanish and promised to interpret for me."  </item>
+        <item> "The police don't usually like to intervene in disputes between husbands and wives."  </item>
+        <item> "Even the most intrepid social workers were aghast at the enormity of it all."  </item>
+        <item> "The building has intricate geometric designs on several of the walls."  </item>
+        <item> "Finally, such medical care will generally involve invasive drug therapy."  </item>
+        <item> "We might be able to help you; I'll investigate the possibilities."  </item>
+        <item> "She's becoming more and more irascible as she grows older."  </item>
+        <item> "England is famous for its food, she said with heavy irony."  </item>
+        <item> "Being aimless and irresolute and hesitant is lamentable mentality."  </item>
+        <item> "Can you help me translate this legal jargon into plain English?"  </item>
+        <item> "The Channel Tunnel was jointly funded by the French and British."  </item>
+        <item> "He has an unerring knack of saying the wrong thing."  </item>
+        <item> "This education aimed at combining brain work with manual labor."  </item>
+        <item> "Grandma always lag behind when we go for a walk."  </item>
+        <item> "The style Shelley is using here is that of popular lampoon."  </item>
+        <item> "The children soon began to languish in the heat."  </item>
+        <item> "At the end of the lecture, I'd like all the students to divide into small discussion groups."  </item>
+        <item> "They were leery about investing in a company controlled by a single individual."  </item>
+        <item> "Their business operations are perfectly legitimate."  </item>
+        <item> "He believes the government already is lenient with drug traffickers."  </item>
+        <item> "It's more than likely that the thieves don't know how much it is worth."  </item>
+        <item> "It is ludicrous to suggest that I was driving under the influence of alcohol."  </item>
+        <item> "He has occasional injections to maintain his good health but otherwise he lives a normal life."  </item>
+        <item> "There is a major problem with parking in London."  </item>
+
+
+    </string-array>
+
+    <string-array name="intermediate_example3">
+
+        <item> "I heard him make a very eloquent speech at that dinner."  </item>
+        <item> "Tight jeans will only emphasize any extra weight that you are carrying."  </item>
+        <item> "It seemed impossible that anyone could endure such pain."  </item>
+        <item> "Because friendships enhance our lives, it is important to cultivate them."  </item>
+        <item> "Roses always seemed more personal; the very epitome of romance."  </item>
+        <item> "There is no exact male equivalent for witches."  </item>
+        <item> "He seems to be under the erroneous impression that she is in love with him."  </item>
+        <item> "Try to get an estimate of the number of people attending the concert."  </item>
+        <item> "The criminal always tries to evade the police."  </item>
+        <item> "Don't evaluate a person on the basis of appearance."  </item>
+        <item> "The clear sky shows no evidence about raining today."  </item>
+        <item> "The lungfish is living proof that fish could evolve to breathe on land."  </item>
+        <item> "She is an exemplary student, and you should copy her study habits."  </item>
+        <item> "The young boy was excluded from his friends’ soccer game."  </item>
+        <item> "He is part of an exclusive social circle and belongs to an exclusive club."  </item>
+        <item> "Adding air to bike tires will cause them to expand."  </item>
+        <item> "The surgeon’s expertise is knee surgeries."  </item>
+        <item> "The company exploited its workers by making them work long hours."  </item>
+        <item> "She was careful enough not to expose her skin to the sun."  </item>
+        <item> "The extension of the patient's life depends on the patient's health condition."  </item>
+        <item> "The dentist extracted one of my teeth."  </item>
+        <item> "More die by food than by famine."  </item>
+        <item> "It's quite clear that the electric car is technically feasible."  </item>
+        <item> "The earth has a finite number of wood resource which we must protect."  </item>
+        <item> "I returned my dress because it had a flaw in it."  </item>
+        <item> "Vegetable prices fluctuate according to the season."  </item>
+        <item> "The noise made it hard for me to focus on work."  </item>
+        <item> "Fortified against the cold by a heavy coat, she went out into the snow."  </item>
+        <item> "Skyscrapers must have a strong framework to support all the floors."  </item>
+        <item> "You must stop spending your money on frivolous purchases."  </item>
+        <item> "His legs have now stopped to function so he needs to use a wheelchair."  </item>
+        <item> "Fresh air is fundamental to good health."  </item>
+        <item> "The child had a gap between her two front teeth."  </item>
+        <item> "The voice on the phone was too garbled to understand."  </item>
+        <item> "Wind turbines generate electricity for the local community."  </item>
+        <item> "After getting fired from his job, he could no longer live the grandiose lifestyle to which he had become accustomed."  </item>
+        <item> "The plot of the film is just a hackneyed boy-meets-girl scenario."  </item>
+        <item> "Files have been stored in such a haphazard manner that they are impossible to find."  </item>
+        <item> "We are having an extremely harsh winter."  </item>
+        <item> "You will have time for a hasty snack before the train leaves."  </item>
+        <item> "Wintry conditions are making roads hazardous for drivers in the northeast of England."  </item>
+        <item> "I didn't hesitate for a moment about taking the job."  </item>
+        <item> "She's high up in the management hierarchy."  </item>
+        <item> "I've never considered my disability a hindrance, but other people have."  </item>
+        <item> "Bamboo is a sort of hollow plant."  </item>
+        <item> "The haunted house filled me with horror."  </item>
+        <item> "He found her manner towards him distinctly hostile."  </item>
+        <item> "One hypothesis is that the victim fell asleep while driving."  </item>
+        <item> "The twins were completely identical."  </item>
+        <item> "A large percentage of the rural population was illiterate."  </item>
+        <item> "He illustrated his lecture with stories of his own experiences in the field."  </item>
+        <item> "Technology has had an irreversible impact on society."  </item>
+        <item> "Tiredness can seriously impair your ability to drive."  </item>
+        <item> "We need to implement a better plan for stop global warming."  </item>
+        <item> "War implies fighting and death."  </item>
+        <item> "The Act imposes more stringent regulations on atmospheric pollution."  </item>
+        <item> "These medical bills are going to impoverish me."  </item>
+        <item> "A little bonus will give the employees an incentive to work harder."  </item>
+        <item> "Her children's incessant fighting started to irritate her."  </item>
+        <item> "Risks are incidental to the work of a firefighter."  </item>
+        <item> "I want to point out he was a terrible speaker and could incite a crowd."  </item>
+        <item> "My inclination is to go to bed early."  </item>
+        <item> "The incompetent worker was fired from his job."  </item>
+        <item> "The team's performance has been highly inconsistent this season."  </item>
+        <item> "Her indefatigable spirit helped her to cope with cancer."  </item>
+        <item> "He’s the indisputable star of the basketball team."  </item>
+        <item> "Watching TV is an ineffective way to spend your free time."  </item>
+        <item> "Getting wet is inevitable if you are going to try to give your dog a bath"  </item>
+        <item> "I inferred that she was annoyed based on her body language."  </item>
+        <item> "I used a pump to inflate the bike tyre."  </item>
+        <item> "Those so-called friends of hers are a bad influence on her."  </item>
+        <item> "An unhappy family life may inhibit children's learning."  </item>
+        <item> "Once the initial shock had worn off, I got to like my new hairstyle."  </item>
+        <item> "He refused to answer inquiries from the media about his marriage."  </item>
+        <item> "Rituals and festivals form an integral part of every human society."  </item>
+        <item> "When making a cake, you need to fully integrate the wet and dry ingredients."  </item>
+        <item> "She needed a sign language expert to interpret what the doctor was saying to her."  </item>
+        <item> "The man had to intervene in order to stop these kids from fighting."  </item>
+        <item> "The intrepid mountain climber reached the top of Mt. Everest."  </item>
+        <item> "The watch mechanism is extremely intricate."  </item>
+        <item> "He found the reporters' questions too personal and very invasive."  </item>
+        <item> "The police are investigating the crime scene."  </item>
+        <item> "She was recognised to be highly jealous and irascible."  </item>
+        <item> "The irony is that when she finally got the job, she discovered he didn't like it."  </item>
+        <item> "Not sure which direction to go in, he stood irresolute."  </item>
+        <item> "He always speaks in obscure legal jargon."  </item>
+        <item> "The newlyweds jointly bought a piggy bank to save money for the future."  </item>
+        <item> "Some people seem to have a knack for making money."  </item>
+        <item> "Building a house requires a lot of labor."  </item>
+        <item> "Being addicted to computer games makes him lag behind in his class."  </item>
+        <item> "His cartoon mercilessly lampoons the leading politician of the day."  </item>
+        <item> "During winter break, my plants languished since I was visiting my parents and couldn’t water them."  </item>
+        <item> "Professor John is giving us a lecture on poetry."  </item>
+        <item> "I was very leery of him after I found out he had lied to Jennifer."  </item>
+        <item> "The way she became mayor is completely legitimate."  </item>
+        <item> "They believe that judges are too lenient with terrorist suspects."  </item>
+        <item> "I'll very likely be at home all day and watch TV."  </item>
+        <item> "The ludicrous sight of their teachers in Halloween costumes."  </item>
+        <item> "Vitamin C helps maintain healthy connective tissue."  </item>
+        <item> "Scientists are on the brink of making a major new discovery."  </item>
+
+
+    </string-array>
+
+</resources>

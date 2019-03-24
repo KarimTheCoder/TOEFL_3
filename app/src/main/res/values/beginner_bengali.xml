@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string-array name="beginner_bengali">
+
+
+        <item> "প্রচুর"  </item>
+        <item> "একত্রিত করা"  </item>
+        <item> "সঠিক"  </item>
+        <item> "অভ্যস্ত"  </item>
+        <item> "অর্জন"  </item>
+        <item> "অনড়"  </item>
+        <item> "পর্যাপ্ত"  </item>
+        <item> "পার্শ্ববর্তী"  </item>
+        <item> "সমন্বয় করা"  </item>
+        <item> "সুবিধা"  </item>
+        <item> "সমর্থন করা"  </item>
+        <item> "প্রতিকূল"  </item>
+        <item> "একত্র করা"  </item>
+        <item> "আক্রমনাত্মক"  </item>
+        <item> "বরাদ্দ করা"  </item>
+        <item> "বিকল্প"  </item>
+        <item> "অপেশাদার"  </item>
+        <item> "অস্পষ্ট"  </item>
+        <item> "উচ্চাকাঙ্ক্ষী"  </item>
+        <item> "সংশোধন করা"  </item>
+        <item> "প্রচুর"  </item>
+        <item> "অস্বাভাবিকতা"  </item>
+        <item> "বার্ষিক"  </item>
+        <item> "শত্রুভাবাপন্ন করে তোলা"  </item>
+        <item> "মনোভাব"  </item>
+        <item> "কৃতিত্ব দেয়া"  </item>
+        <item> "খেয়ালমাফিক"  </item>
+        <item> "শ্রমসাধ্য"  </item>
+        <item> "প্রশমিত করা"  </item>
+        <item> "অনুমান"  </item>
+        <item> "বৃদ্ধি করা"  </item>
+        <item> "উপকার করা"  </item>
+        <item> "তীব্র ভর্ৎসনা করা"  </item>
+        <item> "অর্পণ করা"  </item>
+        <item> "বড়াই করা"  </item>
+        <item> "সম্মুখে ঠেলিয়া দেত্তয়া"  </item>
+        <item> "কটু"  </item>
+        <item> "সংক্ষিপ্ত"  </item>
+        <item> "অসভ্য"  </item>
+        <item> "কর্কশ শব্দ"  </item>
+        <item> "থামা"  </item>
+        <item> "বিরুদ্ধ সমালোচনা করা"  </item>
+        <item> "সময়ানুক্রমিক"  </item>
+        <item> "পরিষ্কার করা"  </item>
+        <item> "সংযুক্ত হওয়া"  </item>
+        <item> "বাধ্য করা"  </item>
+        <item> "অবগত"  </item>
+        <item> "সংযোগ"  </item>
+        <item> "পরিসীমায় মিলে যাওয়া"  </item>
+        <item> "ভেঙে পড়া"  </item>
+        <item> "ধাক্কা লাগা"  </item>
+        <item> "প্রতিশ্রুতি"  </item>
+        <item> "সম্প্রদায়"  </item>
+        <item> "লুকান"  </item>
+        <item> "একমত হত্তয়া"  </item>
+        <item> "দ্বন্দ্ব"  </item>
+        <item> "রূদ্ধ করা"  </item>
+        <item> "ভাবা"  </item>
+        <item> "অবিরত"  </item>
+        <item> "বিপরীত হত্তয়া"  </item>
+        <item> "কোনো কিছু ঘটাতে সাহায্য করা"  </item>
+        <item> "বহন করা"  </item>
+        <item> "প্রচুর"  </item>
+        <item> "মূল"  </item>
+        <item> "ক্ষয় করা"  </item>
+        <item> "অসুবিধাজনক"  </item>
+        <item> "পাঠ্যসুচি"  </item>
+        <item> "উপাত্ত"  </item>
+        <item> "পতন ঘটা"  </item>
+        <item> "প্রবঁচনা করা"  </item>
+        <item> "রহস্যোদ্ধার করা"  </item>
+        <item> "ঘোষণা"  </item>
+        <item> "প্রত্যাখ্যান করা"  </item>
+        <item> "অধ: পতন করা"  </item>
+        <item> "প্রদর্শন"  </item>
+        <item> "অস্বীকার করা"  </item>
+        <item> "গ্রাস করা"  </item>
+        <item> "জমা করা"  </item>
+        <item> "কাম্য"  </item>
+        <item> "ঘৃণার চক্ষে দেখা"  </item>
+        <item> "সনাক্ত করা"  </item>
+        <item> "বাধা দেত্তয়া"  </item>
+        <item> "পথভ্রষ্ট করা"  </item>
+        <item> "উদ্ভাবন করা"  </item>
+        <item> "সুদীর্ঘ বিতর্ক"  </item>
+        <item> "অপ্রাসঙ্গিক হত্তয়া"  </item>
+        <item> "উভয়সঙ্কট"  </item>
+        <item> "হ্রাস করা"  </item>
+        <item> "বিন্যস্ত করা"  </item>
+        <item> "অসমজ্ঞ্জস"  </item>
+        <item> "ব্যাহত করা"  </item>
+        <item> "বিকৃত করা"  </item>
+        <item> "বিতরণ করা"  </item>
+        <item> "বিচিত্র"  </item>
+        <item> "গতিমুখ বদলে দেওয়া"  </item>
+        <item> "প্রগতিশীল"  </item>
+        <item> "স্বস্তিবিধান করা"  </item>
+        <item> "কার্যক্ষম"  </item>
+        <item> "অপসারিত করা"  </item>
+        <item> "অভিজাত"  </item>
+    </string-array>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</resources>
