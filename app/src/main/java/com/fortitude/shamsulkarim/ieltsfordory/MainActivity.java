@@ -202,8 +202,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
 //        bottomNavigation.setOnMenuItemClickListener(this);
 
         homeView = (ImageView)findViewById(R.id.no_word_home);
-        wordsView = (ImageView)findViewById(R.id.words);
-        learnedView = (ImageView)findViewById(R.id.learned);
+
 //        settingsView = (ImageView)findViewById(R.id.settings);
 //        favoriteView = (ImageView)findViewById(R.id.favorite_home);
 //        bottomBarBackground = (ImageView)findViewById(R.id.bottom_bar_backgroung);
