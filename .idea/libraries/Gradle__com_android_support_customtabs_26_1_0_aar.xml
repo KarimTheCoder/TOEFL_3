@@ -1,8 +1,8 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:customtabs:26.1.0@aar">
+  <library name="Gradle: com.android.support:customtabs:26.1.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/customtabs-26.1.0.aar/89a90a83b3c090643933d59efa8eca4a/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/customtabs-26.1.0.aar/89a90a83b3c090643933d59efa8eca4a/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/customtabs-26.1.0.aar/11b762dd619f35c1421e14c635609073/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/customtabs-26.1.0.aar/11b762dd619f35c1421e14c635609073/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

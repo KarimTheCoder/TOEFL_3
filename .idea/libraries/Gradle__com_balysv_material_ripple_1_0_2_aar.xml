@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.balysv:material-ripple:1.0.2@aar">
+  <library name="Gradle: com.balysv:material-ripple:1.0.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/cbab5bafcdbc81d153a2668bf7091b7f/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/cbab5bafcdbc81d153a2668bf7091b7f/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/39344314fda8138040d816a13ca4dd29/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/39344314fda8138040d816a13ca4dd29/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-ripple-1.0.2.aar/39344314fda8138040d816a13ca4dd29/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

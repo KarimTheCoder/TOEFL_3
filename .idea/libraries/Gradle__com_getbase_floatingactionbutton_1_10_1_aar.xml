@@ -1,11 +1,12 @@
 <component name="libraryTable">
-  <library name="Gradle: com.getbase:floatingactionbutton:1.10.1@aar">
+  <library name="Gradle: com.getbase:floatingactionbutton:1.10.1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/5093b87aa36ddc57dbf5f7342695bd95/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/daf1e3a4690e38355865e8ae5cbd524a/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/5093b87aa36ddc57dbf5f7342695bd95/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/5093b87aa36ddc57dbf5f7342695bd95/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/daf1e3a4690e38355865e8ae5cbd524a/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/daf1e3a4690e38355865e8ae5cbd524a/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/floatingactionbutton-1.10.1.aar/daf1e3a4690e38355865e8ae5cbd524a/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

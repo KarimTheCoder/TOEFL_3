@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.github.clans:fab:1.6.4@aar">
+  <library name="Gradle: com.github.clans:fab:1.6.4@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/825bfba83aa03a9bb366caf5931c814c/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/825bfba83aa03a9bb366caf5931c814c/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/0045f286c539043b05febb86f7f17126/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/0045f286c539043b05febb86f7f17126/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.6.4.aar/0045f286c539043b05febb86f7f17126/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

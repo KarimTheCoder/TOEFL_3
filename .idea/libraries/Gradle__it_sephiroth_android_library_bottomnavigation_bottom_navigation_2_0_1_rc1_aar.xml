@@ -1,11 +1,12 @@
 <component name="libraryTable">
-  <library name="Gradle: it.sephiroth.android.library.bottomnavigation:bottom-navigation:2.0.1-rc1@aar">
+  <library name="Gradle: it.sephiroth.android.library.bottomnavigation:bottom-navigation:2.0.1-rc1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/7af10acb3c6476a9b883cf58b368f24a/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/7af10acb3c6476a9b883cf58b368f24a/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/7af10acb3c6476a9b883cf58b368f24a/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

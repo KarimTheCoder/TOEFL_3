@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:design:27.1.1@aar">
+  <library name="Gradle: com.android.support:design:27.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/design-27.1.1.aar/da55b553f0d64e8d85f5bbbe5a5cc4b4/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/design-27.1.1.aar/da55b553f0d64e8d85f5bbbe5a5cc4b4/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/design-27.1.1.aar/a15524e55d3a89aea9e138f5901ee5a6/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/design-27.1.1.aar/a15524e55d3a89aea9e138f5901ee5a6/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/design-27.1.1.aar/a15524e55d3a89aea9e138f5901ee5a6/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

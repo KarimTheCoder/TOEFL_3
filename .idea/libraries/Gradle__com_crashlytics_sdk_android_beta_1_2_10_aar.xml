@@ -1,8 +1,8 @@
 <component name="libraryTable">
-  <library name="Gradle: com.crashlytics.sdk.android:beta:1.2.10@aar">
+  <library name="Gradle: com.crashlytics.sdk.android:beta:1.2.10@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/beta-1.2.10.aar/e0a201fd292b0daa53b55639167b2058/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/beta-1.2.10.aar/e0a201fd292b0daa53b55639167b2058/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/beta-1.2.10.aar/d1c1eb880603840e30558c9cb82820df/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/beta-1.2.10.aar/d1c1eb880603840e30558c9cb82820df/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.google.firebase:firebase-crash:16.2.0@aar">
+  <library name="Gradle: com.google.firebase:firebase-crash:16.2.0@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-crash-16.2.0.aar/b43c70383be15a439e9b48cf470efb6c/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-crash-16.2.0.aar/b43c70383be15a439e9b48cf470efb6c/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-crash-16.2.0.aar/c917318e099c9dba5260d7f53c85227f/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-crash-16.2.0.aar/c917318e099c9dba5260d7f53c85227f/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-crash-16.2.0.aar/c917318e099c9dba5260d7f53c85227f/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

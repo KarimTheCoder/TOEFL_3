@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.kyleduo.switchbutton:library:1.4.6@aar">
+  <library name="Gradle: com.kyleduo.switchbutton:library:1.4.6@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/c2bc44c2928ff8dc57c97993ea4082aa/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/c2bc44c2928ff8dc57c97993ea4082aa/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/dfc0badb4eb3380adc363108cabd127d/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/dfc0badb4eb3380adc363108cabd127d/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/library-1.4.6.aar/dfc0badb4eb3380adc363108cabd127d/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

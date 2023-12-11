@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.scalified:fab:1.1.3@aar">
+  <library name="Gradle: com.scalified:fab:1.1.3@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.1.3.aar/79a78a087a1d1cb51425f42119639af9/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.1.3.aar/79a78a087a1d1cb51425f42119639af9/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.1.3.aar/7cbd5eb0b2f44230f3df4dfe65791fdf/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.1.3.aar/7cbd5eb0b2f44230f3df4dfe65791fdf/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/fab-1.1.3.aar/7cbd5eb0b2f44230f3df4dfe65791fdf/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

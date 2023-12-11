@@ -1,8 +1,8 @@
 <component name="libraryTable">
-  <library name="Gradle: com.google.firebase:firebase-core:16.0.3@aar">
+  <library name="Gradle: com.google.firebase:firebase-core:16.0.3@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-core-16.0.3.aar/9c23c4153db178372b9d50f8268f9eb1/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-core-16.0.3.aar/9c23c4153db178372b9d50f8268f9eb1/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-core-16.0.3.aar/a61b8c93a87bd6245446829d0c7b445b/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/firebase-core-16.0.3.aar/a61b8c93a87bd6245446829d0c7b445b/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

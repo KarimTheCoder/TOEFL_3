@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:recyclerview-v7:27.1.1@aar">
+  <library name="Gradle: com.android.support:recyclerview-v7:27.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/recyclerview-v7-27.1.1.aar/a5293804b3b72aef132af2f14c1aeab3/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/recyclerview-v7-27.1.1.aar/a5293804b3b72aef132af2f14c1aeab3/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/recyclerview-v7-27.1.1.aar/82287e27eb2da4edfd8e2ab7341a0331/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/recyclerview-v7-27.1.1.aar/82287e27eb2da4edfd8e2ab7341a0331/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/recyclerview-v7-27.1.1.aar/82287e27eb2da4edfd8e2ab7341a0331/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

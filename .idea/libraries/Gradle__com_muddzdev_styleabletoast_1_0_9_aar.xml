@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.muddzdev:styleabletoast:1.0.9@aar">
+  <library name="Gradle: com.muddzdev:styleabletoast:1.0.9@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/f349a150f3e6a1e4d9ce55d465cce848/res" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/f349a150f3e6a1e4d9ce55d465cce848/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/b9439789ccaf09e2d99a64e3a3e4c3bf/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/b9439789ccaf09e2d99a64e3a3e4c3bf/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/styleabletoast-1.0.9.aar/b9439789ccaf09e2d99a64e3a3e4c3bf/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

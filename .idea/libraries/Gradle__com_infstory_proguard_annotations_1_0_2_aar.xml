@@ -1,8 +1,8 @@
 <component name="libraryTable">
-  <library name="Gradle: com.infstory:proguard-annotations:1.0.2@aar">
+  <library name="Gradle: com.infstory:proguard-annotations:1.0.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/f584beb2b64de4b6080203baacad3ab6/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/f584beb2b64de4b6080203baacad3ab6/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/0e08ed2ed17f09b79d3033934c5e5d55/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/0e08ed2ed17f09b79d3033934c5e5d55/jars/classes.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>

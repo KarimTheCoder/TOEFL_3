@@ -1,8 +1,9 @@
 <component name="libraryTable">
-  <library name="Gradle: com.android.support:support-core-ui:27.1.1@aar">
+  <library name="Gradle: com.android.support:support-core-ui:27.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-core-ui-27.1.1.aar/55cd714cd68bc9c798639d2f13fb99cd/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-core-ui-27.1.1.aar/55cd714cd68bc9c798639d2f13fb99cd/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-core-ui-27.1.1.aar/11265ec9bd3e13692a2da1aa5f6017b1/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-core-ui-27.1.1.aar/11265ec9bd3e13692a2da1aa5f6017b1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/support-core-ui-27.1.1.aar/11265ec9bd3e13692a2da1aa5f6017b1/res" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
