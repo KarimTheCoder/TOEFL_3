@@ -1,13 +1,13 @@
 <component name="libraryTable">
   <library name="Gradle: com.github.ganfra:material-spinner:1.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/4c19be12a1898fb65db2ab17f16ed86c/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/4c19be12a1898fb65db2ab17f16ed86c/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/material-spinner-1.1.1.aar/4c19be12a1898fb65db2ab17f16ed86c/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/dce02619734787a7a494075e4545273a/transformed/jetified-material-spinner-1.1.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/dce02619734787a7a494075e4545273a/transformed/jetified-material-spinner-1.1.1/res" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/dce02619734787a7a494075e4545273a/transformed/jetified-material-spinner-1.1.1/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
-      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.github.ganfra/material-spinner/1.1.1/dfedd594fc5f71ab9bd68b5b44d56b1c0a35c4e6/material-spinner-1.1.1-sources.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/com.github.ganfra/material-spinner/1.1.1/dfedd594fc5f71ab9bd68b5b44d56b1c0a35c4e6/material-spinner-1.1.1-sources.jar!/" />
     </SOURCES>
   </library>
 </component>

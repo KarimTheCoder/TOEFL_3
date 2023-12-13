@@ -5,7 +5,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey100"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.LearnedWords">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.LearnedWords">
 
     <!-- TODO: Update blank fragment layout -->
 
@@ -13,7 +13,7 @@
 
 
 
-    <android.support.v7.widget.RecyclerView
+    <androidx.recyclerview.widget.RecyclerView
 
         android:id="@+id/recycler_view_learned_words"
         android:layout_width="wrap_content"
@@ -23,7 +23,7 @@
          />
 
 
-    <android.support.v7.widget.Toolbar
+    <androidx.appcompat.widget.Toolbar
         android:layout_alignParentTop="true"
         android:layout_width="match_parent"
         android:layout_height="66dp"
@@ -50,7 +50,7 @@
 
         />
 
-    <android.support.v7.widget.AppCompatSpinner
+    <androidx.appcompat.widget.AppCompatSpinner
         android:entries="@array/spinner_options"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -64,7 +64,7 @@
         >
 
 
-    </android.support.v7.widget.AppCompatSpinner>
+    </androidx.appcompat.widget.AppCompatSpinner>
 
     <View
         android:layout_width="match_parent"
@@ -125,7 +125,7 @@
         />
 
 
-    <com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.Fab
+    <com.fortitude.shamsulkarim.ieltsfordory.utils.Fab
         android:id="@+id/fab"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -149,7 +149,7 @@
         android:orientation="vertical">
 
     <!-- Sheet that contains your items -->
-    <android.support.v7.widget.CardView
+    <androidx.cardview.widget.CardView
         android:id="@+id/fab_sheet"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -190,7 +190,7 @@
         </LinearLayout>
 
 
-    </android.support.v7.widget.CardView>
+    </androidx.cardview.widget.CardView>
     </io.codetail.widget.RevealLinearLayout>
 
 

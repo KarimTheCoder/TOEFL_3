@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="@color/grey100"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.FavoriteWords">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.fragments.FavoriteWords">
 
 
     <TextView
@@ -31,21 +31,21 @@
         android:layout_centerInParent="true"
         />
 
-    <android.support.v7.widget.RecyclerView
+    <androidx.recyclerview.widget.RecyclerView
         android:layout_below="@+id/favoriteToolbar"
         android:layout_above="@+id/dummy_bottom_navigation"
         android:id="@+id/recycler_view_favorite_words"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
-    <android.support.v7.widget.RecyclerView
+    <androidx.recyclerview.widget.RecyclerView
         android:layout_below="@+id/favoriteToolbar"
         android:layout_above="@+id/dummy_bottom_navigation"
         android:id="@+id/recycler_view_word_favorite"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
-    <android.support.v7.widget.Toolbar
+    <androidx.appcompat.widget.Toolbar
         android:layout_alignParentTop="true"
         android:layout_width="match_parent"
         android:layout_height="66dp"

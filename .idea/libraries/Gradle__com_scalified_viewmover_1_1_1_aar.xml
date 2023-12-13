@@ -1,12 +1,14 @@
 <component name="libraryTable">
   <library name="Gradle: com.scalified:viewmover:1.1.1@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/viewmover-1.1.1.aar/69d95ad040a22501bddec38300a218b2/jars/classes.jar!/" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/viewmover-1.1.1.aar/69d95ad040a22501bddec38300a218b2/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/eb04f4aafd8440305a37c1ea70086a3e/transformed/jetified-viewmover-1.1.1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/eb04f4aafd8440305a37c1ea70086a3e/transformed/jetified-viewmover-1.1.1/AndroidManifest.xml" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/com.scalified/viewmover/1.1.1/af071df6e2784c3f29bd491ebed7af67e2f32043/viewmover-1.1.1-javadoc.jar!/" />
+    </JAVADOC>
     <SOURCES>
-      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.scalified/viewmover/1.1.1/692023057a15e42410acbe9010eadc753dd65e6d/viewmover-1.1.1-sources.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/com.scalified/viewmover/1.1.1/692023057a15e42410acbe9010eadc753dd65e6d/viewmover-1.1.1-sources.jar!/" />
     </SOURCES>
   </library>
 </component>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 
-<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/activity_start_training"
@@ -8,7 +8,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.StartTrainingActivity"
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.train.StartTrainingActivity"
     >
 
 
@@ -23,17 +23,17 @@
         android:layout_height="0dp">
 
 
-        <android.support.constraint.ConstraintLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent">
 
-            <android.support.v7.widget.Toolbar
+            <androidx.appcompat.widget.Toolbar
                 android:id="@+id/start_training_toolbar"
                 android:background="#fff"
                 app:titleTextColor="@color/lowColor"
                 app:title="Beginner"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"></android.support.v7.widget.Toolbar>
+                android:layout_height="wrap_content"></androidx.appcompat.widget.Toolbar>
 
 
             <View
@@ -43,7 +43,7 @@
                 android:background="@drawable/dropshadow"
                 ></View>
 
-            <android.support.v7.widget.CardView
+            <androidx.cardview.widget.CardView
                 app:layout_constraintTop_toBottomOf="@id/start_training_toolbar"
                 android:id="@+id/status_card"
                 android:layout_width="match_parent"
@@ -60,7 +60,7 @@
                 >
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent">
 
@@ -127,9 +127,9 @@
                         app:rcBackgroundPadding="5dp" />
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
-            </android.support.v7.widget.CardView>
+            </androidx.cardview.widget.CardView>
 
 
 
@@ -143,7 +143,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/status_card">
 
-                <android.support.v7.widget.CardView
+                <androidx.cardview.widget.CardView
                     android:id="@+id/go_pro_card"
                     android:layout_width="match_parent"
                     android:layout_height="130dp"
@@ -158,7 +158,7 @@
                     app:cardCornerRadius="10dp">
 
 
-                    <android.support.constraint.ConstraintLayout
+                    <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="match_parent"
                         android:layout_height="match_parent">
 
@@ -204,10 +204,10 @@
 
 
 
-                    </android.support.constraint.ConstraintLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
 
-                </android.support.v7.widget.CardView>
-                <android.support.v7.widget.CardView
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
                     android:id="@+id/fund_card"
                     android:layout_width="match_parent"
                     android:layout_height="70dp"
@@ -222,7 +222,7 @@
                     app:cardCornerRadius="10dp">
 
 
-                    <android.support.constraint.ConstraintLayout
+                    <androidx.constraintlayout.widget.ConstraintLayout
                         android:layout_width="match_parent"
                         android:layout_height="match_parent">
 
@@ -260,14 +260,14 @@
 
 
 
-                    </android.support.constraint.ConstraintLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
 
-                </android.support.v7.widget.CardView>
+                </androidx.cardview.widget.CardView>
 
 
             </LinearLayout>
 
-        </android.support.constraint.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
 
 
     </ScrollView>
@@ -321,4 +321,4 @@
 
 
 
-</android.support.constraint.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.WordAdapters.NewSettingActivity">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity">
 
 
 
-    <android.support.v7.widget.Toolbar
+    <androidx.appcompat.widget.Toolbar
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginRight="0dp"
@@ -20,7 +20,7 @@
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintTop_toTopOf="parent"
         android:layout_marginTop="0dp"
-        android:id="@+id/ns_toolbar"></android.support.v7.widget.Toolbar>
+        android:id="@+id/ns_toolbar"></androidx.appcompat.widget.Toolbar>
 
     <ScrollView
         android:layout_width="0dp"
@@ -34,7 +34,7 @@
         android:layout_marginTop="0dp"
         app:layout_constraintTop_toBottomOf="@+id/view16">
 
-        <android.support.constraint.ConstraintLayout
+        <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_marginBottom="10dp"
@@ -47,7 +47,7 @@
             android:layout_marginTop="0dp">
 
 
-            <android.support.v7.widget.CardView
+            <androidx.cardview.widget.CardView
 
                 app:cardBackgroundColor="@color/colorPrimary"
                 app:cardCornerRadius="5dp"
@@ -60,7 +60,7 @@
                 android:layout_marginTop="8dp"
                 android:id="@+id/cardView">
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content">
 
@@ -85,7 +85,7 @@
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent" />
 
-                    <android.support.v7.widget.RecyclerView
+                    <androidx.recyclerview.widget.RecyclerView
                         android:id="@+id/choose_language_setting"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
@@ -99,7 +99,7 @@
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toBottomOf="@+id/textView3">
 
-                    </android.support.v7.widget.RecyclerView>
+                    </androidx.recyclerview.widget.RecyclerView>
 
 
 
@@ -172,11 +172,11 @@
 
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
-            <android.support.v7.widget.CardView
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
                 app:cardCornerRadius="5dp"
                 app:cardElevation="1dp"
                 android:layout_width="0dp"
@@ -191,7 +191,7 @@
                 app:layout_constraintHorizontal_bias="0.0">
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp">
 
@@ -266,11 +266,11 @@
 
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
-            <android.support.v7.widget.CardView
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
                 app:cardCornerRadius="5dp"
                 app:cardElevation="1dp"
                 android:layout_width="0dp"
@@ -285,7 +285,7 @@
                 app:layout_constraintHorizontal_bias="0.0">
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp">
 
@@ -333,7 +333,7 @@
 
 
 
-                    <android.support.v7.widget.AppCompatSpinner
+                    <androidx.appcompat.widget.AppCompatSpinner
                         android:entries="@array/words_per_session_array"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -343,16 +343,16 @@
                         android:layout_marginBottom="8dp"
                         app:layout_constraintTop_toTopOf="parent"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/wps_spinner"></android.support.v7.widget.AppCompatSpinner>
+                        android:id="@+id/wps_spinner"></androidx.appcompat.widget.AppCompatSpinner>
 
 
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
-            <android.support.v7.widget.CardView
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
                 app:cardCornerRadius="5dp"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -366,7 +366,7 @@
                 android:id="@+id/cardView3">
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp">
 
@@ -413,7 +413,7 @@
                         app:layout_constraintTop_toBottomOf="@+id/view1" />
 
 
-                    <android.support.v7.widget.AppCompatSpinner
+                    <androidx.appcompat.widget.AppCompatSpinner
                         android:id="@+id/rps_spinner"
                         android:entries="@array/words_per_session_array"
                         android:layout_width="wrap_content"
@@ -424,14 +424,14 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
-                        app:layout_constraintVertical_bias="0.45"></android.support.v7.widget.AppCompatSpinner>
+                        app:layout_constraintVertical_bias="0.45"></androidx.appcompat.widget.AppCompatSpinner>
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
-            <android.support.v7.widget.CardView
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
                 app:cardCornerRadius="5dp"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -446,7 +446,7 @@
                 android:layout_marginBottom="8dp">
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp"
                     android:layout_marginBottom="10dp"
@@ -508,12 +508,12 @@
 
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
+            </androidx.cardview.widget.CardView>
 
-            <android.support.v7.widget.CardView
+            <androidx.cardview.widget.CardView
                 android:id="@+id/cardView6"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -527,7 +527,7 @@
                 app:layout_constraintTop_toBottomOf="@+id/cardView4">
 
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="80dp">
 
@@ -574,7 +574,7 @@
                         app:layout_constraintTop_toBottomOf="@+id/viewi" />
 
 
-                    <android.support.v7.widget.AppCompatSpinner
+                    <androidx.appcompat.widget.AppCompatSpinner
                         android:id="@+id/image_quality_spinner"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
@@ -585,14 +585,14 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
-                        app:layout_constraintVertical_bias="0.45"></android.support.v7.widget.AppCompatSpinner>
+                        app:layout_constraintVertical_bias="0.45"></androidx.appcompat.widget.AppCompatSpinner>
 
 
-                </android.support.constraint.ConstraintLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-            </android.support.v7.widget.CardView>
-            <android.support.v7.widget.CardView
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView
                 android:id="@+id/privacy_policy_card"
                 android:layout_width="match_parent"
                 android:layout_height="48sp"
@@ -608,7 +608,7 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/cardView6">
 
-                <android.support.constraint.ConstraintLayout
+                <androidx.constraintlayout.widget.ConstraintLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent">
 
@@ -625,11 +625,11 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintStart_toStartOf="parent"
                         app:layout_constraintTop_toTopOf="parent" />
-                </android.support.constraint.ConstraintLayout>
-            </android.support.v7.widget.CardView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
 
 
-        </android.support.constraint.ConstraintLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
 
 
 
@@ -683,4 +683,4 @@
         android:id="@+id/view16"></View>
 
 
-</android.support.constraint.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

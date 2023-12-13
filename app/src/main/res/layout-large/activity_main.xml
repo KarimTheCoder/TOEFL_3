@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="#E5E5E5"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.MainActivity">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity">
 
 
 

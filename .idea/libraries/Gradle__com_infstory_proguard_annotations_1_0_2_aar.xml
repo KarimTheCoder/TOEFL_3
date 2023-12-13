@@ -1,12 +1,14 @@
 <component name="libraryTable">
   <library name="Gradle: com.infstory:proguard-annotations:1.0.2@aar" external-system-id="GRADLE">
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/0e08ed2ed17f09b79d3033934c5e5d55/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/proguard-annotations-1.0.2.aar/0e08ed2ed17f09b79d3033934c5e5d55/jars/classes.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/aee4dbd1502baa964174d48e0748d7c2/transformed/jetified-proguard-annotations-1.0.2/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/aee4dbd1502baa964174d48e0748d7c2/transformed/jetified-proguard-annotations-1.0.2/AndroidManifest.xml" />
     </CLASSES>
-    <JAVADOC />
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/com.infstory/proguard-annotations/1.0.2/ba237123414b90177ff1cc50a756abf95f3ec191/proguard-annotations-1.0.2-javadoc.jar!/" />
+    </JAVADOC>
     <SOURCES>
-      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.infstory/proguard-annotations/1.0.2/200c47f281952536639a84e565a0cd37816d26b1/proguard-annotations-1.0.2-sources.jar!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/com.infstory/proguard-annotations/1.0.2/200c47f281952536639a84e565a0cd37816d26b1/proguard-annotations-1.0.2-sources.jar!/" />
     </SOURCES>
   </library>
 </component>

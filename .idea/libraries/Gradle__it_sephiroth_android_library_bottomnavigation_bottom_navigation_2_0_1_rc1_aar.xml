@@ -1,12 +1,12 @@
 <component name="libraryTable">
   <library name="Gradle: it.sephiroth.android.library.bottomnavigation:bottom-navigation:2.0.1-rc1@aar" external-system-id="GRADLE">
     <ANNOTATIONS>
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/annotations.zip!/" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/655b94148d79003bd615e677727f949a/transformed/jetified-bottom-navigation-2.0.1-rc1/annotations.zip!/" />
     </ANNOTATIONS>
     <CLASSES>
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/res" />
-      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/AndroidManifest.xml" />
-      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/bottom-navigation-2.0.1-rc1.aar/eabb0d6b6461d637281d528966803a23/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/655b94148d79003bd615e677727f949a/transformed/jetified-bottom-navigation-2.0.1-rc1/res" />
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/655b94148d79003bd615e677727f949a/transformed/jetified-bottom-navigation-2.0.1-rc1/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/655b94148d79003bd615e677727f949a/transformed/jetified-bottom-navigation-2.0.1-rc1/AndroidManifest.xml" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
