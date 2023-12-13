@@ -3,13 +3,13 @@ apply plugin: 'com.android.application'
 android {
     namespace "com.fortitude.shamsulkarim.ieltsfordory"
     compileSdk 34
-    buildToolsVersion '34.0.0'
+//    buildToolsVersion '34.0.0'
     defaultConfig {
         applicationId 'com.fortitude.shamsulkarim.toefl'
         minSdk 26
         targetSdk 34
-        versionCode 32
-        versionName "3.7.0"
+        versionCode 33
+        versionName "3.7.1"
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
     }
     buildTypes {

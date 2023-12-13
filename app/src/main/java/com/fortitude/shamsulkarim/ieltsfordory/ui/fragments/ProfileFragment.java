@@ -91,6 +91,9 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         hour = localData.get_hour();
         min = localData.get_min();
         setReminder = v.findViewById(R.id.set_alarm);
+        setReminder.setEnabled(false);
+        reminderSwitch.setChecked(false);
+        reminderSwitch.setEnabled(false);
         tvTime.setText(getFormatedTime(hour, min));
         downloadVocabularyBuilder = v.findViewById(R.id.download_vocabulary_builder);
 
@@ -107,40 +110,40 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         if(!sp.contains("defaultAlarm")){
 
-            reminderSwitch.setChecked(true);
-            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
-            tvTime.setText(getFormatedTime(hour, min));
-            setReminder.setAlpha(1f);
+//            reminderSwitch.setChecked(true);
+//            NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, 18, 0);
+//            tvTime.setText(getFormatedTime(hour, min));
+//            setReminder.setAlpha(1f);
         }
 
 
 
 
-        reminderSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
-            @Override
-            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
-                localData.setReminderStatus(isChecked);
-                if (isChecked) {
-                    Log.d(TAG, "onCheckedChanged: true");
-                    NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, localData.get_hour(), localData.get_min());
-                    setReminder.setAlpha(1f);
-                } else {
-                    Log.d(TAG, "onCheckedChanged: false");
-                    NotificationScheduler.cancelReminder(getContext(), AlarmReceiver.class);
-                    setReminder.setAlpha(0.4f);
-                }
+//        reminderSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+//            @Override
+//            public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+//                localData.setReminderStatus(isChecked);
+//                if (isChecked) {
+//                    Log.d(TAG, "onCheckedChanged: true");
+//                    NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, localData.get_hour(), localData.get_min());
+//                    setReminder.setAlpha(1f);
+//                } else {
+//                    Log.d(TAG, "onCheckedChanged: false");
+//                    NotificationScheduler.cancelReminder(getContext(), AlarmReceiver.class);
+//                    setReminder.setAlpha(0.4f);
+//                }
+//
+//            }
+//        });
 
-            }
-        });
 
-
-        setReminder.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View view) {
-                if (localData.getReminderStatus())
-                    showTimePickerDialog(localData.get_hour(), localData.get_min());
-            }
-        });
+//        setReminder.setOnClickListener(new View.OnClickListener() {
+//            @Override
+//            public void onClick(View view) {
+//                if (localData.getReminderStatus())
+//                    showTimePickerDialog(localData.get_hour(), localData.get_min());
+//            }
+//        });
 
 
 
