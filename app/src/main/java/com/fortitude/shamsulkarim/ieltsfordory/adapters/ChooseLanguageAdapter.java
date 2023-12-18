@@ -81,14 +81,14 @@ public class ChooseLanguageAdapter extends RecyclerView.Adapter<ChooseLanguageAd
         @Override
         public void onClick(View v) {
 
-            int position = getAdapterPosition();
+            int position = getBindingAdapterPosition();
 
 
             if(v == flag  || v == languageName){
 
-                sp.edit().putInt("language",getAdapterPosition()).apply();
+                sp.edit().putInt("language",getBindingAdapterPosition()).apply();
 
-                StyleableToast.makeText(ctx, languages.get(getAdapterPosition()).getName()+" selected", 10, R.style.favorite).show();
+                StyleableToast.makeText(ctx, languages.get(getBindingAdapterPosition()).getName()+" selected", 10, R.style.favorite).show();
 
                 Handler handler = new Handler();
 

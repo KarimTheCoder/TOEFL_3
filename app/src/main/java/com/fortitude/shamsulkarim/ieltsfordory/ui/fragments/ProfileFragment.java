@@ -13,6 +13,7 @@ import android.os.Build;
 import android.os.Bundle;
 
 
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
@@ -24,7 +25,6 @@ import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CompoundButton;
 import android.widget.TextView;
 import android.widget.TimePicker;
 
@@ -33,10 +33,8 @@ import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDataba
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.BeginnerWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
-import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.AlarmReceiver;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.LocalData;
-import com.fortitude.shamsulkarim.ieltsfordory.utils.notification.NotificationScheduler;
+import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.SettingActivity;
+
 
 
 import java.text.SimpleDateFormat;
@@ -63,7 +61,6 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
     /// notification
 
     String TAG = "RemindMe";
-    LocalData localData;
 
     SwitchCompat reminderSwitch;
     TextView tvTime;
@@ -85,11 +82,10 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         //----------------------------
 
-        localData = new LocalData(getContext());
+
         reminderSwitch = v.findViewById(R.id.alarm_switch);
         tvTime = v.findViewById(R.id.alarm_time);
-        hour = localData.get_hour();
-        min = localData.get_min();
+
         setReminder = v.findViewById(R.id.set_alarm);
         setReminder.setEnabled(false);
         reminderSwitch.setChecked(false);
@@ -101,8 +97,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         //Toast.makeText(v.getContext(),"Reminder: "+localData.getReminderStatus(),Toast.LENGTH_LONG).show();
 
-        if (!localData.getReminderStatus())
-            setReminder.setAlpha(0.4f);
+
 
         sp = v.getContext().getSharedPreferences("com.example.shamsulkarim.vocabulary", Context.MODE_PRIVATE);
 
@@ -200,7 +195,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
     @Override
     public void onResume() {
         super.onResume();
-        reminderSwitch.setChecked(localData.getReminderStatus());
+
     }
 
     @Override
@@ -210,7 +205,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         if (itemId == R.id.profile_menu_settings) {
             try {
-                getActivity().startActivity(new Intent(getActivity().getBaseContext(), NewSettingActivity.class));
+                getActivity().startActivity(new Intent(getActivity().getBaseContext(), SettingActivity.class));
             } catch (NullPointerException i) {
                 // Handle NullPointerException if needed
             }
@@ -241,7 +236,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         wordProgress.setMax(wordSize);
         wordProgress.setProgress(learnedSize);
-        wordProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
+        wordProgress.setProgressColor(ContextCompat.getColor(requireContext(),R.color.colorPrimary));
 
 //        learnedNum.setText(""+learnedSize);
 //        learnedProgress.setMax(wordSize);
@@ -349,29 +344,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
     /// SET NOTIFICATION
 
-    private void showTimePickerDialog(int h, int m) {
 
-
-
-        TimePickerDialog builder = new TimePickerDialog(getContext(), R.style.DialogTheme,
-                new TimePickerDialog.OnTimeSetListener() {
-                    @Override
-                    public void onTimeSet(TimePicker timePicker, int hour, int min) {
-                        Log.d(TAG, "onTimeSet: hour " + hour);
-                        Log.d(TAG, "onTimeSet: min " + min);
-                        localData.set_hour(hour);
-                        localData.set_min(min);
-                        tvTime.setText(getFormatedTime(hour, min));
-                        NotificationScheduler.setReminder(getContext(), AlarmReceiver.class, localData.get_hour(), localData.get_min());
-
-
-                    }
-                }, h, m, false);
-
-
-        builder.show();
-
-    }
 
     public String getFormatedTime(int h, int m) {
         final String OLD_FORMAT = "HH:mm";

@@ -10,6 +10,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import androidx.cardview.widget.CardView;
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.content.ContextCompat;
+
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
@@ -129,7 +131,7 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
         rateCard.setOnClickListener(this);
 
         home = (FloatingActionButton) findViewById(R.id.tf_home);
-        home.setColorNormal(getResources().getColor(R.color.grey100));
+        home.setColorNormal(ContextCompat.getColor(this,R.color.grey100));
         practiceAgain = (FancyButton)findViewById(R.id.tf_train_again);
 
         practiceAgain.setText("PRACTICE AGAIN");

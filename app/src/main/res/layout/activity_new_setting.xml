@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey100"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.settings.SettingActivity">
 
 
 
@@ -21,7 +21,7 @@
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintTop_toTopOf="parent"
         android:layout_marginTop="0dp"
-        android:id="@+id/ns_toolbar"></androidx.appcompat.widget.Toolbar>
+        android:id="@+id/ns_toolbar"/>
     <View
         android:layout_width="0dp"
         android:layout_height="2dp"
@@ -33,7 +33,20 @@
         app:layout_constraintHorizontal_bias="1.0"
         android:layout_marginTop="0dp"
         app:layout_constraintTop_toBottomOf="@+id/ns_toolbar"
-        android:id="@+id/view16"></View>
+        android:id="@+id/view16"/>
+
+    <ProgressBar
+        android:id="@+id/progressbar"
+        style="?android:attr/progressBarStyleHorizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/text_white_87"
+        android:indeterminate="true"
+        android:indeterminateTint="#1a09d6"
+        android:max="100"
+        app:layout_constraintTop_toTopOf="@+id/view16" />
 
     <ScrollView
         android:layout_width="0dp"
@@ -45,7 +58,7 @@
         android:layout_marginBottom="8dp"
         app:layout_constraintBottom_toTopOf="@+id/ns_save"
         android:layout_marginTop="0dp"
-        app:layout_constraintTop_toBottomOf="@+id/ns_toolbar"
+        app:layout_constraintTop_toBottomOf="@+id/progressbar"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintVertical_bias="0.0">
 

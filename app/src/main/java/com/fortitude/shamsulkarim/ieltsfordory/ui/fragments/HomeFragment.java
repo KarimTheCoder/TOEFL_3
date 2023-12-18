@@ -5,6 +5,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import androidx.annotation.Nullable;
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.cardview.widget.CardView;
 import android.view.LayoutInflater;
@@ -111,8 +112,8 @@ public class HomeFragment extends Fragment implements View.OnClickListener{
         beginnerPie.setMaxPercentage(100);
         beginnerPie.setPercentage(beginnerPercentage);
 
-        homeProgress.setProgressBackgroundColor(getResources().getColor(R.color.deepGrey));
-        homeProgress.setProgressColor(getResources().getColor(R.color.colorPrimary));
+        homeProgress.setProgressBackgroundColor(ContextCompat.getColor(requireContext(),R.color.deepGrey));
+        homeProgress.setProgressColor(ContextCompat.getColor(requireContext(),R.color.colorPrimary));
         homeProgress.setMax(advaceWordSize+intermediateWordSize+beginnerWordSize);
         homeProgress.setProgress(advanceWordLearnedSize+intermediateLearnedSize+beginnerLearnedSize);
 

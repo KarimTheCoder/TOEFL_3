@@ -253,9 +253,9 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
             if( view == speaker){
 
-                String word = words.get(getAdapterPosition()).getWord();
+                String word = words.get(getBindingAdapterPosition()).getWord();
                 tts.setLanguage(Locale.US);
-                tts.speak(word, TextToSpeech.QUEUE_ADD, null);
+                tts.speak(word, TextToSpeech.QUEUE_ADD, null,null);
 
 
             }
@@ -267,7 +267,7 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
                     favorite.setIconResource(R.drawable.ic_favorite);
                     favorite.setTag(R.drawable.ic_favorite);
-                    isFav.set(getAdapterPosition(),false);
+                    isFav.set(getBindingAdapterPosition(),false);
 
 
                     if(favoriteCount > 0){
@@ -277,20 +277,20 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
 
                     }
 
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("beginner")){
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("beginner")){
 
-                        bDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","False");
-
-                    }
-
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("intermediate")){
-                        iDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","False");
+                        bDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
 
                     }
 
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("advance")){
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("intermediate")){
+                        iDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
 
-                        aDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","False");
+                    }
+
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("advance")){
+
+                        aDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","False");
 
 
                     }
@@ -304,23 +304,23 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
                     sp.edit().putInt("favoriteCountProfile",favoriteCount).apply();
 
 
-                    isFav.set(getAdapterPosition(),true);
+                    isFav.set(getBindingAdapterPosition(),true);
                     favorite.setIconResource(R.drawable.favorite_card_view);
                     favorite.setTag(null);
 
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("beginner")){
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("beginner")){
 
-                        bDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","True");
+                        bDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
                     }
 
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("interediate")){
-                        iDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","True");
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("interediate")){
+                        iDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
 
                     }
 
-                    if(words.get(getAdapterPosition()).level.equalsIgnoreCase("advance")){
+                    if(words.get(getBindingAdapterPosition()).level.equalsIgnoreCase("advance")){
 
-                        aDb.updateFav(words.get(getAdapterPosition()).databasePosition+"","True");
+                        aDb.updateFav(words.get(getBindingAdapterPosition()).databasePosition+"","True");
 
 
                     }

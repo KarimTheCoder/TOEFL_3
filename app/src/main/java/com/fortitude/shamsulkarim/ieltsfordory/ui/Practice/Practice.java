@@ -10,9 +10,12 @@ import android.graphics.Typeface;
 import android.media.MediaPlayer;
 import android.os.Handler;
 import android.speech.tts.TextToSpeech;
+
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import androidx.cardview.widget.CardView;
+import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import android.util.DisplayMetrics;
@@ -147,6 +150,32 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 //        mPublisherInterstitialAd.loadAd(new PublisherAdRequest.Builder().build());
 
 
+        getOnBackPressedDispatcher().addCallback(new OnBackPressedCallback(true) {
+
+
+            @Override
+            public void handleOnBackPressed() {
+
+
+                new LovelyStandardDialog(Practice.this)
+                        .setTopColorRes(R.color.colorPrimary)
+                        .setButtonsColorRes(R.color.colorPrimary)
+                        .setIcon(R.drawable.ic_leave)
+                        .setTitle("Do you want to leave this session, "+sp.getString("userName","Boo")+"?")
+                        .setMessage("Leaving this session will make you lose your progress")
+                        .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
+                            @Override
+                            public void onClick(View v) {
+                                Practice.this.startActivity(new Intent(Practice.this, MainActivity.class));
+                                Practice.this.finish();
+                            }
+                        })
+                        .setNegativeButton(android.R.string.no, null)
+                        .show();
+
+            }
+        });
+
 
     }
     //----------------------------------------------------------------------------------------------
@@ -237,7 +266,7 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
             }
             tts.setLanguage(Locale.US);
-            tts.speak(word, TextToSpeech.QUEUE_ADD, null);
+            tts.speak(word, TextToSpeech.QUEUE_ADD, null,null);
 
         }
 
@@ -713,11 +742,11 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
 
 
 
-        progress1.setProgressColor(getResources().getColor(R.color.colorPrimary));
-        progress1.setSecondaryProgressColor(getResources().getColor(R.color.colorPrimaryDark));
-        progress1.setProgressBackgroundColor(getResources().getColor(R.color.grey));
-        fab.setColorNormal(getResources().getColor(R.color.colorPrimary));
-        fab.setColorPressed(getResources().getColor(R.color.colorPrimaryDark));
+        progress1.setProgressColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        progress1.setSecondaryProgressColor(ContextCompat.getColor(this,R.color.colorPrimaryDark));
+        progress1.setProgressBackgroundColor(ContextCompat.getColor(this,R.color.grey));
+        fab.setColorNormal(ContextCompat.getColor(this,R.color.colorPrimary));
+        fab.setColorPressed(ContextCompat.getColor(this,R.color.colorPrimaryDark));
         fiveWords = new ArrayList<>();
 
         answerCard1.setAlpha(0f);
@@ -882,26 +911,6 @@ public class Practice extends AppCompatActivity  implements View.OnClickListener
     }
 
 
-    @Override
-    public void onBackPressed() {
-
-
-        new LovelyStandardDialog(this)
-                .setTopColorRes(R.color.colorPrimary)
-                .setButtonsColorRes(R.color.colorPrimary)
-                .setIcon(R.drawable.ic_leave)
-                .setTitle("Do you want to leave this session, "+sp.getString("userName","Boo")+"?")
-                .setMessage("Leaving this session will make you lose your progress")
-                .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        Practice.this.startActivity(new Intent(Practice.this,MainActivity.class));
-                    }
-                })
-                .setNegativeButton(android.R.string.no, null)
-                .show();
-
-    }
     @Override
     public void onInit(int status) {
 

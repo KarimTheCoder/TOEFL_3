@@ -287,7 +287,7 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
         @Override
         public void onClick(View view) {
 
-            Word word = (Word) words.get(getAdapterPosition());
+            Word word = (Word) words.get(getBindingAdapterPosition());
             int wordPos = 1+word.getNumber();
             int listPos = word.getNumber();
 
@@ -295,7 +295,7 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
 
                 String wordtext = wordView.getText().toString();
                 tts.setLanguage(Locale.US);
-                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null);
+                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null,null);
             }
 
 

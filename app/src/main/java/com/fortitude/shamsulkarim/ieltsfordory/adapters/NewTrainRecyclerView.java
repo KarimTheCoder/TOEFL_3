@@ -15,6 +15,7 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.models.Word;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
 import com.google.android.gms.ads.AdView;
 import com.google.android.gms.tasks.OnSuccessListener;
 import com.google.firebase.storage.FirebaseStorage;
@@ -57,15 +58,12 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
         storage = FirebaseStorage.getInstance();
         storageRef = storage.getReferenceFromUrl("gs://toefl-310f4.appspot.com");
 
-        ConnectivityManager connectivityManager = (ConnectivityManager) context.getSystemService(Context.CONNECTIVITY_SERVICE);
         try{
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;}
+
+            connected = ConnectivityHelper.isConnectedToNetwork(ctx);
+
+
+
         }catch (NullPointerException i ){
 
         }
@@ -299,7 +297,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
             if(v == speak){
 
                 tts.setLanguage(Locale.US);
-                tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null);
+                tts.speak(word.getWord(), TextToSpeech.QUEUE_ADD, null,null);
             }
 
         }

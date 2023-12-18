@@ -201,11 +201,6 @@ public class SplashScreen extends AppCompatActivity {
                 }
 
 
-//                }else {
-//                    startActivity(new Intent(getApplicationContext(), SignInActivity.class));
-//
-//
-//                }
 
                 finish();
             }

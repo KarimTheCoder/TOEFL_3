@@ -28,23 +28,14 @@
         <activity android:name=".ui.train.NoWordLeft" />
         <activity android:name=".ui.MainActivity" />
         <activity android:name=".ui.Practice.Practice" />
-        <activity android:name=".ui.initial.RegisterActivity" />
-        <activity android:name=".ui.initial.SignInActivity" />
         <activity android:name=".utils.SyncingFirebaseToSQL" />
         <activity android:name=".ui.train.NewTrain" />
         <activity android:name=".ui.train.TrainFinishedActivity" />
         <activity android:name=".ui.Practice.PracticeFinished" />
-        <activity android:name=".ui.settings.NewSettingActivity" />
+        <activity android:name=".ui.settings.SettingActivity" />
         <activity android:name=".ui.initial.ChooseLanguageActivity"/>
 
         <!-- Register the Alarm Receiver -->
-        <receiver android:name=".utils.notification.AlarmReceiver"
-            android:enabled="false"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
-            </intent-filter>
-        </receiver>
 
         <meta-data
             android:name="preloaded_fonts"

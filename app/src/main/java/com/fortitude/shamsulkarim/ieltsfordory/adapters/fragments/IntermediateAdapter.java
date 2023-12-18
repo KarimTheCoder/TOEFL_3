@@ -300,8 +300,8 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
         @Override
         public void onClick(View view) {
 
-            int position = 1+getAdapterPosition();
-            Word word = (Word) words.get(getAdapterPosition());
+            int position = 1+getBindingAdapterPosition();
+            Word word = (Word) words.get(getBindingAdapterPosition());
             int wordPos = 1+word.getNumber();
             int listPos = word.getNumber();
 
@@ -310,7 +310,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
 
                 String wordtext = wordView.getText().toString();
                 tts.setLanguage(Locale.US);
-                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null);
+                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null,null);
             }
 
 

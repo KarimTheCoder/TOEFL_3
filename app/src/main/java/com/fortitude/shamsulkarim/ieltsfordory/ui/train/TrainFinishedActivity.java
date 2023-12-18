@@ -14,6 +14,8 @@ import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
 import androidx.cardview.widget.CardView;
 import androidx.appcompat.widget.Toolbar;
+import androidx.core.content.ContextCompat;
+
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
@@ -26,6 +28,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.adapters.FavLearnedState;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
 import com.github.clans.fab.FloatingActionButton;
 import com.google.android.gms.ads.AdListener;
 import com.google.firebase.auth.FirebaseAuth;
@@ -213,15 +216,8 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
         try{
             // Checking Network Connection
-            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;
-            }
+
+            connected = ConnectivityHelper.isConnectedToNetwork(this);
 
         }catch (NullPointerException e){
 
@@ -266,21 +262,21 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
     private void stylize(){
 
-        wordNum.setTextColor(getResources().getColor(R.color.colorPrimary));
-        correctNum.setTextColor(getResources().getColor(R.color.colorPrimary));
-        wrongNum.setTextColor(getResources().getColor(R.color.colorPrimary));
+        wordNum.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        correctNum.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        wrongNum.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
 
-        words.setTextColor(getResources().getColor(R.color.colorPrimary));
-        correct.setTextColor(getResources().getColor(R.color.colorPrimary));
-        wrong.setTextColor(getResources().getColor(R.color.colorPrimary));
-        wordText.setTextColor(getResources().getColor(R.color.colorPrimary));
-        spanish.setTextColor(getResources().getColor(R.color.colorPrimary));
+        words.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        correct.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        wrong.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        wordText.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        spanish.setTextColor(ContextCompat.getColor(this,R.color.colorPrimary));
 
-        home.setColorPressed(getResources().getColor(R.color.colorPrimary));
-        home.setColorNormal(getResources().getColor(R.color.grey100));
-        trainAgain.setFocusBackgroundColor(getResources().getColor(R.color.colorPrimaryDark));
-        trainAgain.setBackgroundColor(getResources().getColor(R.color.colorPrimary));
-        trainAgain.setTextColor(getResources().getColor(R.color.grey100));
+        home.setColorPressed(ContextCompat.getColor(this,R.color.colorPrimary));
+        home.setColorNormal(ContextCompat.getColor(this,R.color.grey100));
+        trainAgain.setFocusBackgroundColor(ContextCompat.getColor(this,R.color.colorPrimaryDark));
+        trainAgain.setBackgroundColor(ContextCompat.getColor(this,R.color.colorPrimary));
+        trainAgain.setTextColor(ContextCompat.getColor(this,R.color.grey100));
 
     }
 

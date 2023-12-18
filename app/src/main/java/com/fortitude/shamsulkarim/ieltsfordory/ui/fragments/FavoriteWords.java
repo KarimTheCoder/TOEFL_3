@@ -7,6 +7,7 @@ import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
 import androidx.annotation.Nullable;
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -65,8 +66,8 @@ public class FavoriteWords extends Fragment  {
         View v = inflater.inflate(R.layout.fragment_favorite_words,container,false);
 
         fab = (FloatingActionButton)v.findViewById(R.id.fab_favorite);
-        fab.setColorNormal(getResources().getColor(R.color.colorPrimary));
-        fab.setColorPressed(getResources().getColor(R.color.colorPrimaryDark));
+        fab.setColorNormal(R.color.colorPrimary);
+        fab.setColorPressed(R.color.colorPrimaryDark);
 
         fabY = fab.getY();
 
@@ -80,7 +81,7 @@ public class FavoriteWords extends Fragment  {
 
         Toolbar toolbar= (Toolbar)v.findViewById(R.id.favoriteToolbar);
         toolbar.setTitle("FAVORITE");
-        toolbar.setTitleTextColor(getResources().getColor(R.color.beginnerS));
+        toolbar.setTitleTextColor(ContextCompat.getColor(requireContext(),R.color.beginnerS));
         AppCompatActivity activity = (AppCompatActivity) getActivity();
         activity.setSupportActionBar(toolbar);
 
@@ -110,7 +111,7 @@ public class FavoriteWords extends Fragment  {
         layoutManager = new LinearLayoutManager(getContext());
         recyclerView.setLayoutManager(layoutManager);
         recyclerView.setHasFixedSize(true);
-        adapter = new FavoriteRecyclerViewAdapter(getContext(), words);
+        adapter = new FavoriteRecyclerViewAdapter(requireContext(), words);
         recyclerView.setAdapter(adapter);
 
 

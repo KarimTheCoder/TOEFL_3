@@ -6,6 +6,8 @@ import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.graphics.Typeface;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
+
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
@@ -58,22 +60,22 @@ public class NoWordLeft extends AppCompatActivity implements View.OnClickListene
         soProud.setTypeface(comfortaRegular);
 
         if(level.equalsIgnoreCase("beginner")){
-            home.setTextColor(getResources().getColor(R.color.beginnerP));
-            home.setBorderColor(getResources().getColor(R.color.beginnerP));
-            reset.setBorderColor(getResources().getColor(R.color.beginnerP));
-            reset.setTextColor(getResources().getColor(R.color.beginnerP));
-            congratulation.setTextColor(getResources().getColor(R.color.beginnerP));
+            home.setTextColor(ContextCompat.getColor(this,R.color.beginnerP));
+            home.setBorderColor(ContextCompat.getColor(this,R.color.beginnerP));
+            reset.setBorderColor(ContextCompat.getColor(this,R.color.beginnerP));
+            reset.setTextColor(ContextCompat.getColor(this,R.color.beginnerP));
+            congratulation.setTextColor(ContextCompat.getColor(this,R.color.beginnerP));
 
             noWordImage.setImageResource(R.drawable.beginner_no_words);
 
         }
 
         if(level.equalsIgnoreCase("intermediate")){
-            home.setTextColor(getResources().getColor(R.color.intermedateP));
-            home.setBorderColor(getResources().getColor(R.color.intermedateP));
-            reset.setBorderColor(getResources().getColor(R.color.intermedateP));
-            reset.setTextColor(getResources().getColor(R.color.intermedateP));
-            congratulation.setTextColor(getResources().getColor(R.color.intermedateP));
+            home.setTextColor(ContextCompat.getColor(this,R.color.intermedateP));
+            home.setBorderColor(ContextCompat.getColor(this,R.color.intermedateP));
+            reset.setBorderColor(ContextCompat.getColor(this,R.color.intermedateP));
+            reset.setTextColor(ContextCompat.getColor(this,R.color.intermedateP));
+            congratulation.setTextColor(ContextCompat.getColor(this,R.color.intermedateP));
 
             noWordImage.setImageResource(R.drawable.intermediate_no_words);
 
@@ -81,12 +83,12 @@ public class NoWordLeft extends AppCompatActivity implements View.OnClickListene
 
         if(level.equalsIgnoreCase("advance")){
 
-            home.setTextColor(getResources().getColor(R.color.advanceP));
-            home.setBorderColor(getResources().getColor(R.color.advanceP));
-            reset.setBorderColor(getResources().getColor(R.color.advanceP));
-            reset.setTextColor(getResources().getColor(R.color.advanceP));
+            home.setTextColor(ContextCompat.getColor(this,R.color.advanceP));
+            home.setBorderColor(ContextCompat.getColor(this,R.color.advanceP));
+            reset.setBorderColor(ContextCompat.getColor(this,R.color.advanceP));
+            reset.setTextColor(ContextCompat.getColor(this,R.color.advanceP));
             noWordImage.setImageResource(R.drawable.advance_no_words);
-            congratulation.setTextColor(getResources().getColor(R.color.advanceP));
+            congratulation.setTextColor(ContextCompat.getColor(this,R.color.advanceP));
 
         }
 

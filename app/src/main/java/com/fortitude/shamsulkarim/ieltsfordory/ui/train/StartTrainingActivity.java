@@ -23,7 +23,7 @@ import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.anjlab.android.iab.v3.BillingProcessor;
 import com.anjlab.android.iab.v3.TransactionDetails;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
-import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.NewSettingActivity;
+import com.fortitude.shamsulkarim.ieltsfordory.ui.settings.SettingActivity;
 
 public class StartTrainingActivity extends AppCompatActivity implements View.OnClickListener, BillingProcessor.IBillingHandler{
 
@@ -95,7 +95,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
         //noinspection SimplifiableIfStatement
         if (id == R.id.profile_menu_settings) {
-            startActivity(new Intent(this, NewSettingActivity.class));
+            startActivity(new Intent(this, SettingActivity.class));
             return true;
         }
 

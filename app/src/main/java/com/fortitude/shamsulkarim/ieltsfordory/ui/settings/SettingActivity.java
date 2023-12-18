@@ -4,8 +4,6 @@ import android.app.ProgressDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.net.Uri;
 import android.os.Handler;
 import androidx.annotation.NonNull;
@@ -18,6 +16,7 @@ import androidx.appcompat.widget.Toolbar;
 import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
+import android.widget.ProgressBar;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -28,6 +27,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.data.databases.BeginnerWordDataba
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
+import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
 import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
@@ -53,7 +53,7 @@ import java.util.List;
 
 import mehdi.sakout.fancybuttons.FancyButton;
 
-public class NewSettingActivity extends AppCompatActivity implements View.OnClickListener {
+public class SettingActivity extends AppCompatActivity implements View.OnClickListener {
 
 
     private BeginnerWordDatabase beginnerDatabase;
@@ -72,7 +72,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
     private SharedPreferences sp;
     private SwitchButton soundSwitch;
     private boolean switchState = true;
-    private ProgressDialog progressDialog;
+    private ProgressBar progressBar;
     private CardView privacyPolicyCard;
 
     // google sign in
@@ -109,6 +109,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
 
 
+        progressBar =  findViewById(R.id.progressbar);
+        progressBar.setVisibility(View.INVISIBLE);
 
         initialization();
         setSpinner();
@@ -298,21 +300,12 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
         toolbar.setTitle("Settings");
         ///---------------
 
-        progressDialog = new ProgressDialog(this);
-        progressDialog.setMessage("Loading...");
 
         // Checking Network Connection
 
         try{
-            ConnectivityManager connectivityManager = (ConnectivityManager)getSystemService(Context.CONNECTIVITY_SERVICE);
-            if(connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_MOBILE).getState() == NetworkInfo.State.CONNECTED ||
-                    connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI).getState() == NetworkInfo.State.CONNECTED) {
-                //we are connected to a network
-                connected = true;
-            }
-            else{
-                connected = false;
-            }
+
+            connected = ConnectivityHelper.isConnectedToNetwork(this);
         }catch (NullPointerException n){
             Toast.makeText(this,"Connection failure", Toast.LENGTH_SHORT).show();
 
@@ -565,7 +558,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 // Google Sign In was successful, authenticate with Firebase
                 GoogleSignInAccount account = task.getResult(ApiException.class);
                 firebaseAuthWithGoogle(account);
-                progressDialog.show();
+                //progressDialog.show();
+                progressCompleted(false);
                // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
             } catch (ApiException e) {
                 // Google Sign In failed, update UI appropriately
@@ -580,18 +574,13 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
     private void askToSync(){
 
-        if(!NewSettingActivity.this.isFinishing()){
+        if(!SettingActivity.this.isFinishing()){
             new LovelyStandardDialog(this)
                     .setIcon(R.drawable.data_found)
                     .setTitle("Found saved progress!")
                     .setMessage("Do you want to sync the progress?")
-                    .setPositiveButton(android.R.string.ok, new View.OnClickListener() {
-                        @Override
-                        public void onClick(View v) {
-                            syncSQL();
-                        }
-                    })
-                    .setNegativeButton(android.R.string.no, null)
+                    .setPositiveButton(android.R.string.ok, v -> syncSQL())
+                    .setNegativeButton(android.R.string.no, v -> progressCompleted(true))
                     .show();
         }
 
@@ -617,7 +606,8 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
 
                     if(dataSnapshot.exists() &&  i == 6){
 
-                        progressDialog.cancel();
+                        //progressDialog.cancel();
+                        progressCompleted(false);
                         askOnce = true;
                         askToSync();
 
@@ -835,6 +825,7 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                 }
 
 
+                progressCompleted(true);
 
 //                Toast.makeText(getApplicationContext(), "syncing sql...", Toast.LENGTH_SHORT).show();
             }
@@ -1020,16 +1011,18 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                             updateUI(user);
                             Toast.makeText(getApplicationContext(), "Successfully signed in",Toast.LENGTH_SHORT).show();
                             getFirebase();
-                            progressDialog.cancel();
+                            //progressDialog.cancel();
+                            progressCompleted(false);
                             // askToSync();
 
                         } else {
                             // If sign in fails, display a message to the user.
                             Log.w(TAG, "Failed to sign in", task.getException());
-                            Toast.makeText(NewSettingActivity.this, "Failed to sign in",
+                            Toast.makeText(SettingActivity.this, "Failed to sign in",
                                     Toast.LENGTH_SHORT).show();
                             updateUI(null);
-                            progressDialog.cancel();
+                            //progressDialog.cancel();
+                            progressCompleted(false);
 
                         }
 
@@ -1039,6 +1032,19 @@ public class NewSettingActivity extends AppCompatActivity implements View.OnClic
                         // [END_EXCLUDE]
                     }
                 });
+    }
+
+    public void progressCompleted(boolean isCompleted) {
+
+        if(isCompleted){
+
+
+            progressBar.setVisibility(View.INVISIBLE);
+        }else {
+
+            progressBar.setVisibility(View.VISIBLE);
+        }
+
     }
 
 

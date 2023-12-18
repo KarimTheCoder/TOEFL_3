@@ -5,6 +5,8 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.database.Cursor;
 import android.os.Bundle;
+
+import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -61,7 +63,7 @@ public class WordFragment extends Fragment {
 
         toolbar = (Toolbar)v.findViewById(R.id.word_toolbar);
         toolbar.setTitle("WORDS");
-        toolbar.setTitleTextColor(getResources().getColor(R.color.beginnerS));
+        toolbar.setTitleTextColor(ContextCompat.getColor(requireContext(),R.color.beginnerS));
         setHasOptionsMenu(true);
         AppCompatActivity activity = (AppCompatActivity) getActivity();
         activity.setSupportActionBar(toolbar);

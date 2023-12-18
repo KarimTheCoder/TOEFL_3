@@ -338,17 +338,17 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
         @Override
         public void onClick(View view) {
 
-            int position = 1+getAdapterPosition();
-            Word word = (Word) words.get(getAdapterPosition());
+            int position = 1+getBindingAdapterPosition();
+            Word word = (Word) words.get(getBindingAdapterPosition());
             int wordPos = 1+word.getNumber();
             int listPos = word.getNumber();
 
             if(view == speaker){
 
 
-                String wordtext = ((Word) words.get(getAdapterPosition())).getWord();
+                String wordtext = ((Word) words.get(getBindingAdapterPosition())).getWord();
                 tts.setLanguage(Locale.US);
-                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null);
+                tts.speak(wordtext, TextToSpeech.QUEUE_ADD, null,null);
             }
 
 

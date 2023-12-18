@@ -25,7 +25,7 @@ public class SyncingFirebaseToSQL extends AppCompatActivity {
     FirebaseUser user;
     StringBuilder beginnerFavNum, intermediateFavNum, advanceFavNum;
     SharedPreferences sp;
-    ProgressDialog progressDialog;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
