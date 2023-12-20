@@ -2,15 +2,10 @@
     <string name="app_name">TOEFL Vocabulary</string>
 
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="title_activity_practice_finished">PracticeFinishedActivity</string>
     <string name="noInternet">No internet connection. Cannot load the image</string>
-    <string name="waitingForImage">Waiting for the image to load...</string>
+    <string name="waitingForImage">Waiting for the image to load…</string>
     <string name="buyapptitle">GO PRO! \nACHIEVE MORE!</string>
     <string name="buyappfeatures">Instant photo load\nNo ads\nFull offline</string>
-    <string name="removeAds">FUND THE APP\nBY REMOVING ADS</string>
-    <string name="whyremove">We need your help for further development of the app</string>
-    <string name="weakWord">WEAK\nWORD</string>
     <string name="rate_string">If you are enjoying this app, please click here to give us a rating, it will help us a lot :)</string>
 
     <string-array name="spinner_options">
@@ -38,5 +33,5 @@
     </string-array>
 
 
-    <string name="web_client_id">185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com</string>
+    <string name="web_client_id">185691874304–5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com</string>
 </resources>

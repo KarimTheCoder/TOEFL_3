@@ -2,10 +2,9 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:orientation="vertical" android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    >
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
 
     <androidx.cardview.widget.CardView
         android:id="@+id/recycler_view_card"
@@ -25,7 +24,6 @@
 
         <RelativeLayout
             android:background="#ffffff"
-            android:id="@+id/row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
 
@@ -36,12 +34,14 @@
                 android:layout_width="match_parent"
                 android:layout_height="60dp"
                 >
+
                 <View
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:background="@color/lowColor"
-                    app:layout_constraintBottom_toBottomOf="parent"
-                    ></View>
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
 
 
                 <TextView
@@ -64,7 +64,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_centerVertical="true"
-                    android:layout_marginLeft="8dp"
+                    android:layout_marginStart="8dp"
 
                     android:fontFamily="@font/productreg"
                     android:text="Adjective"
@@ -72,8 +72,6 @@
                     android:textStyle="italic"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintLeft_toRightOf="@id/favorite_card_word"
-
-                    app:layout_constraintRight_toRightOf="@id/pos_background"
                     app:layout_constraintTop_toTopOf="parent" />
 
                 <mehdi.sakout.fancybuttons.FancyButton
@@ -98,7 +96,6 @@
                     android:layout_width="60dp"
                     android:layout_height="50dp"
                     android:layout_marginEnd="8dp"
-                    android:layout_marginRight="8dp"
                     android:padding="8dp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toStartOf="@+id/favorite_favorite"
@@ -119,14 +116,11 @@
             </androidx.constraintlayout.widget.ConstraintLayout>
 
 
-
             <View
                 android:layout_below="@+id/top"
 
-                android:id="@+id/englishBackground"
                 android:layout_width="50dp"
-                android:layout_height="15dp"
-                ></View>
+                android:layout_height="15dp" />
 
             <TextView
 
@@ -174,7 +168,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="This is an translation"
                 android:textColor="@color/middleColor"
-                android:textSize="16sp"></TextView>
+                android:textSize="16sp" />
 
             <TextView
 

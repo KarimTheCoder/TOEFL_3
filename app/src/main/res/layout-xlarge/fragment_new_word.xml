@@ -71,20 +71,17 @@
     </androidx.appcompat.widget.AppCompatSpinner>
 
 
-
     <View
         android:layout_width="match_parent"
         android:layout_height="3dp"
         android:background="@drawable/dropshadow"
-        android:layout_below="@id/word_toolbar"
-        android:id="@+id/view17"></View>
+        android:layout_below="@id/word_toolbar" />
 
     <View
         android:id="@+id/bottom"
         android:layout_width="match_parent"
         android:layout_height="52dp"
-        android:layout_alignParentBottom="true"
-        ></View>
+        android:layout_alignParentBottom="true" />
 
 
 </RelativeLayout>

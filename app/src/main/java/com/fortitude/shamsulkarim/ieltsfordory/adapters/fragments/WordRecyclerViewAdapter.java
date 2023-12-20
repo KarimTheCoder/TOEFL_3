@@ -39,7 +39,7 @@ public class WordRecyclerViewAdapter extends RecyclerView.Adapter<RecyclerView.V
     final static int WORD_VIEW_TYPE = 0;
     final static int AD_VIEW_TYPE = 1;
     SharedPreferences sp;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
     int languageId;
     int favoriteCount;
     boolean connected = false;

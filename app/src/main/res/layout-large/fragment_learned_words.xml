@@ -116,7 +116,7 @@
         android:layout_height="3dp"
         android:background="@drawable/dropshadow"
         android:layout_below="@id/learned_toolbar"
-        ></View>
+        />
 
 
     <com.fortitude.shamsulkarim.ieltsfordory.utils.Fab
@@ -161,24 +161,21 @@
                 <TextView
                     android:id="@+id/advance_fab"
                     style="@style/TextAppearance.MaterialSheetFab.Sheet.Item"
-                    android:drawableLeft="@drawable/ic_train_black"
-                    android:drawableStart="@drawable/ic_train_black"
+                    app:drawableStartCompat="@drawable/ic_train_black"
                     android:text="Advance" />
 
                 <!-- Reminder -->
                 <TextView
                     android:id="@+id/intermediate_fab"
                     style="@style/TextAppearance.MaterialSheetFab.Sheet.Item"
-                    android:drawableLeft="@drawable/ic_train_black"
-                    android:drawableStart="@drawable/ic_train_black"
+                    app:drawableStartCompat="@drawable/ic_train_black"
                     android:text="Intermediate" />
 
                 <!-- Photo -->
                 <TextView
                     android:id="@+id/beginner_fab"
                     style="@style/TextAppearance.MaterialSheetFab.Sheet.Item"
-                    android:drawableLeft="@drawable/ic_train_black"
-                    android:drawableStart="@drawable/ic_train_black"
+                    app:drawableStartCompat="@drawable/ic_train_black"
                     android:text="Beginner" />
 
 
@@ -194,8 +191,7 @@
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:layout_alignParentBottom="true"
-
-        ></View>
+        />
 
 
 </RelativeLayout>

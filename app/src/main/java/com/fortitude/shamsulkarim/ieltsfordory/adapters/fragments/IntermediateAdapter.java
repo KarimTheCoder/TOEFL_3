@@ -29,7 +29,7 @@ import mehdi.sakout.fancybuttons.FancyButton;
 
 public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> implements Filterable {
 
-    private List<String> isFav = new ArrayList<>();
+    private final List<String> isFav = new ArrayList<>();
     public ArrayList<Object> words,filterList;
     CustomFilterIntermediate filter;
     Context context;
@@ -38,7 +38,7 @@ public class IntermediateAdapter extends RecyclerView.Adapter<RecyclerView.ViewH
     final static int AD_VIEW_TYPE = 1;
     SharedPreferences sp;
     boolean connected;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
     int languageId, favoriteCount;
 
 

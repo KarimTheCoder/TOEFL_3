@@ -1,4 +1,4 @@
-package com.fortitude.shamsulkarim.ieltsfordory.ui.Practice;
+package com.fortitude.shamsulkarim.ieltsfordory.ui.practice;
 
 import android.content.Context;
 import android.content.Intent;
@@ -21,7 +21,7 @@ import android.widget.TextView;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.AdListener;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -221,7 +221,7 @@ public class PracticeFinished extends AppCompatActivity implements View.OnClickL
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 

@@ -1,11 +1,16 @@
 package com.fortitude.shamsulkarim.ieltsfordory.ui.settings;
 
-import android.app.ProgressDialog;
+import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Handler;
+
+import androidx.activity.result.ActivityResult;
+import androidx.activity.result.ActivityResultCallback;
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
@@ -90,7 +95,7 @@ public class SettingActivity extends AppCompatActivity implements View.OnClickLi
     private int isPrevUser = 0;
     private boolean connected;
 
-
+    private ActivityResultLauncher<Intent> activityResultLauncher;
 
 
     @Override
@@ -286,6 +291,49 @@ public class SettingActivity extends AppCompatActivity implements View.OnClickLi
             });
         }
 
+
+        activityResultLauncher =
+                registerForActivityResult(
+                        new ActivityResultContracts.StartActivityForResult(),
+                        new ActivityResultCallback<ActivityResult>() {
+                            @Override
+                            public void onActivityResult(ActivityResult result) {
+
+                                if (result.getResultCode() == Activity.RESULT_OK) {
+                                    Intent data = result.getData();
+                                    int requestCode = result.getResultCode();
+
+                                    // Do something with the data
+
+//                                    signInAndSync.authenticateUser( data);
+
+                                        Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+                                        try {
+                                            // Google Sign In was successful, authenticate with Firebase
+                                            GoogleSignInAccount account = task.getResult(ApiException.class);
+                                            firebaseAuthWithGoogle(account);
+                                            //progressDialog.show();
+                                            progressCompleted(false);
+                                            // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
+                                        } catch (ApiException e) {
+                                            // Google Sign In failed, update UI appropriately
+                                            Log.w(TAG, "Google sign in failed", e);
+                                            //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
+                                            // [START_EXCLUDE]
+                                            updateUI(null);
+                                            // [END_EXCLUDE]
+                                        }
+                                    }
+
+
+
+
+
+                            }
+                        }
+                );
+
+
     }
 
 
@@ -387,7 +435,11 @@ public class SettingActivity extends AppCompatActivity implements View.OnClickLi
         if(connected){
 
             Intent signInIntent = mGoogleSignInClient.getSignInIntent();
-            startActivityForResult(signInIntent, RC_SIGN_IN);
+            Toast.makeText(this,"Signing in initiated",Toast.LENGTH_SHORT).show();
+
+            activityResultLauncher.launch(signInIntent);
+
+            //startActivityForResult(signInIntent, RC_SIGN_IN);
         }else {
 
             Toast.makeText(this,"Please connect to the internet",Toast.LENGTH_SHORT).show();
@@ -552,24 +604,25 @@ public class SettingActivity extends AppCompatActivity implements View.OnClickLi
         //Toast.makeText(getApplicationContext(), "On activity result",Toast.LENGTH_SHORT).show();
 
         // Result returned from launching the Intent from GoogleSignInApi.getSignInIntent(...);
-        if (requestCode == RC_SIGN_IN) {
-            Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
-            try {
-                // Google Sign In was successful, authenticate with Firebase
-                GoogleSignInAccount account = task.getResult(ApiException.class);
-                firebaseAuthWithGoogle(account);
-                //progressDialog.show();
-                progressCompleted(false);
-               // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
-            } catch (ApiException e) {
-                // Google Sign In failed, update UI appropriately
-                Log.w(TAG, "Google sign in failed", e);
-              //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
-                // [START_EXCLUDE]
-                updateUI(null);
-                // [END_EXCLUDE]
-            }
-        }
+
+//        if (requestCode == RC_SIGN_IN) {
+//            Task<GoogleSignInAccount> task = GoogleSignIn.getSignedInAccountFromIntent(data);
+//            try {
+//                // Google Sign In was successful, authenticate with Firebase
+//                GoogleSignInAccount account = task.getResult(ApiException.class);
+//                firebaseAuthWithGoogle(account);
+//                //progressDialog.show();
+//                progressCompleted(false);
+//               // Toast.makeText(getApplicationContext(), "On activity result success",Toast.LENGTH_SHORT).show();
+//            } catch (ApiException e) {
+//                // Google Sign In failed, update UI appropriately
+//                Log.w(TAG, "Google sign in failed", e);
+//              //  Toast.makeText(getApplicationContext(), "On activity result failed",Toast.LENGTH_SHORT).show();
+//                // [START_EXCLUDE]
+//                updateUI(null);
+//                // [END_EXCLUDE]
+//            }
+//        }
     }
 
     private void askToSync(){
@@ -724,7 +777,7 @@ public class SettingActivity extends AppCompatActivity implements View.OnClickLi
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 

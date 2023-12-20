@@ -61,7 +61,7 @@
 
 
             <androidx.cardview.widget.CardView
-
+                app:layout_constraintTop_toTopOf="parent"
                 app:cardBackgroundColor="@color/colorPrimary"
                 app:cardCornerRadius="5dp"
                 android:layout_width="0dp"
@@ -177,7 +177,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         android:layout_marginBottom="8dp"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/view9"></View>
+                        android:id="@+id/view9" />
 
 
 
@@ -214,7 +214,7 @@
                         android:layout_marginTop="8dp"
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"></View>
+                        app:layout_constraintTop_toTopOf="parent" />
 
                     <TextView
                         android:id="@+id/ns_username"
@@ -269,7 +269,7 @@
                         fancy:fb_focusColor="@color/colorPrimary"
                         fancy:fb_radius="30dp"
                         fancy:fb_text="Sign in"
-                        fancy:fb_textColor="@color/colorPrimary"></mehdi.sakout.fancybuttons.FancyButton>
+                        fancy:fb_textColor="@color/colorPrimary" />
 
 
 
@@ -311,7 +311,7 @@
                         android:layout_marginBottom="8dp"
                         app:layout_constraintTop_toTopOf="parent"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/view10"></View>
+                        android:id="@+id/view10" />
 
 
                     <TextView
@@ -342,8 +342,6 @@
                         app:layout_constraintTop_toBottomOf="@+id/view10" />
 
 
-
-
                     <androidx.appcompat.widget.AppCompatSpinner
                         android:entries="@array/words_per_session_array"
                         android:layout_width="wrap_content"
@@ -354,7 +352,7 @@
                         android:layout_marginBottom="8dp"
                         app:layout_constraintTop_toTopOf="parent"
                         android:layout_marginTop="8dp"
-                        android:id="@+id/wps_spinner"></androidx.appcompat.widget.AppCompatSpinner>
+                        android:id="@+id/wps_spinner" />
 
 
 
@@ -392,7 +390,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"></View>
+                        app:layout_constraintTop_toTopOf="parent" />
 
 
                     <TextView
@@ -410,7 +408,6 @@
                         app:layout_constraintTop_toTopOf="parent" />
 
                     <TextView
-                        android:id="@+id/wps_explain"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginRight="1dp"
@@ -435,7 +432,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
-                        app:layout_constraintVertical_bias="0.45"></androidx.appcompat.widget.AppCompatSpinner>
+                        app:layout_constraintVertical_bias="0.45" />
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
@@ -474,7 +471,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"></View>
+                        app:layout_constraintTop_toTopOf="parent" />
 
 
                     <TextView
@@ -492,7 +489,6 @@
                         app:layout_constraintTop_toTopOf="parent" />
 
                     <TextView
-                        android:id="@+id/wps_explain4"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginRight="8dp"
@@ -553,7 +549,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintLeft_toLeftOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
-                        app:layout_constraintTop_toTopOf="parent"></View>
+                        app:layout_constraintTop_toTopOf="parent" />
 
 
                     <TextView
@@ -571,7 +567,6 @@
                         app:layout_constraintTop_toTopOf="parent" />
 
                     <TextView
-                        android:id="@+id/image_quality_subtitle"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_marginRight="1dp"
@@ -596,7 +591,7 @@
                         app:layout_constraintBottom_toBottomOf="parent"
                         app:layout_constraintRight_toRightOf="parent"
                         app:layout_constraintTop_toTopOf="parent"
-                        app:layout_constraintVertical_bias="0.45"></androidx.appcompat.widget.AppCompatSpinner>
+                        app:layout_constraintVertical_bias="0.45" />
 
 
                 </androidx.constraintlayout.widget.ConstraintLayout>
@@ -648,11 +643,6 @@
     </ScrollView>
 
 
-
-
-
-
-
     <mehdi.sakout.fancybuttons.FancyButton
         android:id="@+id/ns_save"
         android:layout_width="0dp"
@@ -678,7 +668,7 @@
         fancy:fb_focusColor="@color/colorPrimary"
         fancy:fb_radius="30dp"
         fancy:fb_text="SAVE"
-        fancy:fb_textColor="@color/colorPrimary"></mehdi.sakout.fancybuttons.FancyButton>
+        fancy:fb_textColor="@color/colorPrimary" />
 
 
     <View
@@ -692,7 +682,7 @@
         app:layout_constraintHorizontal_bias="1.0"
         android:layout_marginTop="0dp"
         app:layout_constraintTop_toBottomOf="@+id/ns_toolbar"
-        android:id="@+id/view16"></View>
+        android:id="@+id/view16" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

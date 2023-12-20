@@ -38,7 +38,7 @@ public class AdvanceAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder
     SharedPreferences sp;
     boolean connected;
     int favoriteCount, languageId;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
 
 
     public AdvanceAdapter(Context context, List<Object> words) {

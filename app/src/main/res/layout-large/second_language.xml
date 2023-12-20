@@ -2,10 +2,9 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:orientation="vertical" android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    >
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
 
     <androidx.cardview.widget.CardView
         android:id="@+id/recycler_view_card"
@@ -25,7 +24,6 @@
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:background="#ffffff"
-            android:id="@+id/row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
 
@@ -42,8 +40,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:background="@color/lowColor"
-                    app:layout_constraintBottom_toBottomOf="parent"
-                    ></View>
+                    app:layout_constraintBottom_toBottomOf="parent" />
 
 
                 <TextView
@@ -177,7 +174,7 @@
                 android:textSize="22sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/card_language"></TextView>
+                app:layout_constraintTop_toBottomOf="@+id/card_language" />
 
             <TextView
 

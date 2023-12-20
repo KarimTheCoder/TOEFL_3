@@ -4,8 +4,6 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.speech.tts.TextToSpeech;
 import androidx.recyclerview.widget.RecyclerView;
 import android.view.LayoutInflater;
@@ -64,7 +62,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
 
 
-        }catch (NullPointerException i ){
+        }catch (NullPointerException ignored){
 
         }
 

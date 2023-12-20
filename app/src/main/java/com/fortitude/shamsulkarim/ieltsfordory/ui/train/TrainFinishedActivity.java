@@ -7,8 +7,6 @@ import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
 import android.media.MediaPlayer;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 import android.net.Uri;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
@@ -30,7 +28,6 @@ import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
 import com.github.clans.fab.FloatingActionButton;
-import com.google.android.gms.ads.AdListener;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.DatabaseReference;
@@ -219,7 +216,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
 
             connected = ConnectivityHelper.isConnectedToNetwork(this);
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
 
 
@@ -353,7 +350,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 
@@ -424,7 +421,7 @@ public class TrainFinishedActivity extends AppCompatActivity implements View.OnC
                 updateFirebase();
             }
 
-        }catch (NullPointerException e){
+        }catch (NullPointerException ignored){
 
         }
 

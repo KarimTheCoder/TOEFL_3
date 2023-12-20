@@ -1,4 +1,4 @@
-package com.fortitude.shamsulkarim.ieltsfordory.ui.Practice;
+package com.fortitude.shamsulkarim.ieltsfordory.ui.practice;
 
 import android.animation.ValueAnimator;
 import android.content.Context;

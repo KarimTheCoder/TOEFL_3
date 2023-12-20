@@ -6,7 +6,7 @@
     android:layout_height="match_parent"
     android:background="@color/grey"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
-    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.Practice.PracticeFinished">
+    tools:context="com.fortitude.shamsulkarim.ieltsfordory.ui.practice.PracticeFinished">
 
 
     <androidx.appcompat.widget.Toolbar
@@ -19,7 +19,7 @@
         app:titleTextColor="@color/colorPrimary"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"></androidx.appcompat.widget.Toolbar>
+        app:layout_constraintTop_toTopOf="parent" />
 
     <androidx.cardview.widget.CardView
         android:id="@+id/cardView5"
@@ -47,7 +47,7 @@
                 android:background="@drawable/circle_no_color"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintRight_toLeftOf="@+id/view6"
-                app:layout_constraintTop_toTopOf="parent"></View>
+                app:layout_constraintTop_toTopOf="parent" />
 
             <View
                 android:id="@+id/view6"
@@ -62,7 +62,7 @@
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintLeft_toLeftOf="parent"
                 app:layout_constraintRight_toRightOf="parent"
-                app:layout_constraintTop_toTopOf="parent"></View>
+                app:layout_constraintTop_toTopOf="parent" />
 
             <View
                 android:id="@+id/view7"
@@ -75,7 +75,7 @@
                 android:background="@drawable/circle_no_color"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintLeft_toRightOf="@+id/view6"
-                app:layout_constraintTop_toTopOf="parent"></View>
+                app:layout_constraintTop_toTopOf="parent" />
 
             <TextView
                 android:id="@+id/tf_word_num"
@@ -160,7 +160,6 @@
                 app:layout_constraintTop_toTopOf="@+id/view6" />
 
             <TextView
-                android:id="@+id/textView11"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="8dp"
@@ -250,7 +249,6 @@
     </androidx.cardview.widget.CardView>
 
 
-    //-------------------------------------------
 
     <TextView
         android:id="@+id/tf_definition"
@@ -333,7 +331,7 @@
         android:layout_height="70dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"></View>
+        app:layout_constraintStart_toStartOf="parent" />
 
     <View
         android:id="@+id/view14"
@@ -342,7 +340,7 @@
         android:background="@drawable/bottom_shadow"
         app:layout_constraintBottom_toTopOf="@+id/tf_button_background"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"></View>
+        app:layout_constraintStart_toStartOf="parent" />
 
     <com.github.clans.fab.FloatingActionButton
         android:id="@+id/tf_home"

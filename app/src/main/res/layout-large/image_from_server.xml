@@ -42,7 +42,7 @@
                 android:fontFamily="@font/productreg"
                 android:text="@string/noInternet"
                 android:textColor="@color/lowColor"
-                android:textSize="16dp" />
+                android:textSize="16sp" />
 
             <TextView
                 android:id="@+id/image_text"

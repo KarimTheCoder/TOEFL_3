@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     xmlns:fancy="http://schemas.android.com/apk/res-auto"
@@ -19,8 +18,7 @@
         >
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:id="@+id/relativeLayout3">
+            android:layout_height="wrap_content">
 
             <View
                 android:id="@+id/top_background"
@@ -29,12 +27,12 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
+
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
                 android:background="@color/lowColor"
-                app:layout_constraintBottom_toBottomOf="@id/top_background"
-                ></View>
+                app:layout_constraintBottom_toBottomOf="@id/top_background" />
 
             <TextView
 
@@ -88,8 +86,7 @@
 
                 fancy:fb_iconResource="@drawable/speak"
                 fancy:fb_radius="100000dp"
-                fancy:fb_text=""
-                ></mehdi.sakout.fancybuttons.FancyButton>
+                fancy:fb_text="" />
 
 
             <TextView

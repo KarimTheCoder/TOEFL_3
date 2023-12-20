@@ -1,6 +1,5 @@
 package com.fortitude.shamsulkarim.ieltsfordory.utils;
 
-import android.app.ProgressDialog;
 import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import androidx.appcompat.app.AppCompatActivity;

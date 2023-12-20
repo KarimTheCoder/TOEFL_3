@@ -3,7 +3,6 @@ package com.fortitude.shamsulkarim.ieltsfordory.ui.fragments;
 
 
 import android.annotation.TargetApi;
-import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -18,7 +17,7 @@ import androidx.fragment.app.Fragment;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
 import androidx.appcompat.widget.Toolbar;
-import android.util.Log;
+
 import android.view.LayoutInflater;
 import android.view.Menu;
 import android.view.MenuInflater;
@@ -26,7 +25,6 @@ import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
-import android.widget.TimePicker;
 
 import com.akexorcist.roundcornerprogressbar.RoundCornerProgressBar;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDatabase;
@@ -147,7 +145,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
 
         try{
             activity.setSupportActionBar(toolbar);
-        }catch (NullPointerException i){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -181,7 +179,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
         try{
             getActivity().getMenuInflater().inflate(R.menu.profile_toolbar_menus,menu);
 
-        }catch (NullPointerException i ){
+        }catch (NullPointerException ignored){
 
         }
 
@@ -324,7 +322,7 @@ public class ProfileFragment extends Fragment implements View.OnClickListener {
                         .subject("Fortitude TOEFL Vocabulary")
                         .body("")
                         .start();
-            }catch (NullPointerException i){
+            }catch (NullPointerException ignored){
 
             }
         }

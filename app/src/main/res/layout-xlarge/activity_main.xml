@@ -1,7 +1,6 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/activity_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#E5E5E5"
@@ -121,7 +120,8 @@
         android:layout_alignParentBottom="true"
         android:layout_width="match_parent"
         android:layout_height="5dp"
-        android:layout_marginBottom="3dp">
+        android:layout_marginBottom="3dp"
+        android:baselineAligned="false">
 
 
         <RelativeLayout
@@ -134,7 +134,7 @@
                 android:layout_width="5dp"
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
         </RelativeLayout>
 
 
@@ -151,7 +151,7 @@
                 android:layout_width="5dp"
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
         </RelativeLayout>
 
@@ -167,7 +167,7 @@
                 android:layout_width="5dp"
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
         </RelativeLayout>
 
@@ -184,7 +184,7 @@
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
                 android:background="@drawable/bottom_bar_dot"
-                android:visibility="invisible"></View>
+                android:visibility="invisible" />
 
         </RelativeLayout>
         <RelativeLayout
@@ -199,7 +199,7 @@
                 android:layout_width="5dp"
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
-                android:background="@drawable/bottom_bar_dot"></View>
+                android:background="@drawable/bottom_bar_dot" />
 
         </RelativeLayout>
 
@@ -215,8 +215,7 @@
         app:layout_constraintRight_toRightOf="parent"
         android:layout_marginLeft="0dp"
         app:layout_constraintLeft_toLeftOf="parent"
-        android:layout_marginBottom="0dp"
-        ></View>
+        android:layout_marginBottom="0dp" />
 
     <View
 
@@ -227,8 +226,7 @@
         app:layout_constraintRight_toRightOf="parent"
         android:layout_marginLeft="0dp"
         app:layout_constraintLeft_toLeftOf="parent"
-        android:layout_marginBottom="0dp"
- ></View>
+        android:layout_marginBottom="0dp" />
 
 
 

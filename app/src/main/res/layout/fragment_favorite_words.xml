@@ -41,7 +41,6 @@
     <androidx.recyclerview.widget.RecyclerView
         android:layout_below="@+id/favoriteToolbar"
         android:layout_above="@+id/dummy_bottom_navigation"
-        android:id="@+id/recycler_view_word_favorite"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content" />
 
@@ -77,8 +76,7 @@
         android:layout_width="match_parent"
         android:layout_height="3dp"
         android:background="@drawable/dropshadow"
-        android:layout_below="@id/favoriteToolbar"
-        ></View>
+        android:layout_below="@id/favoriteToolbar" />
 
 
 
@@ -100,13 +98,14 @@
         app:fab_colorPressed="@color/colorPrimaryDark"
 
         />
+
     <View
         android:id="@+id/dummy_bottom_navigation"
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:layout_alignParentBottom="true"
 
-        ></View>
+        />
 
 
 

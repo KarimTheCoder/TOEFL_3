@@ -24,7 +24,6 @@
 
         <RelativeLayout
             android:background="#ffffff"
-            android:id="@+id/row"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
 
@@ -37,11 +36,10 @@
                 >
 
                 <View
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:background="@color/lowColor"
-                    app:layout_constraintBottom_toBottomOf="parent"
-                    ></View>
+                    app:layout_constraintBottom_toBottomOf="parent" />
 
 
                 <TextView

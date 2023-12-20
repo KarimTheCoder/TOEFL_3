@@ -79,7 +79,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintLeft_toLeftOf="parent"
         app:layout_constraintRight_toRightOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/view12"
         fancy:fb_borderColor="@color/colorPrimary"
         fancy:fb_borderWidth="2dp"
         fancy:fb_defaultColor="#fff"

@@ -24,7 +24,7 @@ import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDataba
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.BeginnerWordDatabase;
 import com.fortitude.shamsulkarim.ieltsfordory.adapters.fragments.FavoriteRecyclerViewAdapter;
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.IntermediatewordDatabase;
-import com.fortitude.shamsulkarim.ieltsfordory.ui.Practice.Practice;
+import com.fortitude.shamsulkarim.ieltsfordory.ui.practice.Practice;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.models.Word;
 import com.github.clans.fab.FloatingActionButton;

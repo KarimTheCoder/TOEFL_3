@@ -93,7 +93,6 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
         // as you specify a parent activity in AndroidManifest.xml.
         int id = item.getItemId();
 
-        //noinspection SimplifiableIfStatement
         if (id == R.id.profile_menu_settings) {
             startActivity(new Intent(this, SettingActivity.class));
             return true;
@@ -123,7 +122,7 @@ public class StartTrainingActivity extends AppCompatActivity implements View.OnC
 
         try{
             setSupportActionBar(toolbar);
-        }catch (NullPointerException i){
+        }catch (NullPointerException ignored){
 
         }
 

@@ -5,8 +5,6 @@ import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
-import android.net.ConnectivityManager;
-import android.net.NetworkInfo;
 
 import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
@@ -15,7 +13,6 @@ import android.util.DisplayMetrics;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
-import android.widget.ImageView;
 import android.widget.Toast;
 
 import com.fortitude.shamsulkarim.ieltsfordory.data.databases.AdvancedWordDatabase;
@@ -66,7 +63,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
     FirebaseUser user;
     private StringBuilder beginnerFavNumBuilder, intermediateFavNumBuilder, advanceFavNumBuilder;
 
-    ImageView homeView,wordsView,learnedView,settingsView,favoriteView, bottomBarBackground;
     private Toast toast;
     private long lastBackPressTime = 0;
     private boolean connected;
@@ -194,16 +190,6 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
         firebaseDatabase = FirebaseDatabase.getInstance();
         ref = firebaseDatabase.getReference();
         user = firebaseAuth.getCurrentUser();
-
-
-//        bottomNavigation = (BottomNavigation)findViewById(R.id.BottomNavigation);
-//        bottomNavigation.setOnMenuItemClickListener(this);
-
-        homeView = (ImageView)findViewById(R.id.no_word_home);
-
-//        settingsView = (ImageView)findViewById(R.id.settings);
-//        favoriteView = (ImageView)findViewById(R.id.favorite_home);
-//        bottomBarBackground = (ImageView)findViewById(R.id.bottom_bar_backgroung);
         beginnerFavNumBuilder = new StringBuilder();
         intermediateFavNumBuilder = new StringBuilder();
         advanceFavNumBuilder  = new StringBuilder();
@@ -550,7 +536,7 @@ public class MainActivity extends AppCompatActivity  implements View.OnClickList
             }
         }
 
-        int plusPosition[] = new int[plusCount];
+        int[] plusPosition = new int[plusCount];
 
         for(int j = 0; j < numBuilder.length(); j++){
 

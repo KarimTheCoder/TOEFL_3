@@ -43,7 +43,7 @@ public class FavoriteRecyclerViewAdapter extends RecyclerView.Adapter<FavoriteRe
     SharedPreferences sp;
     int languageId;
     int favoriteCount;
-    String languageName[] = {"","spanish","hindi","bengali"};
+    String[] languageName = {"","spanish","hindi","bengali"};
 
 
     public FavoriteRecyclerViewAdapter(Context context, List<Word> words) {
