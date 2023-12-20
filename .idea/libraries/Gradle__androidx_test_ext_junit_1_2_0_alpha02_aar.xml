@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.test.ext:junit:1.2.0-alpha02@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/cbadd1039e5ed030aec5ea67af627203/transformed/jetified-junit-1.2.0-alpha02/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/cbadd1039e5ed030aec5ea67af627203/transformed/jetified-junit-1.2.0-alpha02/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/androidx.test.ext/junit/1.2.0-alpha02/5544e66d8952e5fe70d0178a5795e5a1de399ce/junit-1.2.0-alpha02-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

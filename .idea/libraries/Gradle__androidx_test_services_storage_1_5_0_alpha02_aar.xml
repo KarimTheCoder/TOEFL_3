@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.test.services:storage:1.5.0-alpha02@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/3e3a25b379593f4a13a67cf3cc2b0b1f/transformed/jetified-storage-1.5.0-alpha02/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/3e3a25b379593f4a13a67cf3cc2b0b1f/transformed/jetified-storage-1.5.0-alpha02/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/androidx.test.services/storage/1.5.0-alpha02/1ac1fc8e97a48fed8e5c65b89a53381990b5c98d/storage-1.5.0-alpha02-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

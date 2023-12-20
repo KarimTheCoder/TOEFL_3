@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.test:annotation:1.1.0-alpha02@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/eb696384df001bc0f6b36aa0dcfc91e2/transformed/jetified-annotation-1.1.0-alpha02/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/transforms-3/eb696384df001bc0f6b36aa0dcfc91e2/transformed/jetified-annotation-1.1.0-alpha02/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/Desktop/kotlin-coroutines-master/coroutines-codelab/.gradle/caches/modules-2/files-2.1/androidx.test/annotation/1.1.0-alpha02/34cba719a5285adf25f0303ad08208848d2ed5b9/annotation-1.1.0-alpha02-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
