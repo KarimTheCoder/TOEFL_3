@@ -1,4 +1,4 @@
-package com.fortitude.shamsulkarim.ieltsfordory.ui.initial;
+package com.fortitude.shamsulkarim.ieltsfordory.ui.initial.utils;
 
 import android.content.res.Resources;
 import android.view.View;

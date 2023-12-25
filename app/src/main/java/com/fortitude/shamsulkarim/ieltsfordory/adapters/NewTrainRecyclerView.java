@@ -58,7 +58,7 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
 
         try{
 
-            connected = ConnectivityHelper.isConnectedToNetwork(ctx);
+            connected = ConnectivityHelper.isConnectedToNetwork(context);
 
 
 

@@ -1,4 +1,4 @@
-package com.fortitude.shamsulkarim.ieltsfordory.ui.initial;
+package com.fortitude.shamsulkarim.ieltsfordory.ui.initial.utils;
 
 import android.view.View;
 
@@ -9,6 +9,8 @@ import androidx.test.espresso.UiController;
 import androidx.test.espresso.ViewAction;
 import androidx.test.espresso.matcher.ViewMatchers;
 import androidx.test.espresso.util.HumanReadables;
+
+import com.fortitude.shamsulkarim.ieltsfordory.ui.initial.utils.RecyclerViewMatcher;
 
 import org.hamcrest.Matcher;
 import org.hamcrest.Matchers;
