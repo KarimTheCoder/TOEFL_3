@@ -14,7 +14,7 @@ import android.widget.TextView;
 import com.fortitude.shamsulkarim.ieltsfordory.data.models.Language;
 import com.fortitude.shamsulkarim.ieltsfordory.ui.MainActivity;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
-import com.muddzdev.styleabletoastlibrary.StyleableToast;
+import io.github.muddz.styleabletoast.StyleableToast;
 
 import java.util.List;
 

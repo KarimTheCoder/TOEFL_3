@@ -8,6 +8,51 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:185691874304:android:6f74baa9665dc7f0",
+        "android_client_info": {
+          "package_name": "com.fortitude.apps.toeflpro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "185691874304-3serm7m2qekgdi6tr4b658f06eeq8o4q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.apps.toeflpro",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
+          "client_id": "185691874304-83idfjf32kmeg84vslg7hrbc5cmmtuc8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.apps.toeflpro",
+            "certificate_hash": "449c50bd87d0b4b53cba22ed823cc85688d9009c"
+          }
+        },
+        {
+          "client_id": "185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPOWZLJ-113QP118PhVw4B1N2L5nAg7NM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:185691874304:android:315c3f967bca17ba",
         "android_client_info": {
           "package_name": "com.fortitude.shamsulkarim.toefl"
@@ -20,6 +65,22 @@
           "android_info": {
             "package_name": "com.fortitude.shamsulkarim.toefl",
             "certificate_hash": "37b10f948148527847f5fd4e0b50f111a0bbe700"
+          }
+        },
+        {
+          "client_id": "185691874304-m00562bllu8bgltef9boha25mphetpb0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.toefl",
+            "certificate_hash": "629c225d7516e8462f037e868ef6a517ee410927"
+          }
+        },
+        {
+          "client_id": "185691874304-tui72trr8746jiuubq26a8qf61611gv5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fortitude.shamsulkarim.toefl",
+            "certificate_hash": "ca83299db58a0961cf96d183eceb79005b00eaf2"
           }
         },
         {
@@ -41,20 +102,13 @@
         }
       ],
       "services": {
-        "analytics_service": {
-          "status": 1
-        },
         "appinvite_service": {
-          "status": 2,
           "other_platform_oauth_client": [
             {
               "client_id": "185691874304-5jl9566jk89ltk64ub9uart4keh12ni5.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
-        },
-        "ads_service": {
-          "status": 2
         }
       }
     }

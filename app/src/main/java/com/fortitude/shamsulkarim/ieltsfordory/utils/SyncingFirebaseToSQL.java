@@ -4,7 +4,6 @@ import android.content.SharedPreferences;
 import android.content.pm.ActivityInfo;
 import androidx.appcompat.app.AppCompatActivity;
 import android.os.Bundle;
-import android.view.Window;
 import android.view.WindowManager;
 
 import com.fortitude.shamsulkarim.ieltsfordory.R;
@@ -29,7 +28,6 @@ public class SyncingFirebaseToSQL extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        requestWindowFeature(Window.FEATURE_NO_TITLE);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
                 WindowManager.LayoutParams.FLAG_FULLSCREEN);
         setRequestedOrientation (ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);

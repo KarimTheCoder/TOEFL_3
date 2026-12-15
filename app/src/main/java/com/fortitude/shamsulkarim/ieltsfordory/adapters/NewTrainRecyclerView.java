@@ -14,7 +14,6 @@ import android.widget.TextView;
 import com.fortitude.shamsulkarim.ieltsfordory.R;
 import com.fortitude.shamsulkarim.ieltsfordory.data.models.Word;
 import com.fortitude.shamsulkarim.ieltsfordory.utils.ConnectivityHelper;
-import com.google.android.gms.ads.AdView;
 import com.google.android.gms.tasks.OnSuccessListener;
 import com.google.firebase.storage.FirebaseStorage;
 import com.google.firebase.storage.StorageReference;
@@ -381,8 +380,6 @@ public class NewTrainRecyclerView extends RecyclerView.Adapter<RecyclerView.View
     }
 
     private class BannerAdLayout extends  RecyclerView.ViewHolder{
-
-        private AdView mAdView;
 
         private Context context;
         private View view;
